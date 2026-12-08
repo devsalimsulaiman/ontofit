@@ -1,0 +1,94 @@
+id,label,depth,parent
+CMO:0004140,CA3 field of hippocampus ribonucleic acid level,1,hippocampus proper ribonucleic acid level
+CMO:0000194,blood viscoelasticity,2,blood measurement
+CMO:0000036,complete blood count and differential,2,"blood measurement, cell measurement"
+CMO:0000315,arm span,2,body morphological measurement
+CMO:0000316,chest circumference,2,body morphological measurement
+CMO:0000014,hip circumference,2,body morphological measurement
+CMO:0000468,horn number,2,body morphological measurement
+CMO:0000294,pulse,2,cardiovascular measurement
+CMO:0000324,Purkinje cell count,2,cell measurement
+CMO:0000325,Schwann cell count,2,cell measurement
+CMO:0000321,bronchial epithelial cell count,2,cell measurement
+CMO:0000318,hepatocyte count,2,cell measurement
+CMO:0000326,oocyte count,2,cell measurement
+CMO:0000322,osteoblast cell count,2,cell measurement
+CMO:0000323,osteoclast cell count,2,cell measurement
+CMO:0003225,osteoclast surface area to total bone area ratio,2,cell measurement
+CMO:0000319,pancreatic beta cell count,2,cell measurement
+CMO:0000705,vascular endothelial cell measurement,2,cell measurement
+CMO:0000261,urination frequency,2,renal/urinary measurement
+CMO:0000392,age of puberty,2,reproduction measurement
+CMO:0000423,copulation duration,2,reproduction measurement
+CMO:0000467,gestation period length,2,reproduction measurement
+CMO:0002510,maternal age at birth of first offspring,2,reproduction measurement
+CMO:0000391,maternal age at birth of last offspring,2,reproduction measurement
+CMO:0000390,maternal age at first egg production,2,reproduction measurement
+CMO:0003816,number of blastocysts implanted per litter,2,reproduction measurement
+CMO:0000394,time interval between offspring,2,reproduction measurement
+CMO:0000133,end-tidal partial pressure of carbon dioxide (PETCO2),2,respiratory system measurement
+CMO:0000254,forced expiratory volume,2,respiratory system measurement
+CMO:0000241,forced expiratory volume to forced vital capacity ratio,2,respiratory system measurement
+CMO:0000251,forced vital capacity (FVC),2,respiratory system measurement
+CMO:0000134,maximal carbon dioxide production (VCO2),2,respiratory system measurement
+CMO:0000252,maximum inspiratory flow (PIF),2,respiratory system measurement
+CMO:0000253,maximum mid-expiratory flow (MMEF),2,respiratory system measurement
+CMO:0000126,bioimpedance,2,tissue composition measurement
+CMO:0000476,adipocyte count,3,adipocyte measurement
+CMO:0002756,anogenital distance to cube root of body weight ratio,3,"anogenital distance, calculated body morphological measurement"
+CMO:0002295,post insult time to regain baseline tilted plane angle at loss of balance/traction,3,balance measurement
+CMO:0002294,tilted plane angle at loss of balance/traction,3,balance measurement
+CMO:0002923,plasma osmolality,3,blood chemistry measurement
+CMO:0003657,central venous pressure,3,blood pressure measurement
+CMO:0000301,body density,3,body fat morphological measurement
+CMO:0003087,stress-related movement measurement,3,body movement measurement
+CMO:0000020,waist to hip ratio (WHR),3,calculated body morphological measurement
+CMO:0002651,total calorie intake level,3,calorie intake measurement
+CMO:0002253,total calorie intake rate,3,calorie intake measurement
+CMO:0000457,"carcass circumference, butt",3,carcass morphological measurement
+CMO:0000458,carcass weight,3,carcass morphological measurement
+CMO:0000463,carcass width,3,carcass morphological measurement
+CMO:0003937,dry feces weight,3,defecation measurement
+CMO:0003938,fecal calorie level,3,defecation measurement
+CMO:0004026,number of fecal boluses,3,defecation measurement
+CMO:0003784,percentage of study population developing ascites during a period of time,3,disease incidence/prevalence measurement
+CMO:0003785,percentage of study population developing extra-hepatic metastases during a period of time,3,disease incidence/prevalence measurement
+CMO:0003780,percentage of study population developing peritoneal carcinomatosis during a period of time,3,disease incidence/prevalence measurement
+CMO:0003722,percentage of study population developing radiation pneumonitis during a period of time,3,"disease incidence/prevalence measurement, lung measurement"
+CMO:0003666,dose of whole thorax lung irradiation that causes 50% of the total study population to have lung dysfunction,3,"disease population measurement, lung measurement"
+CMO:0000454,drink intake duration,3,drink intake measurement
+CMO:0001345,"egg length, fowl",3,"egg measurement, fowl"
+CMO:0001347,"egg specific gravity, fowl",3,"egg measurement, fowl"
+CMO:0001333,"egg weight, fowl",3,"egg measurement, fowl"
+CMO:0001346,"egg width, fowl",3,"egg measurement, fowl"
+CMO:0001051,exocrine pancreas measurement,3,"exocrine gland measurement, pancreas measurement"
+CMO:0001313,dry matter intake,3,food intake measurement
+CMO:0000452,food intake duration,3,food intake measurement
+CMO:0001315,residual feed intake,3,food intake measurement
+CMO:0000183,head circumference,3,head morphological measurement
+CMO:0001436,inflammatory exudate nitric oxide level,3,inflammatory exudate measurement
+CMO:0001429,inflammatory exudate volume,3,inflammatory exudate measurement
+CMO:0003634,ileocecal immunocytoma latency period,3,intestine tumor measurement
+CMO:0001489,joint mobility measurement,3,joint measurement
+CMO:0003950,total body lean mass,3,lean tissue morphological measurement
+CMO:0000307,residual lung volume,3,lung measurement
+CMO:0000380,total lung capacity,3,lung measurement
+CMO:0003958,ANCOVA-adjusted average metabolic rate,3,metabolic rate
+CMO:0003955,basal metabolic rate,3,metabolic rate
+CMO:0003665,dose of irradiation that is fatal to 50% of the total study population,3,mortality measurement
+CMO:0000903,urinary bladder morphological measurement,3,"organ morphological measurement, urinary bladder measurement"
+CMO:0003664,phenylephrine-induced blood vessel contractile force expressed as percent of contractile force generated by potassium chloride,3,phenylephrine response/sensitivity measurement
+CMO:0001352,abnormal sperm count to total sperm count ratio,3,sperm measurement
+CMO:0000638,motile sperm count to total sperm count ratio,3,sperm measurement
+CMO:0000644,normal sperm count to total sperm count ratio,3,sperm measurement
+CMO:0001351,viable sperm count to total sperm count ratio,3,sperm measurement
+CMO:0003845,urine 8-hydroxy-2'-deoxyguanosine level,3,urine measurement
+CMO:0000279,urine bilirubin level,3,urine measurement
+CMO:0000386,urine color,3,urine measurement
+CMO:0000383,urine glucose level,3,urine measurement
+CMO:0000385,urine osmolality,3,urine measurement
+CMO:0000258,urine pH,3,urine measurement
+CMO:0000257,urine specific gravity,3,urine measurement
+CMO:0000255,maximal volume ventilation,3,ventilation measurement
+CMO:0000132,minute ventilation,3,ventilation measurement
+CMO:0000288,percent change in ventilation,3,ventilation measurement

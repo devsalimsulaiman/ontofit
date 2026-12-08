@@ -1,0 +1,217 @@
+id,label,root,descendants,leaf_share,max_depth
+http://purl.org/zonmw/generic/10025,animal,organism,18,0.944,3
+http://purl.org/zonmw/covid19/10108,health data,data,15,0.8,3
+http://purl.org/zonmw/generic/10098,plant,organism,7,1.0,2
+http://purl.org/zonmw/generic/10024,microorganism,organism,4,1.0,2
+http://purl.org/zonmw/covid19/10262,personal information data,data,4,0.75,3
+http://purl.org/zonmw/covid19/10132,audiovisual data,data,1,1.0,2
+http://purl.org/zonmw/id-amr/10032,subject with risk of infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10035,subject having antimicrobial treatment,population group,0,,1
+http://purl.org/zonmw/id-amr/10040,infectious agent,population group,0,,1
+http://purl.org/zonmw/id-amr/10039,subject by sex,population group,0,,1
+http://purl.org/zonmw/id-amr/10028,subject with an infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10036,subject having vaccination,population group,0,,1
+http://purl.org/zonmw/id-amr/10038,subject by age,population group,0,,1
+http://purl.org/zonmw/id-amr/10033,subject with risk of bacterial infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10030,subject with a viral infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10029,subject with a bacterial infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10041,infectious agent having antimicrobial resistance,population group,0,,1
+http://purl.org/zonmw/id-amr/10034,subject with risk of viral infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10037,subject having other treatments,population group,0,,1
+http://purl.org/zonmw/id-amr/10031,subject with an unknown infection,population group,0,,1
+http://purl.org/zonmw/id-amr/10187,integrity of nucleic acids,quality control of biomaterials,0,,1
+http://purl.org/zonmw/id-amr/10165,concentration of molecular or cellular derivatives,quality control of biomaterials,0,,1
+http://purl.org/zonmw/id-amr/10167,amplifiablility of nucleic acids,quality control of biomaterials,0,,1
+http://purl.org/zonmw/id-amr/10166,purity of nucleic acids,quality control of biomaterials,0,,1
+http://purl.org/zonmw/id-amr/10228,export restriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10232,scope of use restriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10230,human genetic analysis restriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10227,disease area restriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10229,genetic analysis restriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10231,project specific restriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10226,commerial resctriction,consent restriction,0,,1
+http://purl.org/zonmw/id-amr/10253,viral disease,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10259,parasite disease,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10260,non-infectious disease,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10256,nematode disease,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10254,bacterial disease,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10255,fungal disease,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10258,disease caused by insects,animal disease,0,,1
+http://purl.org/zonmw/id-amr/10149,tears,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10133,nails,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10140,pleural fluid,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10148,synovial fluid,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10145,solid tissue,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10154,"urine, timed",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10138,"plasma, double spun",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10114,bronchoalveolar lavage,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10126,dental pulp,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10125,"density-gradient-centrifugation-separated mononuclear cells, viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10118,"cells from non blood specimen type (e.g. ascites, amniotic), non-viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10131,fresh cells from non-blood specimen type (e.g. biopsy),detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10153,"urine, random",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10150,teeth,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10129,enriched (physicochemically) circulating tumor cells,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10111,bone,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10136,"non-density-gradient-centrifugation-separated buffy coat, viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10116,cells from fine needle aspirate,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10113,breast milk,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10144,serum,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10108,amniotic fluid,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10142,saliva,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10152,"urine, first morning",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10123,cord blood,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10109,ascites fluid,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10134,nasal washing,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10146,sputum,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10151,"urine, 24 h",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10124,"density-gradient-centrifugation-separated mononuclear cells, non viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10130,fresh cells from non-blood specimen type,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10147,stool,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10143,semen,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10137,placenta,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10112,bone marrow aspirate,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10110,blood (whole),detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10117,cells from laser capture microdissected tissue,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10127,"disrupted tissue, non-viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10135,"non-density-gradient-centrifugation-separated buffy coat, non-viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10122,cerebrospinal fluid,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10121,"cells from non-blood specimen type (e.g. dissociated tissue), viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10128,dried whole blood (e.g. guthrie cards),detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10141,red blood cells,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10115,buccal cells,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10132,hair,detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10139,"plasma, single spun",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10120,"cells from non-blood specimen type (e.g. dissociated tissue), non-viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10119,"cells from non blood specimen type (e.g. ascites, amniotic), viable",detailed type of specimen,0,,1
+http://purl.org/zonmw/id-amr/10001,therapeutics,focus area,0,,1
+http://purl.org/zonmw/id-amr/10009,zoonotic disease,focus area,0,,1
+http://purl.org/zonmw/id-amr/10013,prudent use,focus area,0,,1
+http://purl.org/zonmw/id-amr/10007,infection prevention,focus area,0,,1
+http://purl.org/zonmw/id-amr/10005,intervention,focus area,0,,1
+http://purl.org/zonmw/id-amr/10011,prion disease,focus area,0,,1
+http://purl.org/zonmw/covid19/10232,diagnostics,focus area,0,,1
+http://purl.org/zonmw/id-amr/10008,stewardship,focus area,0,,1
+http://purl.org/zonmw/id-amr/10002,surveillance,focus area,0,,1
+http://purl.org/zonmw/id-amr/10012,microbiome,focus area,0,,1
+http://purl.org/zonmw/id-amr/10010,vector-borne disease,focus area,0,,1
+http://purl.org/zonmw/id-amr/10087,outbreak,focus area,0,,1
+http://purl.org/zonmw/id-amr/10004,transmission,focus area,0,,1
+http://purl.org/zonmw/id-amr/10006,preparedness and response,focus area,0,,1
+http://purl.org/zonmw/id-amr/10253,viral disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10259,parasite disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10260,non-infectious disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10256,nematode disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10254,bacterial disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10255,fungal disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10258,disease caused by insects,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10257,phytoplasma disease,plant disease,0,,1
+http://purl.org/zonmw/id-amr/10143,semen,http://purl.org/zonmw/covid19/10159,0,,1
+http://purl.org/zonmw/id-amr/10180,authenticity of microbiological material,quality control of microbiological material,0,,1
+http://purl.org/zonmw/id-amr/10182,viability of microbiological material,quality control of microbiological material,0,,1
+http://purl.org/zonmw/id-amr/10181,purity of microbiological material,quality control of microbiological material,0,,1
+http://purl.org/zonmw/id-amr/10205,quality control,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10200,data analysis,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10201,data integration,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10208,communication,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10206,regulatory,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10203,FAIRification service,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10204,providing reference materials,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10202,digital imaging,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10199,biospecimen processing,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10207,training,http://purl.org/zonmw/generic/10013,0,,1
+http://purl.org/zonmw/id-amr/10153,"urine, random",http://purl.org/zonmw/covid19/10165,0,,1
+http://purl.org/zonmw/id-amr/10152,"urine, first morning",http://purl.org/zonmw/covid19/10165,0,,1
+http://purl.org/zonmw/id-amr/10151,"urine, 24 h",http://purl.org/zonmw/covid19/10165,0,,1
+http://purl.org/zonmw/id-amr/10154,"urine, timed",http://purl.org/zonmw/covid19/10165,0,,1
+http://purl.org/zonmw/id-amr/10095,specimen of unknown material,specimen,0,,1
+http://purl.org/zonmw/id-amr/10096,stool specimen,specimen,0,,1
+http://purl.org/zonmw/id-amr/10091,cerebrospinal fluid sample,specimen,0,,1
+http://purl.org/zonmw/id-amr/10089,blood specimen,specimen,0,,1
+http://purl.org/zonmw/id-amr/10088,biopsy sample,specimen,0,,1
+http://purl.org/zonmw/id-amr/10097,synovial fluid specimen,specimen,0,,1
+http://purl.org/zonmw/id-amr/10098,urine specimen,specimen,0,,1
+http://purl.org/zonmw/id-amr/10093,skin swab,specimen,0,,1
+http://purl.org/zonmw/id-amr/10092,respiratory sample,specimen,0,,1
+http://purl.org/zonmw/id-amr/10090,bronchoalveolar lavage fluid sample,specimen,0,,1
+http://purl.org/zonmw/id-amr/10094,specimen from geinital system,specimen,0,,1
+http://purl.org/zonmw/id-amr/10099,body fluid sample,specimen,0,,1
+http://purl.org/zonmw/id-amr/10223,in progress,collection status,0,,1
+http://purl.org/zonmw/id-amr/10222,not started,collection status,0,,1
+http://purl.org/zonmw/id-amr/10224,completed,collection status,0,,1
+http://purl.org/zonmw/id-amr/10171,pre-centrifugation conditions,centrifugation information,0,,1
+http://purl.org/zonmw/id-amr/10172,centrifugation conditions,centrifugation information,0,,1
+http://purl.org/zonmw/id-amr/10173,post-centrifugation conditions,centrifugation information,0,,1
+http://purl.org/zonmw/covid19/10037,aftercare phase,temporal scope,0,,1
+http://purl.org/zonmw/id-amr/10021,diagnostic phase,temporal scope,0,,1
+http://purl.org/zonmw/id-amr/10025,free-from-disease phase,temporal scope,0,,1
+http://purl.org/zonmw/id-amr/10024,disease phase,temporal scope,0,,1
+http://purl.org/zonmw/id-amr/10022,screening phase,temporal scope,0,,1
+http://purl.org/zonmw/id-amr/10023,intervention phase,temporal scope,0,,1
+http://purl.org/zonmw/id-amr/10219,private funding,funding type,0,,1
+http://purl.org/zonmw/id-amr/10220,charity of philanthropic funding,funding type,0,,1
+http://purl.org/zonmw/id-amr/10218,public funding,funding type,0,,1
+http://purl.org/zonmw/id-amr/10149,tears,http://purl.org/zonmw/covid19/10163,0,,1
+http://purl.org/zonmw/id-amr/10159,plant specimen,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10188,food specimen,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10157,animal material,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10161,biomedical device,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10160,solution,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10158,specimen from environment,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10156,human material,isolation source,0,,1
+http://purl.org/zonmw/id-amr/10263,centrifugation,quality management of pre-analytical data,0,,1
+http://purl.org/zonmw/id-amr/10262,storage,quality management of pre-analytical data,0,,1
+http://purl.org/zonmw/id-amr/10239,access restricted at present,access condition,0,,1
+http://purl.org/zonmw/id-amr/10235,open to applicants,access condition,0,,1
+http://purl.org/zonmw/id-amr/10237,open only through collaboration,access condition,0,,1
+http://purl.org/zonmw/id-amr/10234,open to everyone,access condition,0,,1
+http://purl.org/zonmw/id-amr/10236,open in response to specific calls,access condition,0,,1
+http://purl.org/zonmw/id-amr/10238,data access only,access condition,0,,1
+http://purl.org/zonmw/id-amr/10240,closed to access,access condition,0,,1
+http://purl.org/zonmw/id-amr/10243,up to one year,time frame,0,,1
+http://purl.org/zonmw/id-amr/10242,up to one month,time frame,0,,1
+http://purl.org/zonmw/id-amr/10245,three years or longer,time frame,0,,1
+http://purl.org/zonmw/id-amr/10244,up to three years,time frame,0,,1
+http://purl.org/zonmw/id-amr/10044,wastewater,environment,0,,1
+http://purl.org/zonmw/id-amr/10042,soil,environment,0,,1
+http://purl.org/zonmw/id-amr/10043,soil-waste,environment,0,,1
+http://purl.org/zonmw/id-amr/10045,water,environment,0,,1
+http://purl.org/zonmw/id-amr/10046,air,environment,0,,1
+http://purl.org/zonmw/id-amr/10186,less frequently,viability frequency,0,,1
+http://purl.org/zonmw/id-amr/10183,once every year,viability frequency,0,,1
+http://purl.org/zonmw/id-amr/10185,every five years,viability frequency,0,,1
+http://purl.org/zonmw/id-amr/10184,every two years,viability frequency,0,,1
+http://purl.org/zonmw/id-amr/10197,quality data,data,0,,1
+http://purl.org/zonmw/id-amr/10198,experimental data,data,0,,1
+http://purl.org/zonmw/covid19/10127,environmental data,data,0,,1
+http://purl.org/zonmw/id-amr/10074,taxonomical data,data,0,,1
+http://purl.org/zonmw/covid19/10125,survey data,data,0,,1
+http://purl.org/zonmw/id-amr/10163,pre-analytical data,data,0,,1
+http://purl.org/zonmw/covid19/10122,economic data,data,0,,1
+http://purl.org/zonmw/id-amr/10209,national registries data,data,0,,1
+http://purl.org/zonmw/id-amr/10015,human domain,domain,0,,1
+http://purl.org/zonmw/id-amr/10018,environmental domain,domain,0,,1
+http://purl.org/zonmw/id-amr/10016,animal domain,domain,0,,1
+http://purl.org/zonmw/id-amr/10086,antibody,macromolecule,0,,1
+http://purl.org/zonmw/id-amr/10085,protein,macromolecule,0,,1
+http://purl.org/zonmw/id-amr/10170,type of primary container,storage information,0,,1
+http://purl.org/zonmw/id-amr/10174,storage temperature for long-term preservation,storage information,0,,1
+http://purl.org/zonmw/id-amr/10168,storage format for long-term preservation,storage information,0,,1
+http://purl.org/zonmw/id-amr/10211,university faculty,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10212,university hospital,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10216,reference centre,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10214,research group,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10217,company department,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10215,specific research project,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10213,laboratory,organisation level,0,,1
+http://purl.org/zonmw/id-amr/10249,data accuracy,data quality,0,,1
+http://purl.org/zonmw/id-amr/10247,data plausibility,data quality,0,,1
+http://purl.org/zonmw/id-amr/10248,data completeness,data quality,0,,1
+http://purl.org/zonmw/id-amr/10146,sputum,http://purl.org/zonmw/covid19/10162,0,,1
+http://purl.org/zonmw/id-amr/10142,saliva,http://purl.org/zonmw/covid19/10158,0,,1
+http://purl.org/zonmw/id-amr/10138,"plasma, double spun",http://purl.org/zonmw/covid19/10157,0,,1
+http://purl.org/zonmw/id-amr/10139,"plasma, single spun",http://purl.org/zonmw/covid19/10157,0,,1
+http://purl.org/zonmw/id-amr/10123,cord blood,http://purl.org/zonmw/covid19/10154,0,,1
+http://purl.org/zonmw/id-amr/10128,dried whole blood (e.g. guthrie cards),http://purl.org/zonmw/covid19/10154,0,,1
+http://purl.org/zonmw/id-amr/10110,blood (whole),http://purl.org/zonmw/covid19/10154,0,,1
+http://purl.org/zonmw/id-amr/10144,serum,http://purl.org/zonmw/covid19/10160,0,,1

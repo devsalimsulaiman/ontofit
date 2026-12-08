@@ -1,0 +1,41 @@
+{
+  "title": "ontofit: fitness-for-use audit of biomedical ontologies",
+  "upload_type": "software",
+  "description": "Python toolkit that audits a biomedical ontology's metadata, structure, annotations and coverage of clinical reference concepts. Includes reference lists for Sepsis-3, MIMIC-Sepsis ICU variables and the Surviving Sepsis Campaign 2021 guideline, and the audit of the Sepsis Ontology (SEPON).",
+  "creators": [
+    {
+      "name": "Sulaiman, Salim Liman",
+      "affiliation": "Universiti Teknologi PETRONAS",
+      "orcid": "0009-0006-0130-995X"
+    },
+    {
+      "name": "Che Lah, Nur Syadhila",
+      "affiliation": "Universiti Teknologi PETRONAS"
+    },
+    {
+      "name": "Haron, Nazleeni Samiha Bt",
+      "affiliation": "Universiti Teknologi PETRONAS"
+    },
+    {
+      "name": "Garba, Aliyu",
+      "affiliation": "Universiti Teknologi PETRONAS; Ahmadu Bello University"
+    },
+    {
+      "name": "Sulaiman, Abdullahi Babamini",
+      "affiliation": "Federal Medical Centre, Bida"
+    },
+    {
+      "name": "Idris, Ibrahim",
+      "affiliation": "IBB Specialist Hospital, Minna"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ontology",
+    "ontology evaluation",
+    "sepsis",
+    "BioPortal",
+    "FAIR",
+    "Sepsis-3"
+  ]
+}

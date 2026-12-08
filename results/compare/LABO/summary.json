@@ -1,0 +1,932 @@
+{
+  "ontology": "LABO",
+  "source": "KGX:/tmp/kgcache/kgx/LABO",
+  "structure": {
+    "classes": 205,
+    "deprecated": 0,
+    "subclass_links": 116,
+    "roots": [
+      {
+        "id": "BFO:0000001",
+        "label": "entity",
+        "children": 2
+      },
+      {
+        "id": "OBI:0001141",
+        "label": "individual organism identifier",
+        "children": 1
+      },
+      {
+        "id": "OBO:LABO_0000019",
+        "label": "laboratory test reporting information",
+        "children": 5
+      },
+      {
+        "id": "OBO:LABO_0000136",
+        "label": "range inclusion specification",
+        "children": 3
+      },
+      {
+        "id": "OBO:LABO_0000177",
+        "label": "laboratory test specification",
+        "children": 2
+      },
+      {
+        "id": "OBI:0001933",
+        "label": "value specification",
+        "children": 4
+      },
+      {
+        "id": "OBO:LABO_0000153",
+        "label": "calculated data item",
+        "children": 4
+      },
+      {
+        "id": "OGMS:0000123",
+        "label": "clinical data item",
+        "children": 1
+      },
+      {
+        "id": "OBO:OPMI_0000094",
+        "label": "person name",
+        "children": 6
+      },
+      {
+        "id": "PDRO:0000001",
+        "label": "prescription de santé",
+        "children": 1
+      },
+      {
+        "id": "PDRO:0010010",
+        "label": "health care objective specification",
+        "children": 1
+      },
+      {
+        "id": "BFO:0000051",
+        "label": "has part",
+        "children": 3
+      }
+    ],
+    "orphans": 78,
+    "orphan_examples": [
+      "medical record identifier",
+      "specimen identifier",
+      "laboratory test specimen type specification",
+      "spécification de méthode échantillonnage",
+      "prescribed laboratory test complete reporting information",
+      "specimen characteristic specification",
+      "laboratory test start time specification",
+      "laboratory test specimen specification",
+      "condition",
+      "survey data",
+      "identification d'un patient",
+      "identification de l'instant de création d'un document",
+      "laboratory test specimen ID",
+      "hematocrit result",
+      "résultat de test d'hémoglobine",
+      "mean corpuscular volume result",
+      "mean platelet volume result",
+      "platelets count result",
+      "red blood cell count result",
+      "résultat de variation de taille des cellules rouges"
+    ],
+    "leaves": 70,
+    "leaf_share": 0.551,
+    "max_depth": 8,
+    "mean_depth": 2.59,
+    "median_depth": 2,
+    "depth_histogram": {
+      "0": 12,
+      "1": 33,
+      "2": 22,
+      "3": 18,
+      "4": 22,
+      "5": 14,
+      "6": 3,
+      "7": 2,
+      "8": 1
+    },
+    "mean_children_nonleaf": 2.04,
+    "single_child_classes": 28,
+    "classes_over_25_children": 0,
+    "multi_parent_classes": 1,
+    "cycles": 0,
+    "namespaces": {
+      "OBO:": 100,
+      "BFO:": 39,
+      "OBI:": 13,
+      "OGMS:": 7,
+      "PDRO:": 6,
+      "OMIABIS:": 4,
+      "RO:": 4,
+      "foaf:": 2,
+      "dct:": 2,
+      "NCBITaxon:": 1,
+      "http://xmlns.com/foaf/": 1,
+      "http://purl.org/dc/elements/": 1,
+      "http://purl.org/dc/": 1,
+      "http://www.w3.org/2000/01/": 1,
+      "http://www.w3.org/2002/07/": 1,
+      "http://www.w3.org/1999/02/": 1,
+      "http://www.geneontology.org/formats/": 1,
+      "http://protege.stanford.edu/plugins/owl/protege#": 1,
+      "http://protege.stanford.edu/plugins/owl/": 1,
+      "http://griis.ca/": 1,
+      "http://www.w3.org/2001/": 1,
+      "Neae2af2e1d954326bc113e89816229cd:": 1,
+      "N2a025c7037174e42889026b470ac1cfc:": 1,
+      "N1d5d9262b2c543afa4ed1aaa82af715e:": 1,
+      "Nd228043b259a4b60b80733590ac91c65:": 1,
+      "Ne751ac7583d4494caef823eeef5b22bf:": 1,
+      "N0e513bb63a4f42f1bd6ac833be8e3a83:": 1,
+      "N483adb7ecd644f479108085aee7f17bb:": 1,
+      "N69368bea612c4af3805006bd60e16e8c:": 1,
+      "N8a3eb11795ab460f80a88ab5dfca0d62:": 1,
+      "N4e1ed490973e4365abaef91dcd8a349b:": 1,
+      "N61962e2604ee45179df207c6806c6aa1:": 1,
+      "Nd0d6dc4cfd6e4155835784500dcfbfa3:": 1,
+      "N6cd7ed0d3bce45de8d0ec60630d4cb23:": 1,
+      "N6819e052af7e431294efa7f734645acc:": 1,
+      "N68e6f47aa4f94a5bb6185f0ee227bb14:": 1,
+      "N134debfffbb04dcfb494080166c3b5ad:": 1
+    },
+    "properties": 27,
+    "property_labels": [
+      "achieves_planned_objective",
+      "bearer of",
+      "clinical LABoratory test Ontology",
+      "concretizes",
+      "directed by",
+      "has disposition",
+      "has measurement unit label",
+      "has participant",
+      "has role",
+      "has specified numeric value",
+      "has specified value",
+      "has value specification",
+      "has_specified_input",
+      "has_specified_output",
+      "inheres in",
+      "is about",
+      "is concretized as",
+      "is_specified_input_of",
+      "is_specified_output_of",
+      "member of",
+      "objective_achieved_by",
+      "part of",
+      "participates in",
+      "realized in",
+      "realizes",
+      "role of",
+      "x"
+    ],
+    "class_relations": 86,
+    "class_relation_predicates": {
+      "owl:disjointWith": 21,
+      "BFO:0000051": 18,
+      "OBI:0001938": 9,
+      "BFO:0000050": 8,
+      "OBI:0000312": 5,
+      "OBI:0000299": 4,
+      "IAO:0000136": 4,
+      "RO:0001900": 2,
+      "IAO:0000412": 2,
+      "RO:0000052": 2,
+      "IAO:0000219": 2,
+      "BFO:0000055": 2,
+      "RO:0000087": 2,
+      "OBI:0000293": 2,
+      "OBO:LABO_0000115": 1,
+      "IAO:0000142": 1,
+      "OBI:0000417": 1
+    },
+    "classes_in_relations": 116,
+    "top_branches": [
+      {
+        "id": "BFO:0000002",
+        "label": "continuant",
+        "root": "entity",
+        "descendants": 37,
+        "leaf_share": 0.568,
+        "max_depth": 7
+      },
+      {
+        "id": "BFO:0000003",
+        "label": "occurrent",
+        "root": "entity",
+        "descendants": 17,
+        "leaf_share": 0.588,
+        "max_depth": 8
+      },
+      {
+        "id": "OGMS:0000014",
+        "label": "clinical finding",
+        "root": "clinical data item",
+        "descendants": 11,
+        "leaf_share": 0.545,
+        "max_depth": 5
+      },
+      {
+        "id": "OBO:LABO_0000023",
+        "label": "valeur limite",
+        "root": "value specification",
+        "descendants": 4,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:LABO_0000138",
+        "label": "lower bound inclusion specification",
+        "root": "range inclusion specification",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:LABO_0000141",
+        "label": "upper bound inclusion specification",
+        "root": "range inclusion specification",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:LABO_0000154",
+        "label": "range value specification",
+        "root": "value specification",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:LABO_0000170",
+        "label": "range calculated data item",
+        "root": "calculated data item",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:LABO_0000100",
+        "label": "laboratory test reporting item",
+        "root": "laboratory test reporting information",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:LABO_0000171",
+        "label": "ratio calculated data item",
+        "root": "calculated data item",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:LABO_0000172",
+        "label": "scalar calculated data item",
+        "root": "calculated data item",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:OPMI_0000096",
+        "label": "person last name",
+        "root": "person name",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:LABO_0000111",
+        "label": "laboratory test objective specification",
+        "root": "health care objective specification",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:HADO_0000004",
+        "label": "health insurance identifier",
+        "root": "individual organism identifier",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000021",
+        "label": "laboratory test reporting group",
+        "root": "laboratory test reporting information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000181",
+        "label": "laboratory test reporting item identifier",
+        "root": "laboratory test reporting information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000101",
+        "label": "laboratory test status specification",
+        "root": "laboratory test reporting information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000110",
+        "label": "laboratory test reporting item time specification",
+        "root": "laboratory test reporting information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000137",
+        "label": "interval-notation range inclusion specification",
+        "root": "range inclusion specification",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000178",
+        "label": "laboratory test identifier",
+        "root": "laboratory test specification",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000179",
+        "label": "laboratory test name",
+        "root": "laboratory test specification",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBI:0001931",
+        "label": "scalar value specification",
+        "root": "value specification",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000160",
+        "label": "ratio value specification",
+        "root": "value specification",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000161",
+        "label": "laboratory result-based calculated data item",
+        "root": "calculated data item",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:OPMI_0000095",
+        "label": "person first name",
+        "root": "person name",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:OPMI_0000100",
+        "label": "birth name",
+        "root": "person name",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:OPMI_0000097",
+        "label": "person middle name",
+        "root": "person name",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:OPMI_0000098",
+        "label": "person full name",
+        "root": "person name",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:OPMI_0000324",
+        "label": "person first and last name",
+        "root": "person name",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000018",
+        "label": "prescription de test de laboratoire",
+        "root": "prescription de santé",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000118",
+        "label": "has minimal value",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002351",
+        "label": "has member",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000119",
+        "label": "has maximal value",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "OBO:LABO_0000161",
+        "label": "laboratory result-based calculated data item",
+        "depth": 1,
+        "parent": "calculated data item"
+      },
+      {
+        "id": "OBO:LABO_0000021",
+        "label": "laboratory test reporting group",
+        "depth": 1,
+        "parent": "laboratory test reporting information"
+      },
+      {
+        "id": "OBO:LABO_0000181",
+        "label": "laboratory test reporting item identifier",
+        "depth": 1,
+        "parent": "laboratory test reporting information"
+      },
+      {
+        "id": "OBO:LABO_0000110",
+        "label": "laboratory test reporting item time specification",
+        "depth": 1,
+        "parent": "laboratory test reporting information"
+      },
+      {
+        "id": "OBO:LABO_0000101",
+        "label": "laboratory test status specification",
+        "depth": 1,
+        "parent": "laboratory test reporting information"
+      },
+      {
+        "id": "OBO:OPMI_0000100",
+        "label": "birth name",
+        "depth": 1,
+        "parent": "person name"
+      },
+      {
+        "id": "OBO:OPMI_0000324",
+        "label": "person first and last name",
+        "depth": 1,
+        "parent": "person name"
+      },
+      {
+        "id": "OBO:OPMI_0000095",
+        "label": "person first name",
+        "depth": 1,
+        "parent": "person name"
+      },
+      {
+        "id": "OBO:OPMI_0000098",
+        "label": "person full name",
+        "depth": 1,
+        "parent": "person name"
+      },
+      {
+        "id": "OBO:OPMI_0000097",
+        "label": "person middle name",
+        "depth": 1,
+        "parent": "person name"
+      },
+      {
+        "id": "OBO:LABO_0000137",
+        "label": "interval-notation range inclusion specification",
+        "depth": 1,
+        "parent": "range inclusion specification"
+      },
+      {
+        "id": "OBO:LABO_0000160",
+        "label": "ratio value specification",
+        "depth": 1,
+        "parent": "value specification"
+      },
+      {
+        "id": "OBI:0001931",
+        "label": "scalar value specification",
+        "depth": 1,
+        "parent": "value specification"
+      },
+      {
+        "id": "OGMS:0000018",
+        "label": "laboratory finding",
+        "depth": 2,
+        "parent": "clinical finding"
+      },
+      {
+        "id": "BFO:0000035",
+        "label": "process boundary",
+        "depth": 2,
+        "parent": "occurrent"
+      },
+      {
+        "id": "BFO:0000011",
+        "label": "spatiotemporal region",
+        "depth": 2,
+        "parent": "occurrent"
+      },
+      {
+        "id": "OBO:LABO_0000162",
+        "label": "ratio laboratory result",
+        "depth": 3,
+        "parent": "laboratory result"
+      },
+      {
+        "id": "BFO:0000182",
+        "label": "history",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "BFO:0000144",
+        "label": "process profile",
+        "depth": 3,
+        "parent": "process"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 47,
+    "duplicate_labels": 1,
+    "duplicate_examples": [
+      [
+        "laboratory test",
+        "laboratory test"
+      ]
+    ],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "casing": {
+      "Sentence case": 138
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "http://creativecommons.org/licenses/by/4.0/",
+      "result": "pass"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "2021-06-08",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "OBO:",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 37
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 2,
+        "none": 76
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 0,
+          "total": 29,
+          "coverage": 0.0
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 112
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 0,
+          "total": 20,
+          "coverage": 0.0
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 0,
+          "total": 15,
+          "coverage": 0.0
+        }
+      }
+    }
+  }
+}

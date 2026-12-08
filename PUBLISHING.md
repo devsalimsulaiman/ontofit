@@ -1,0 +1,36 @@
+# Publishing ontofit on GitHub with a Zenodo DOI
+
+Do these in order. Zenodo must be switched on *before* you publish the GitHub release, or no DOI is made.
+
+## 1. Check the author details (before the release)
+
+`CITATION.cff` and `.zenodo.json` already list the five authors. Add co-authors' ORCIDs if they have them, and in `CITATION.cff` uncomment `repository-code` with your GitHub username.
+
+## 2. Create the GitHub repository
+
+1. On github.com: **New repository**, name `ontofit`, **Public**, no README/license (the code has them).
+2. Upload the code, either:
+   - **Web:** on the empty repo page click **uploading an existing file**, drag in the *contents* of this folder (not the folder itself), commit.
+   - **Command line:**
+     ```bash
+     cd ontofit
+     git init && git add -A && git commit -m "ontofit 0.1.0"
+     git branch -M main
+     git remote add origin https://github.com/<you>/ontofit.git
+     git push -u origin main
+     ```
+
+## 3. Switch on Zenodo
+
+1. Go to zenodo.org and **Log in with GitHub**.
+2. Open your profile menu > **GitHub**. Find `ontofit` in the list and flip its switch to **On** (click **Sync now** if it is missing).
+
+## 4. Publish a release
+
+1. On GitHub: **Releases** > **Create a new release**, tag `v0.1.0`, title `ontofit 0.1.0`, publish.
+2. Within a few minutes Zenodo shows the record and its DOI (zenodo.org > your GitHub page). Zenodo gives a *concept DOI* (always the latest version) and a *version DOI*; cite the version DOI in the paper.
+3. Add the DOI badge Zenodo shows to the top of `README.md` and to `CITATION.cff` (`doi: 10.5281/zenodo.xxxxxxx`).
+
+## Do not upload
+
+The SEPON OWL file. SEPON declares no license, so it must not be redistributed. The audit fetches public files itself, and the README explains how to get the OWL from BioPortal.

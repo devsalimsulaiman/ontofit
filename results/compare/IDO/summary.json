@@ -1,0 +1,795 @@
+{
+  "ontology": "IDO",
+  "source": "KGX:/tmp/kgcache/kgx/IDO",
+  "structure": {
+    "classes": 420,
+    "deprecated": 0,
+    "subclass_links": 326,
+    "roots": [
+      {
+        "id": "OBO:APOLLO_SV_00000086",
+        "label": "infectious disease control strategy",
+        "children": 5
+      },
+      {
+        "id": "BFO:0000001",
+        "label": "entity",
+        "children": 2
+      },
+      {
+        "id": "IDO:0000408",
+        "label": "symbiont host role",
+        "children": 3
+      },
+      {
+        "id": "IDO:0000426",
+        "label": "toxin disposition",
+        "children": 4
+      },
+      {
+        "id": "IDO:0000444",
+        "label": "protective resistance",
+        "children": 2
+      },
+      {
+        "id": "IDO:0000455",
+        "label": "collective disposition",
+        "children": 2
+      },
+      {
+        "id": "BFO:0000051",
+        "label": "has part",
+        "children": 1
+      },
+      {
+        "id": "IDO:0000660",
+        "label": "results in",
+        "children": 1
+      }
+    ],
+    "orphans": 86,
+    "orphan_examples": [
+      "infectious disease control objective specification",
+      "disease surveillance objective specification",
+      "disease transmission model",
+      "directive information content entity",
+      "descriptive information content entity",
+      "designative information content entity",
+      "axiom holds for all times",
+      "OBO:bfo.owl",
+      "OBO:iao.owl",
+      "contains process",
+      "is specified input of",
+      "disposition of",
+      "located in",
+      "OBO:ro/docs/causal-relations",
+      "negatively regulates",
+      "positively regulates",
+      "has output",
+      "innate immunity to infectious agent",
+      "http://example.com/bfo-spec-label",
+      "virulence factor disposition"
+    ],
+    "leaves": 226,
+    "leaf_share": 0.677,
+    "max_depth": 8,
+    "mean_depth": 4.54,
+    "median_depth": 5.0,
+    "depth_histogram": {
+      "0": 8,
+      "1": 20,
+      "2": 13,
+      "3": 35,
+      "4": 72,
+      "5": 81,
+      "6": 67,
+      "7": 33,
+      "8": 5
+    },
+    "mean_children_nonleaf": 3.02,
+    "single_child_classes": 34,
+    "classes_over_25_children": 0,
+    "multi_parent_classes": 0,
+    "cycles": 0,
+    "namespaces": {
+      "IDO:": 240,
+      "OBO:": 50,
+      "BFO:": 34,
+      "GO:": 21,
+      "RO:": 10,
+      "http://www.ontologyrepository.com/CommonCoreOntologies/": 8,
+      "CHEBI:": 7,
+      "OBI:": 7,
+      "OGMS:": 5,
+      "NCBITaxon:": 3,
+      "UBERON:": 2,
+      "foaf:": 2,
+      "http://www.informatics.jax.org/vocab/gene_ontology/": 1,
+      "CL:": 1,
+      "http://example.com/": 1,
+      "http://protege.stanford.edu/plugins/owl/protege#": 1,
+      "N21d97f0b062d4a45a7657e56f5335b4d:": 1,
+      "Ne74dbfd292e14c7e94ea63db4541834b:": 1,
+      "N7b4680e730b6488cbbe62db2b2660c81:": 1,
+      "N1c77ed7ad7ce40d08b95fe2c155648f8:": 1,
+      "N5f7a4051398d4c18abb2e6a297a199bb:": 1,
+      "N2f8f9a6a01974ae08f0f38a2b1aa3e60:": 1,
+      "Ne96e14f237324449a54b75a0c3e4dbf4:": 1,
+      "Na6b2047f93354bb89801ed817cbd4c69:": 1,
+      "Ne3e1a5c08c0a4eb19a6ee7f3bf4b417d:": 1,
+      "N341a52d218e74e83bbdd5eb4c4e2d9c5:": 1,
+      "Nffa82746bf5247818b7275343aa50228:": 1,
+      "N98a46c3cc1e04d17b74c0c18f84953f9:": 1,
+      "Naac78cfc472f441a86b7a0dfd1298ab4:": 1,
+      "Nd4f94e85ef004aacb736f0f8cfac8942:": 1,
+      "Nadaff704eaee45c6a7d83aa487b853dd:": 1,
+      "N59264b8a108c4d009cc123096e8206e9:": 1,
+      "N938817940238483facd47dfe85764606:": 1,
+      "N0d757154bea74736bd54137285c0cde0:": 1,
+      "N4624369e06de44fb945ad66ae98d3876:": 1,
+      "N167b9f4659d842b7b607f23bb7ac4cb9:": 1,
+      "N52b7807b42cd492992b7493bf617311e:": 1,
+      "N59044b1cbd304d58af873ec56996bd14:": 1,
+      "N79276f888042481ebe275279bf265833:": 1,
+      "N0f1cd11f761641e4ab68b002ec920b1c:": 1,
+      "N978405621fbb456eab60880677cb3801:": 1,
+      "Nba0044e69bb74e7484dffd3f64e06799:": 1,
+      "N527d1ff473e548b6bdda60731fb7e190:": 1
+    },
+    "properties": 32,
+    "property_labels": [
+      "2D boundary of",
+      "OBO:ido.owl",
+      "bearer of",
+      "concretizes",
+      "derives from",
+      "derives into",
+      "function of",
+      "has 2D boundary",
+      "has disposition",
+      "has function",
+      "has participant",
+      "has quality",
+      "has role",
+      "has specified input",
+      "has specified output",
+      "has_material_basis_in",
+      "inheres in",
+      "is concretized as",
+      "is specified output of",
+      "location of",
+      "member of",
+      "occupies temporal region",
+      "occurs in",
+      "part of",
+      "participates in",
+      "preceded by",
+      "precedes",
+      "quality of",
+      "realized in",
+      "realizes",
+      "regulates",
+      "role of"
+    ],
+    "class_relations": 334,
+    "class_relation_predicates": {
+      "owl:disjointWith": 142,
+      "IAO:0000412": 35,
+      "RO:0000052": 35,
+      "RO:0000087": 32,
+      "RO:0000091": 24,
+      "BFO:0000050": 15,
+      "BFO:0000051": 13,
+      "BFO:999999": 9,
+      "BFO:0000062": 7,
+      "BFO:0000054": 4,
+      "IDO:0000664": 4,
+      "RO:0001900": 3,
+      "IAO:0000119": 2,
+      "RO:0002234": 2,
+      "RO:0000056": 1,
+      "N142e8b0e4f9a47caa9166da3c9d88af8": 1,
+      "RO:0002212": 1,
+      "RO:0002297": 1,
+      "RO:0001025": 1,
+      "BFO:0000066": 1,
+      "OBI:0000312": 1
+    },
+    "classes_in_relations": 278,
+    "top_branches": [
+      {
+        "id": "BFO:0000002",
+        "label": "continuant",
+        "root": "entity",
+        "descendants": 210,
+        "leaf_share": 0.69,
+        "max_depth": 8
+      },
+      {
+        "id": "BFO:0000003",
+        "label": "occurrent",
+        "root": "entity",
+        "descendants": 87,
+        "leaf_share": 0.678,
+        "max_depth": 7
+      },
+      {
+        "id": "IDO:0000446",
+        "label": "resistance to pathogen",
+        "root": "protective resistance",
+        "descendants": 6,
+        "leaf_share": 0.833,
+        "max_depth": 3
+      },
+      {
+        "id": "IDO:0000427",
+        "label": "exotoxin disposition",
+        "root": "toxin disposition",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "IDO:0000445",
+        "label": "resistance to drug",
+        "root": "protective resistance",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "IDO:0000588",
+        "label": "collective resistance disposition",
+        "root": "collective disposition",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000230",
+        "label": "case isolation control strategy",
+        "root": "infectious disease control strategy",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000308",
+        "label": "vector control strategy",
+        "root": "infectious disease control strategy",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000229",
+        "label": "place closure control strategy",
+        "root": "infectious disease control strategy",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000327",
+        "label": "quarantine control strategy",
+        "root": "infectious disease control strategy",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000550",
+        "label": "contact tracing",
+        "root": "infectious disease control strategy",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000412",
+        "label": "dead-end host role",
+        "root": "symbiont host role",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000410",
+        "label": "intermediate host role",
+        "root": "symbiont host role",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000409",
+        "label": "definitive host role",
+        "root": "symbiont host role",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0001164",
+        "label": "neurotoxin disposition",
+        "root": "toxin disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0001165",
+        "label": "endotoxin disposition",
+        "root": "toxin disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0001163",
+        "label": "cytotoxin disposition",
+        "root": "toxin disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000585",
+        "label": "collective pathogenic disposition",
+        "root": "collective disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002351",
+        "label": "has member",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002297",
+        "label": "results in formation of",
+        "root": "results in",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "IDO:0000585",
+        "label": "collective pathogenic disposition",
+        "depth": 1,
+        "parent": "collective disposition"
+      },
+      {
+        "id": "IDO:0001163",
+        "label": "cytotoxin disposition",
+        "depth": 1,
+        "parent": "toxin disposition"
+      },
+      {
+        "id": "IDO:0001165",
+        "label": "endotoxin disposition",
+        "depth": 1,
+        "parent": "toxin disposition"
+      },
+      {
+        "id": "IDO:0001164",
+        "label": "neurotoxin disposition",
+        "depth": 1,
+        "parent": "toxin disposition"
+      },
+      {
+        "id": "BFO:0000031",
+        "label": "generically dependent continuant",
+        "depth": 2,
+        "parent": "continuant"
+      },
+      {
+        "id": "BFO:0000011",
+        "label": "spatiotemporal region",
+        "depth": 2,
+        "parent": "occurrent"
+      },
+      {
+        "id": "OGMS:0000020",
+        "label": "symptom",
+        "depth": 2,
+        "parent": "occurrent"
+      },
+      {
+        "id": "IDO:0000587",
+        "label": "genetic resistance to pathogen",
+        "depth": 2,
+        "parent": "resistance to pathogen"
+      },
+      {
+        "id": "IDO:0000626",
+        "label": "appearance of disorder",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "BFO:0000182",
+        "label": "history",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "IDO:0000502",
+        "label": "infectious disease epidemic",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "IDO:0000503",
+        "label": "infectious disease pandemic",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "http://www.informatics.jax.org/vocab/gene_ontology/GO:0009405",
+        "label": "pathogenesis",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "IDO:0000603",
+        "label": "process of establishing an infection",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "IDO:0000657",
+        "label": "process that results in death",
+        "depth": 3,
+        "parent": "process"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 45,
+    "duplicate_labels": 0,
+    "duplicate_examples": [],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "casing": {
+      "Sentence case": 305,
+      "Title Case": 1
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "",
+      "result": "fail"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "8-3-20",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "IDO:",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 37
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 0,
+        "core": 1,
+        "fuzzy": 0,
+        "related": 3,
+        "none": 74
+      },
+      "covered": 1,
+      "coverage": 0.013,
+      "covered_but_leaf": 1,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 1,
+          "total": 29,
+          "coverage": 0.034
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 112
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 0,
+          "total": 20,
+          "coverage": 0.0
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 0,
+          "total": 15,
+          "coverage": 0.0
+        }
+      }
+    }
+  }
+}

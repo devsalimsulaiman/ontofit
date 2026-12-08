@@ -1,0 +1,69 @@
+concept_id,label,synonyms,category,role,source
+SSC-01,Sepsis screening,Screening for sepsis|Sepsis performance improvement programme,screening,rec 1,SSC 2021 rec 1
+SSC-02,qSOFA score,Quick SOFA,screening,rec 2,SSC 2021 rec 2
+SSC-03,SIRS criteria,Systemic inflammatory response syndrome,screening,rec 2,SSC 2021 rec 2
+SSC-04,National Early Warning Score,NEWS,screening,rec 2,SSC 2021 rec 2
+SSC-05,Modified Early Warning Score,MEWS,screening,rec 2,SSC 2021 rec 2
+SSC-06,Blood lactate,Lactate|Serum lactate|Lactic acid,initial resuscitation,rec 3/7,SSC 2021 rec 3 and 7
+SSC-07,Crystalloid,Crystalloid solution|Intravenous crystalloid,initial resuscitation,rec 5/32,SSC 2021 rec 5 and 32
+SSC-08,Passive leg raising,Passive leg raise,initial resuscitation,rec 6,SSC 2021 rec 6
+SSC-09,Stroke volume variation,Stroke volume|SVV,initial resuscitation,rec 6,SSC 2021 rec 6
+SSC-10,Pulse pressure variation,PPV,initial resuscitation,rec 6,SSC 2021 rec 6
+SSC-11,Echocardiography,Echocardiogram,initial resuscitation,rec 6,SSC 2021 rec 6
+SSC-12,Capillary refill time,Capillary refill,initial resuscitation,rec 8,SSC 2021 rec 8
+SSC-13,Mean arterial pressure,MAP,initial resuscitation,rec 9,SSC 2021 rec 9
+SSC-14,ICU admission,Admission to intensive care unit,initial resuscitation,rec 10,SSC 2021 rec 10
+SSC-15,Antimicrobial therapy,Antibiotic|Antimicrobial|Empiric antimicrobial therapy,infection,rec 12,SSC 2021 rec 12
+SSC-16,Procalcitonin,PCT,infection,rec 16/31,SSC 2021 rec 16 and 31
+SSC-17,Methicillin-resistant Staphylococcus aureus,MRSA,infection,rec 17,SSC 2021 rec 17
+SSC-18,Multidrug resistance,Multidrug-resistant organism|MDR,infection,rec 19,SSC 2021 rec 19
+SSC-19,Antifungal agent,Antifungal therapy|Antifungal,infection,rec 22,SSC 2021 rec 22
+SSC-20,Antiviral agent,Antiviral,infection,rec 24,SSC 2021 rec 24
+SSC-21,Beta-lactam antibiotic,Beta-lactam,infection,rec 25,SSC 2021 rec 25
+SSC-22,Prolonged infusion,Extended infusion|Continuous infusion,infection,rec 25,SSC 2021 rec 25
+SSC-23,Pharmacokinetics,Pharmacodynamics|PK/PD,infection,rec 26,SSC 2021 rec 26
+SSC-24,Source control,Infection source control,infection,rec 27,SSC 2021 rec 27
+SSC-25,Intravascular device removal,Catheter removal|Central venous catheter,infection,rec 28,SSC 2021 rec 28
+SSC-26,Antimicrobial de-escalation,De-escalation,infection,rec 29,SSC 2021 rec 29
+SSC-27,Antimicrobial duration,Duration of antibiotic therapy,infection,rec 30,SSC 2021 rec 30
+SSC-28,Balanced crystalloid,Lactated Ringer's|Ringer's lactate|Balanced solution,hemodynamic management,rec 33,SSC 2021 rec 33
+SSC-29,Normal saline,Sodium chloride 0.9%|Saline,hemodynamic management,rec 33,SSC 2021 rec 33
+SSC-30,Albumin,Albumin infusion,hemodynamic management,rec 34,SSC 2021 rec 34
+SSC-31,Hydroxyethyl starch,Starch,hemodynamic management,rec 35,SSC 2021 rec 35
+SSC-32,Gelatin,Gelatin solution,hemodynamic management,rec 36,SSC 2021 rec 36
+SSC-33,Norepinephrine,Noradrenaline,hemodynamic management,rec 37,SSC 2021 rec 37
+SSC-34,Vasopressin,,hemodynamic management,rec 38,SSC 2021 rec 38
+SSC-35,Epinephrine,Adrenaline,hemodynamic management,rec 39,SSC 2021 rec 39
+SSC-36,Terlipressin,,hemodynamic management,rec 40,SSC 2021 rec 40
+SSC-37,Dobutamine,,hemodynamic management,rec 41,SSC 2021 rec 41
+SSC-38,Levosimendan,,hemodynamic management,rec 42,SSC 2021 rec 42
+SSC-39,Invasive arterial blood pressure monitoring,Arterial catheter|Arterial line,hemodynamic management,rec 43,SSC 2021 rec 43
+SSC-40,Peripheral vasopressor administration,Peripheral venous access,hemodynamic management,rec 44,SSC 2021 rec 44
+SSC-41,Oxygen therapy,Oxygen target|Conservative oxygen therapy,ventilation,rec 46,SSC 2021 rec 46
+SSC-42,High-flow nasal oxygen,High-flow nasal cannula|HFNO,ventilation,rec 47,SSC 2021 rec 47
+SSC-43,Non-invasive ventilation,NIV,ventilation,rec 47/48,SSC 2021 rec 47 and 48
+SSC-44,Acute respiratory distress syndrome,ARDS,ventilation,rec 49,SSC 2021 rec 49
+SSC-45,Low tidal volume ventilation,Tidal volume|Lung protective ventilation,ventilation,rec 49,SSC 2021 rec 49
+SSC-46,Plateau pressure,,ventilation,rec 50,SSC 2021 rec 50
+SSC-47,Positive end-expiratory pressure,PEEP,ventilation,rec 51,SSC 2021 rec 51 (to verify)
+SSC-48,Prone positioning,Prone position|Prone ventilation,ventilation,rec 54,SSC 2021 rec 54 (to verify)
+SSC-49,Neuromuscular blocking agent,Neuromuscular blockade,ventilation,rec 55,SSC 2021 rec 55 (to verify)
+SSC-50,Extracorporeal membrane oxygenation,ECMO|VV-ECMO,ventilation,rec 56,SSC 2021 rec 56 (to verify)
+SSC-51,Corticosteroid,Hydrocortisone|Intravenous corticosteroids,additional therapies,rec 57,SSC 2021 rec 57 (to verify)
+SSC-52,Blood purification,Polymyxin B hemoperfusion|Hemoperfusion,additional therapies,rec 58/59,SSC 2021 rec 58-59 (to verify)
+SSC-53,Red blood cell transfusion,Blood transfusion|Transfusion threshold,additional therapies,rec 60,SSC 2021 rec 60 (to verify)
+SSC-54,Intravenous immunoglobulin,IVIG|Immunoglobulin,additional therapies,rec 61,SSC 2021 rec 61 (to verify)
+SSC-55,Stress ulcer prophylaxis,,additional therapies,rec 62,SSC 2021 rec 62 (to verify)
+SSC-56,Venous thromboembolism prophylaxis,VTE prophylaxis|Thromboprophylaxis,additional therapies,rec 63-65,SSC 2021 rec 63-65 (to verify)
+SSC-57,Low molecular weight heparin,LMWH,additional therapies,rec 64,SSC 2021 rec 64 (to verify)
+SSC-58,Unfractionated heparin,UFH,additional therapies,rec 64,SSC 2021 rec 64 (to verify)
+SSC-59,Renal replacement therapy,RRT|Dialysis|Continuous renal replacement therapy,additional therapies,rec 66/67,SSC 2021 rec 66-67 (to verify)
+SSC-60,Acute kidney injury,AKI,additional therapies,rec 66,SSC 2021 rec 66 (to verify)
+SSC-61,Insulin therapy,Insulin|Glycemic control,additional therapies,rec 68,SSC 2021 rec 68 (to verify)
+SSC-62,Vitamin C,Ascorbic acid,additional therapies,rec 69,SSC 2021 rec 69 (to verify)
+SSC-63,Sodium bicarbonate,Bicarbonate therapy,additional therapies,rec 70/71,SSC 2021 rec 70-71 (to verify)
+SSC-64,Metabolic acidosis,Metabolic acidemia|Lactic acidosis,additional therapies,rec 70/71,SSC 2021 rec 70-71 (to verify)
+SSC-65,Enteral nutrition,Early enteral feeding,additional therapies,rec 72,SSC 2021 rec 72 (to verify)
+SSC-66,Goals of care,Advance care planning,long-term outcomes,goals of care,SSC 2021 goals-of-care section (to verify)
+SSC-67,Palliative care,,long-term outcomes,goals of care,SSC 2021 goals-of-care section (to verify)
+SSC-68,Post-sepsis follow-up,Sepsis survivor follow-up|Post-intensive care syndrome,long-term outcomes,long-term outcomes,SSC 2021 long-term outcomes section (to verify)

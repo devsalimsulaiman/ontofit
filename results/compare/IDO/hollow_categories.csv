@@ -1,0 +1,16 @@
+id,label,depth,parent
+IDO:0000585,collective pathogenic disposition,1,collective disposition
+IDO:0001163,cytotoxin disposition,1,toxin disposition
+IDO:0001165,endotoxin disposition,1,toxin disposition
+IDO:0001164,neurotoxin disposition,1,toxin disposition
+BFO:0000031,generically dependent continuant,2,continuant
+BFO:0000011,spatiotemporal region,2,occurrent
+OGMS:0000020,symptom,2,occurrent
+IDO:0000587,genetic resistance to pathogen,2,resistance to pathogen
+IDO:0000626,appearance of disorder,3,process
+BFO:0000182,history,3,process
+IDO:0000502,infectious disease epidemic,3,process
+IDO:0000503,infectious disease pandemic,3,process
+http://www.informatics.jax.org/vocab/gene_ontology/GO:0009405,pathogenesis,3,process
+IDO:0000603,process of establishing an infection,3,process
+IDO:0000657,process that results in death,3,process

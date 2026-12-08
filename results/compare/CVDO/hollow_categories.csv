@@ -1,0 +1,7 @@
+id,label,depth,parent
+BFO:0000031,generically dependent continuant,2,continuant
+BFO:0000035,process boundary,2,occurrent
+BFO:0000011,spatiotemporal region,2,occurrent
+OGMS:0000059,etiological process,3,process
+BFO:0000182,history,3,process
+BFO:0000144,process profile,3,process

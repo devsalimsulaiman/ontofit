@@ -1,0 +1,657 @@
+{
+  "ontology": "SEPON",
+  "source": "OWL:/tmp/owl/SEPON.owx",
+  "structure": {
+    "classes": 1908,
+    "deprecated": 0,
+    "subclass_links": 2306,
+    "roots": [
+      {
+        "id": "http://purl.bioontology.org/ontology/ICD9CM/995.91",
+        "label": "Sepsis",
+        "children": 5
+      }
+    ],
+    "orphans": 0,
+    "orphan_examples": [],
+    "leaves": 1473,
+    "leaf_share": 0.772,
+    "max_depth": 21,
+    "mean_depth": 6.51,
+    "median_depth": 7.0,
+    "depth_histogram": {
+      "0": 1,
+      "1": 5,
+      "2": 29,
+      "3": 68,
+      "4": 186,
+      "5": 198,
+      "6": 426,
+      "7": 471,
+      "8": 330,
+      "9": 136,
+      "10": 30,
+      "11": 7,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15": 4,
+      "16": 1,
+      "17": 2,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1
+    },
+    "mean_children_nonleaf": 5.3,
+    "single_child_classes": 109,
+    "classes_over_25_children": 10,
+    "multi_parent_classes": 303,
+    "cycles": 0,
+    "namespaces": {
+      "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#": 1339,
+      "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#": 532,
+      "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology/": 36,
+      "http://purl.bioontology.org/ontology/ICD9CM/": 1
+    },
+    "properties": 16,
+    "property_labels": [
+      "Caused_By",
+      "Differential_Diagnosis",
+      "Drug_Target",
+      "Has_Complication",
+      "Has_Diagnostic_Biomarker",
+      "Has_Diagnostic_Imaging",
+      "Has_Disease",
+      "Has_Drug",
+      "Has_Prognostic_Biomarker",
+      "Has_Surgery",
+      "Has_Symptom",
+      "Is_Part_Of",
+      "Protein_Protein_Interaction",
+      "Related_Gene_Is",
+      "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#drug_name",
+      "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#has_age"
+    ],
+    "class_relations": 2,
+    "class_relation_predicates": {
+      "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Related_Gene_Is": 2
+    },
+    "classes_in_relations": 2,
+    "top_branches": [
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Etiology",
+        "label": "Etiology",
+        "root": "Sepsis",
+        "descendants": 1205,
+        "leaf_share": 0.756,
+        "max_depth": 21
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Diagnostic_Procedure",
+        "label": "Diagnostic Procedure",
+        "root": "Sepsis",
+        "descendants": 449,
+        "leaf_share": 0.902,
+        "max_depth": 12
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Therapeutic_Procedure",
+        "label": "Therapeutic Procedure",
+        "root": "Sepsis",
+        "descendants": 252,
+        "leaf_share": 0.77,
+        "max_depth": 9
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Prognosis",
+        "label": "Prognostic Procedure",
+        "root": "Sepsis",
+        "descendants": 190,
+        "leaf_share": 0.968,
+        "max_depth": 10
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Public_Health_Practice",
+        "label": "Public Health Practice",
+        "root": "Sepsis",
+        "descendants": 157,
+        "leaf_share": 0.643,
+        "max_depth": 21
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Prediction_of_Response_to_Therapy",
+        "label": "Prediction of Response to Therapy",
+        "depth": 2,
+        "parent": "Prognostic Procedure"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Sepsis_Prognosis",
+        "label": "Prognostic Prediction",
+        "depth": 2,
+        "parent": "Prognostic Procedure"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Contact_Tracing",
+        "label": "Contact Tracing",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Disease_Notification",
+        "label": "Disease Notification",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Fumigation",
+        "label": "Fumigation",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Mandatory_Testing",
+        "label": "Mandatory Testing",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Pest_Control",
+        "label": "Pest Control",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Physical_Distancing",
+        "label": "Physical Distancing",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Quarantine",
+        "label": "Quarantine",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Sanitation",
+        "label": "Sanitation",
+        "depth": 2,
+        "parent": "Public Health Practice"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Uninsured_Medical_Expenses",
+        "label": "Medical Costs",
+        "depth": 2,
+        "parent": "Therapeutic Procedure"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Adult_Sepsis",
+        "label": "Adult Sepsis",
+        "depth": 3,
+        "parent": "Age Subtype"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Paediatric_Sepsis",
+        "label": "Pediatric Sepsis",
+        "depth": 3,
+        "parent": "Age Subtype"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Diagnostic_Factor",
+        "label": "Diagnostic Factor",
+        "depth": 3,
+        "parent": "Clinical Assessment Indicator"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Global_Burden_of_Disease",
+        "label": "Global Burden of Disease",
+        "depth": 3,
+        "parent": "Epidemiology"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Trauma",
+        "label": "Trauma",
+        "depth": 3,
+        "parent": "Exogenous Etiology"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Blood_Safety",
+        "label": "Blood Safety",
+        "depth": 3,
+        "parent": "Infection Control"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Infection_Control,_Dental",
+        "label": "Infection Control, Dental",
+        "depth": 3,
+        "parent": "Infection Control"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Patient_Isolation",
+        "label": "Patient Isolation",
+        "depth": 3,
+        "parent": "Infection Control"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Cell_Culture_Procedure",
+        "label": "Cell Culture Procedure",
+        "depth": 3,
+        "parent": "Laboratory Test"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Immunology_Test",
+        "label": "Immunology Test",
+        "depth": 3,
+        "parent": "Laboratory Test"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Microbiology_Test",
+        "label": "Microbiology Test",
+        "depth": 3,
+        "parent": "Laboratory Test"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Immunophenotype",
+        "label": "Immunophenotype",
+        "depth": 3,
+        "parent": "Phenotype"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Inflammatory_Phenotype",
+        "label": "Inflammatory Phenotype",
+        "depth": 3,
+        "parent": "Phenotype"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Leukocyte_Phenotyping",
+        "label": "Leukocyte Phenotyping",
+        "depth": 3,
+        "parent": "Phenotype"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#First_Aid",
+        "label": "First Aid",
+        "depth": 3,
+        "parent": "Therapy"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Management_of_Body_Temperature",
+        "label": "Management of Body Temperature",
+        "depth": 3,
+        "parent": "Therapy"
+      },
+      {
+        "id": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Water-Electrolyte_Balance",
+        "label": "Water-Electrolyte Balance",
+        "depth": 3,
+        "parent": "Therapy"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 0,
+    "duplicate_labels": 0,
+    "duplicate_examples": [],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 1,
+        "examples": [
+          "Surviving Sepsis Campaign：International Guidelines for Management of Sepsis and Septic Shock 2021"
+        ]
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "casing": {
+      "Title Case": 1096,
+      "Sentence case": 41,
+      "mixed": 5
+    }
+  },
+  "annotations": {
+    "classes": 1908,
+    "individuals": 578,
+    "punned_individuals": 578,
+    "with_definition": 0.851,
+    "with_synonym": 0.982,
+    "with_distinct_synonym": 0.73,
+    "with_xref": 0.002,
+    "with_source_reference": 0.938,
+    "reference_targets": {
+      "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#": 1572,
+      "http://purl.obolibrary.org/obo/": 78,
+      "http://purl.bioontology.org/ontology/MESH/": 59,
+      "http://purl.bioontology.org/ontology/SNOMEDCT/": 28,
+      "free text": 17,
+      "http://identifiers.org/hgnc/": 11,
+      "http://purl.bioontology.org/ontology/OMIM/": 7,
+      "http://purl.jp/bio/4/id/": 6
+    }
+  },
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "alpha",
+      "result": "fail"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "fail"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "fail"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "Zhang Chi (West China Hospital, Sichuan University)",
+      "result": "pass"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "2024-05-14 (31 months ago)",
+      "result": "fail"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 18,
+        "core": 1,
+        "fuzzy": 2,
+        "related": 4,
+        "none": 13
+      },
+      "covered": 21,
+      "coverage": 0.553,
+      "covered_but_leaf": 18,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 6,
+          "total": 7,
+          "coverage": 0.857
+        },
+        "coagulation": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "condition": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        },
+        "infection": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "liver": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "metabolic": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "neurological": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "respiratory": {
+          "covered": 3,
+          "total": 4,
+          "coverage": 0.75
+        },
+        "score": {
+          "covered": 2,
+          "total": 10,
+          "coverage": 0.2
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 39,
+        "core": 6,
+        "fuzzy": 0,
+        "related": 6,
+        "none": 27
+      },
+      "covered": 45,
+      "coverage": 0.577,
+      "covered_but_leaf": 38,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 3,
+          "total": 8,
+          "coverage": 0.375
+        },
+        "demographic": {
+          "covered": 4,
+          "total": 5,
+          "coverage": 0.8
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 24,
+          "total": 29,
+          "coverage": 0.828
+        },
+        "microbiology": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "neurological": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        },
+        "outcome": {
+          "covered": 2,
+          "total": 3,
+          "coverage": 0.667
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "treatment": {
+          "covered": 2,
+          "total": 4,
+          "coverage": 0.5
+        },
+        "vital": {
+          "covered": 6,
+          "total": 7,
+          "coverage": 0.857
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 20,
+        "core": 0,
+        "fuzzy": 1,
+        "related": 10,
+        "none": 81
+      },
+      "covered": 21,
+      "coverage": 0.188,
+      "covered_but_leaf": 18,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 2,
+          "total": 4,
+          "coverage": 0.5
+        },
+        "adjunctive therapies": {
+          "covered": 1,
+          "total": 20,
+          "coverage": 0.05
+        },
+        "antimicrobials": {
+          "covered": 3,
+          "total": 16,
+          "coverage": 0.188
+        },
+        "diagnostics": {
+          "covered": 2,
+          "total": 7,
+          "coverage": 0.286
+        },
+        "fluids": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 1,
+          "total": 4,
+          "coverage": 0.25
+        },
+        "inotropes": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 2,
+          "total": 8,
+          "coverage": 0.25
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 4,
+          "total": 10,
+          "coverage": 0.4
+        },
+        "ventilation": {
+          "covered": 4,
+          "total": 15,
+          "coverage": 0.267
+        }
+      }
+    }
+  }
+}

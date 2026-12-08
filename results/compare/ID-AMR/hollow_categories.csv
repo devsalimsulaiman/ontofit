@@ -1,0 +1,24 @@
+id,label,depth,parent
+http://purl.org/zonmw/covid19/10122,economic data,1,data
+http://purl.org/zonmw/covid19/10127,environmental data,1,data
+http://purl.org/zonmw/id-amr/10198,experimental data,1,data
+http://purl.org/zonmw/id-amr/10209,national registries data,1,data
+http://purl.org/zonmw/id-amr/10163,pre-analytical data,1,data
+http://purl.org/zonmw/id-amr/10197,quality data,1,data
+http://purl.org/zonmw/covid19/10125,survey data,1,data
+http://purl.org/zonmw/id-amr/10074,taxonomical data,1,data
+http://purl.org/zonmw/id-amr/10066,aquaculture,2,animal
+http://purl.org/zonmw/id-amr/10063,companion animal,2,animal
+http://purl.org/zonmw/id-amr/10061,insect,2,animal
+http://purl.org/zonmw/id-amr/10060,poultry,2,animal
+http://purl.org/zonmw/id-amr/10062,wildlife,2,animal
+http://purl.org/zonmw/id-amr/10192,clinical records,2,health data
+http://purl.org/zonmw/id-amr/10070,complete medical records,2,health data
+http://purl.org/zonmw/id-amr/10072,data regarding antimicrobial resistance,2,health data
+http://purl.org/zonmw/id-amr/10069,diagnostics usage data,2,health data
+http://purl.org/zonmw/id-amr/10068,epidemiological data,2,health data
+http://purl.org/zonmw/id-amr/10193,follow-up records,2,health data
+http://purl.org/zonmw/id-amr/10194,monitoring data,2,health data
+http://purl.org/zonmw/id-amr/10195,surveillance data,2,health data
+http://purl.org/zonmw/covid19/10114,treatment data,2,health data
+http://purl.org/zonmw/id-amr/10196,patient ethnicity data,2,personal information data

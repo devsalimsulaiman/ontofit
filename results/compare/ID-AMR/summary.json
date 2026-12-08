@@ -1,0 +1,2458 @@
+{
+  "ontology": "ID-AMR",
+  "source": "KGX:/tmp/kgcache/kgx/ID-AMR",
+  "structure": {
+    "classes": 332,
+    "deprecated": 0,
+    "subclass_links": 265,
+    "roots": [
+      {
+        "id": "http://purl.org/zonmw/generic/10004",
+        "label": "population group",
+        "children": 14
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10162",
+        "label": "quality control of biomaterials",
+        "children": 4
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10225",
+        "label": "consent restriction",
+        "children": 7
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10096",
+        "label": "animal disease",
+        "children": 7
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10107",
+        "label": "detailed type of specimen",
+        "children": 47
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10001",
+        "label": "focus area",
+        "children": 14
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10097",
+        "label": "plant disease",
+        "children": 8
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10159",
+        "label": "http://purl.org/zonmw/covid19/10159",
+        "children": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10179",
+        "label": "quality control of microbiological material",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10013",
+        "label": "http://purl.org/zonmw/generic/10013",
+        "children": 10
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10165",
+        "label": "http://purl.org/zonmw/covid19/10165",
+        "children": 4
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10009",
+        "label": "specimen",
+        "children": 12
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10221",
+        "label": "collection status",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10265",
+        "label": "centrifugation information",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10003",
+        "label": "temporal scope",
+        "children": 6
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10261",
+        "label": "funding type",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10163",
+        "label": "http://purl.org/zonmw/covid19/10163",
+        "children": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10155",
+        "label": "isolation source",
+        "children": 7
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10008",
+        "label": "organism",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10164",
+        "label": "quality management of pre-analytical data",
+        "children": 2
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10233",
+        "label": "access condition",
+        "children": 7
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10241",
+        "label": "time frame",
+        "children": 4
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10017",
+        "label": "environment",
+        "children": 5
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10266",
+        "label": "viability frequency",
+        "children": 4
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10005",
+        "label": "data",
+        "children": 11
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10084",
+        "label": "domain",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10011",
+        "label": "macromolecule",
+        "children": 2
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10264",
+        "label": "storage information",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10210",
+        "label": "organisation level",
+        "children": 7
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10246",
+        "label": "data quality",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10162",
+        "label": "http://purl.org/zonmw/covid19/10162",
+        "children": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10158",
+        "label": "http://purl.org/zonmw/covid19/10158",
+        "children": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10157",
+        "label": "http://purl.org/zonmw/covid19/10157",
+        "children": 2
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10154",
+        "label": "http://purl.org/zonmw/covid19/10154",
+        "children": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10160",
+        "label": "http://purl.org/zonmw/covid19/10160",
+        "children": 1
+      }
+    ],
+    "orphans": 53,
+    "orphan_examples": [
+      "http://purl.bioontology.org/ontology/SNOMEDCT/77012006",
+      "ZonMW Project Controlled Vocabulary of Variables",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/22836000",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/420135007",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/433871000124101",
+      "http://purl.bioontology.org/ontology/LNC/LA4277-5",
+      "deprecated",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/119344008",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/440229008",
+      "OBO:AGRO_00000325",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/782971002",
+      "dct:source",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/2778004",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/258450006",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/67922002",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/12499000",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/119301009",
+      "https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C14283",
+      "http://purl.bioontology.org/ontology/SNOMEDCT/122575003",
+      "http://purl.jp/bio/4/id/200906074151720668"
+    ],
+    "leaves": 233,
+    "leaf_share": 0.835,
+    "max_depth": 3,
+    "mean_depth": 1.11,
+    "median_depth": 1,
+    "depth_histogram": {
+      "0": 35,
+      "1": 195,
+      "2": 32,
+      "3": 17
+    },
+    "mean_children_nonleaf": 5.76,
+    "single_child_classes": 9,
+    "classes_over_25_children": 1,
+    "multi_parent_classes": 21,
+    "cycles": 0,
+    "namespaces": {
+      "http://purl.org/zonmw/id-amr/": 245,
+      "http://purl.bioontology.org/ontology/SNOMEDCT/": 36,
+      "http://purl.org/zonmw/covid19/": 23,
+      "http://purl.org/zonmw/generic/": 13,
+      "dct:": 4,
+      "https://ncithesaurus.nci.nih.gov/ncitbrowser/": 3,
+      "pav:": 3,
+      "http://purl.bioontology.org/ontology/LNC/": 1,
+      "OBO:": 1,
+      "http://purl.jp/bio/4/id/": 1,
+      "STY:": 1,
+      "NCIT:": 1
+    },
+    "properties": 0,
+    "property_labels": [],
+    "class_relations": 46,
+    "class_relation_predicates": {
+      "skos:exactMatch": 43,
+      "dct:source": 3
+    },
+    "classes_in_relations": 87,
+    "top_branches": [
+      {
+        "id": "http://purl.org/zonmw/generic/10025",
+        "label": "animal",
+        "root": "organism",
+        "descendants": 18,
+        "leaf_share": 0.944,
+        "max_depth": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10108",
+        "label": "health data",
+        "root": "data",
+        "descendants": 15,
+        "leaf_share": 0.8,
+        "max_depth": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10098",
+        "label": "plant",
+        "root": "organism",
+        "descendants": 7,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.org/zonmw/generic/10024",
+        "label": "microorganism",
+        "root": "organism",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10262",
+        "label": "personal information data",
+        "root": "data",
+        "descendants": 4,
+        "leaf_share": 0.75,
+        "max_depth": 3
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10132",
+        "label": "audiovisual data",
+        "root": "data",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10032",
+        "label": "subject with risk of infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10035",
+        "label": "subject having antimicrobial treatment",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10040",
+        "label": "infectious agent",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10039",
+        "label": "subject by sex",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10028",
+        "label": "subject with an infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10036",
+        "label": "subject having vaccination",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10038",
+        "label": "subject by age",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10033",
+        "label": "subject with risk of bacterial infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10030",
+        "label": "subject with a viral infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10029",
+        "label": "subject with a bacterial infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10041",
+        "label": "infectious agent having antimicrobial resistance",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10034",
+        "label": "subject with risk of viral infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10037",
+        "label": "subject having other treatments",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10031",
+        "label": "subject with an unknown infection",
+        "root": "population group",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10187",
+        "label": "integrity of nucleic acids",
+        "root": "quality control of biomaterials",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10165",
+        "label": "concentration of molecular or cellular derivatives",
+        "root": "quality control of biomaterials",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10167",
+        "label": "amplifiablility of nucleic acids",
+        "root": "quality control of biomaterials",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10166",
+        "label": "purity of nucleic acids",
+        "root": "quality control of biomaterials",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10228",
+        "label": "export restriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10232",
+        "label": "scope of use restriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10230",
+        "label": "human genetic analysis restriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10227",
+        "label": "disease area restriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10229",
+        "label": "genetic analysis restriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10231",
+        "label": "project specific restriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10226",
+        "label": "commerial resctriction",
+        "root": "consent restriction",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10253",
+        "label": "viral disease",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10259",
+        "label": "parasite disease",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10260",
+        "label": "non-infectious disease",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10256",
+        "label": "nematode disease",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10254",
+        "label": "bacterial disease",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10255",
+        "label": "fungal disease",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10258",
+        "label": "disease caused by insects",
+        "root": "animal disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10149",
+        "label": "tears",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10133",
+        "label": "nails",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10140",
+        "label": "pleural fluid",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10148",
+        "label": "synovial fluid",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10145",
+        "label": "solid tissue",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10154",
+        "label": "urine, timed",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10138",
+        "label": "plasma, double spun",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10114",
+        "label": "bronchoalveolar lavage",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10126",
+        "label": "dental pulp",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10125",
+        "label": "density-gradient-centrifugation-separated mononuclear cells, viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10118",
+        "label": "cells from non blood specimen type (e.g. ascites, amniotic), non-viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10131",
+        "label": "fresh cells from non-blood specimen type (e.g. biopsy)",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10153",
+        "label": "urine, random",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10150",
+        "label": "teeth",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10129",
+        "label": "enriched (physicochemically) circulating tumor cells",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10111",
+        "label": "bone",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10136",
+        "label": "non-density-gradient-centrifugation-separated buffy coat, viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10116",
+        "label": "cells from fine needle aspirate",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10113",
+        "label": "breast milk",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10144",
+        "label": "serum",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10108",
+        "label": "amniotic fluid",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10142",
+        "label": "saliva",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10152",
+        "label": "urine, first morning",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10123",
+        "label": "cord blood",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10109",
+        "label": "ascites fluid",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10134",
+        "label": "nasal washing",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10146",
+        "label": "sputum",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10151",
+        "label": "urine, 24 h",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10124",
+        "label": "density-gradient-centrifugation-separated mononuclear cells, non viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10130",
+        "label": "fresh cells from non-blood specimen type",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10147",
+        "label": "stool",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10143",
+        "label": "semen",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10137",
+        "label": "placenta",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10112",
+        "label": "bone marrow aspirate",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10110",
+        "label": "blood (whole)",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10117",
+        "label": "cells from laser capture microdissected tissue",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10127",
+        "label": "disrupted tissue, non-viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10135",
+        "label": "non-density-gradient-centrifugation-separated buffy coat, non-viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10122",
+        "label": "cerebrospinal fluid",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10121",
+        "label": "cells from non-blood specimen type (e.g. dissociated tissue), viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10128",
+        "label": "dried whole blood (e.g. guthrie cards)",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10141",
+        "label": "red blood cells",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10115",
+        "label": "buccal cells",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10132",
+        "label": "hair",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10139",
+        "label": "plasma, single spun",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10120",
+        "label": "cells from non-blood specimen type (e.g. dissociated tissue), non-viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10119",
+        "label": "cells from non blood specimen type (e.g. ascites, amniotic), viable",
+        "root": "detailed type of specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10001",
+        "label": "therapeutics",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10009",
+        "label": "zoonotic disease",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10013",
+        "label": "prudent use",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10007",
+        "label": "infection prevention",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10005",
+        "label": "intervention",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10011",
+        "label": "prion disease",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10232",
+        "label": "diagnostics",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10008",
+        "label": "stewardship",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10002",
+        "label": "surveillance",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10012",
+        "label": "microbiome",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10010",
+        "label": "vector-borne disease",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10087",
+        "label": "outbreak",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10004",
+        "label": "transmission",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10006",
+        "label": "preparedness and response",
+        "root": "focus area",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10253",
+        "label": "viral disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10259",
+        "label": "parasite disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10260",
+        "label": "non-infectious disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10256",
+        "label": "nematode disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10254",
+        "label": "bacterial disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10255",
+        "label": "fungal disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10258",
+        "label": "disease caused by insects",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10257",
+        "label": "phytoplasma disease",
+        "root": "plant disease",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10143",
+        "label": "semen",
+        "root": "http://purl.org/zonmw/covid19/10159",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10180",
+        "label": "authenticity of microbiological material",
+        "root": "quality control of microbiological material",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10182",
+        "label": "viability of microbiological material",
+        "root": "quality control of microbiological material",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10181",
+        "label": "purity of microbiological material",
+        "root": "quality control of microbiological material",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10205",
+        "label": "quality control",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10200",
+        "label": "data analysis",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10201",
+        "label": "data integration",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10208",
+        "label": "communication",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10206",
+        "label": "regulatory",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10203",
+        "label": "FAIRification service",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10204",
+        "label": "providing reference materials",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10202",
+        "label": "digital imaging",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10199",
+        "label": "biospecimen processing",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10207",
+        "label": "training",
+        "root": "http://purl.org/zonmw/generic/10013",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10153",
+        "label": "urine, random",
+        "root": "http://purl.org/zonmw/covid19/10165",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10152",
+        "label": "urine, first morning",
+        "root": "http://purl.org/zonmw/covid19/10165",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10151",
+        "label": "urine, 24 h",
+        "root": "http://purl.org/zonmw/covid19/10165",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10154",
+        "label": "urine, timed",
+        "root": "http://purl.org/zonmw/covid19/10165",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10095",
+        "label": "specimen of unknown material",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10096",
+        "label": "stool specimen",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10091",
+        "label": "cerebrospinal fluid sample",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10089",
+        "label": "blood specimen",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10088",
+        "label": "biopsy sample",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10097",
+        "label": "synovial fluid specimen",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10098",
+        "label": "urine specimen",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10093",
+        "label": "skin swab",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10092",
+        "label": "respiratory sample",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10090",
+        "label": "bronchoalveolar lavage fluid sample",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10094",
+        "label": "specimen from geinital system",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10099",
+        "label": "body fluid sample",
+        "root": "specimen",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10223",
+        "label": "in progress",
+        "root": "collection status",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10222",
+        "label": "not started",
+        "root": "collection status",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10224",
+        "label": "completed",
+        "root": "collection status",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10171",
+        "label": "pre-centrifugation conditions",
+        "root": "centrifugation information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10172",
+        "label": "centrifugation conditions",
+        "root": "centrifugation information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10173",
+        "label": "post-centrifugation conditions",
+        "root": "centrifugation information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10037",
+        "label": "aftercare phase",
+        "root": "temporal scope",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10021",
+        "label": "diagnostic phase",
+        "root": "temporal scope",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10025",
+        "label": "free-from-disease phase",
+        "root": "temporal scope",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10024",
+        "label": "disease phase",
+        "root": "temporal scope",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10022",
+        "label": "screening phase",
+        "root": "temporal scope",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10023",
+        "label": "intervention phase",
+        "root": "temporal scope",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10219",
+        "label": "private funding",
+        "root": "funding type",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10220",
+        "label": "charity of philanthropic funding",
+        "root": "funding type",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10218",
+        "label": "public funding",
+        "root": "funding type",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10149",
+        "label": "tears",
+        "root": "http://purl.org/zonmw/covid19/10163",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10159",
+        "label": "plant specimen",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10188",
+        "label": "food specimen",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10157",
+        "label": "animal material",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10161",
+        "label": "biomedical device",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10160",
+        "label": "solution",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10158",
+        "label": "specimen from environment",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10156",
+        "label": "human material",
+        "root": "isolation source",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10263",
+        "label": "centrifugation",
+        "root": "quality management of pre-analytical data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10262",
+        "label": "storage",
+        "root": "quality management of pre-analytical data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10239",
+        "label": "access restricted at present",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10235",
+        "label": "open to applicants",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10237",
+        "label": "open only through collaboration",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10234",
+        "label": "open to everyone",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10236",
+        "label": "open in response to specific calls",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10238",
+        "label": "data access only",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10240",
+        "label": "closed to access",
+        "root": "access condition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10243",
+        "label": "up to one year",
+        "root": "time frame",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10242",
+        "label": "up to one month",
+        "root": "time frame",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10245",
+        "label": "three years or longer",
+        "root": "time frame",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10244",
+        "label": "up to three years",
+        "root": "time frame",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10044",
+        "label": "wastewater",
+        "root": "environment",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10042",
+        "label": "soil",
+        "root": "environment",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10043",
+        "label": "soil-waste",
+        "root": "environment",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10045",
+        "label": "water",
+        "root": "environment",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10046",
+        "label": "air",
+        "root": "environment",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10186",
+        "label": "less frequently",
+        "root": "viability frequency",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10183",
+        "label": "once every year",
+        "root": "viability frequency",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10185",
+        "label": "every five years",
+        "root": "viability frequency",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10184",
+        "label": "every two years",
+        "root": "viability frequency",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10197",
+        "label": "quality data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10198",
+        "label": "experimental data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10127",
+        "label": "environmental data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10074",
+        "label": "taxonomical data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10125",
+        "label": "survey data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10163",
+        "label": "pre-analytical data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10122",
+        "label": "economic data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10209",
+        "label": "national registries data",
+        "root": "data",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10015",
+        "label": "human domain",
+        "root": "domain",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10018",
+        "label": "environmental domain",
+        "root": "domain",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10016",
+        "label": "animal domain",
+        "root": "domain",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10086",
+        "label": "antibody",
+        "root": "macromolecule",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10085",
+        "label": "protein",
+        "root": "macromolecule",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10170",
+        "label": "type of primary container",
+        "root": "storage information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10174",
+        "label": "storage temperature for long-term preservation",
+        "root": "storage information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10168",
+        "label": "storage format for long-term preservation",
+        "root": "storage information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10211",
+        "label": "university faculty",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10212",
+        "label": "university hospital",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10216",
+        "label": "reference centre",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10214",
+        "label": "research group",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10217",
+        "label": "company department",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10215",
+        "label": "specific research project",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10213",
+        "label": "laboratory",
+        "root": "organisation level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10249",
+        "label": "data accuracy",
+        "root": "data quality",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10247",
+        "label": "data plausibility",
+        "root": "data quality",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10248",
+        "label": "data completeness",
+        "root": "data quality",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10146",
+        "label": "sputum",
+        "root": "http://purl.org/zonmw/covid19/10162",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10142",
+        "label": "saliva",
+        "root": "http://purl.org/zonmw/covid19/10158",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10138",
+        "label": "plasma, double spun",
+        "root": "http://purl.org/zonmw/covid19/10157",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10139",
+        "label": "plasma, single spun",
+        "root": "http://purl.org/zonmw/covid19/10157",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10123",
+        "label": "cord blood",
+        "root": "http://purl.org/zonmw/covid19/10154",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10128",
+        "label": "dried whole blood (e.g. guthrie cards)",
+        "root": "http://purl.org/zonmw/covid19/10154",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10110",
+        "label": "blood (whole)",
+        "root": "http://purl.org/zonmw/covid19/10154",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10144",
+        "label": "serum",
+        "root": "http://purl.org/zonmw/covid19/10160",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "http://purl.org/zonmw/covid19/10122",
+        "label": "economic data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10127",
+        "label": "environmental data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10198",
+        "label": "experimental data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10209",
+        "label": "national registries data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10163",
+        "label": "pre-analytical data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10197",
+        "label": "quality data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10125",
+        "label": "survey data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10074",
+        "label": "taxonomical data",
+        "depth": 1,
+        "parent": "data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10066",
+        "label": "aquaculture",
+        "depth": 2,
+        "parent": "animal"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10063",
+        "label": "companion animal",
+        "depth": 2,
+        "parent": "animal"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10061",
+        "label": "insect",
+        "depth": 2,
+        "parent": "animal"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10060",
+        "label": "poultry",
+        "depth": 2,
+        "parent": "animal"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10062",
+        "label": "wildlife",
+        "depth": 2,
+        "parent": "animal"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10192",
+        "label": "clinical records",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10070",
+        "label": "complete medical records",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10072",
+        "label": "data regarding antimicrobial resistance",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10069",
+        "label": "diagnostics usage data",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10068",
+        "label": "epidemiological data",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10193",
+        "label": "follow-up records",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10194",
+        "label": "monitoring data",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10195",
+        "label": "surveillance data",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/covid19/10114",
+        "label": "treatment data",
+        "depth": 2,
+        "parent": "health data"
+      },
+      {
+        "id": "http://purl.org/zonmw/id-amr/10196",
+        "label": "patient ethnicity data",
+        "depth": 2,
+        "parent": "personal information data"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 60,
+    "duplicate_labels": 0,
+    "duplicate_examples": [],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "casing": {
+      "Sentence case": 183,
+      "Title Case": 1
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "",
+      "result": "fail"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "1.2.1",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "http://purl.org/zonmw/id-amr/",
+      "result": "pass"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 37
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 1,
+        "core": 1,
+        "fuzzy": 0,
+        "related": 3,
+        "none": 73
+      },
+      "covered": 2,
+      "coverage": 0.026,
+      "covered_but_leaf": 2,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 2,
+          "total": 29,
+          "coverage": 0.069
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 111
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 0,
+          "total": 20,
+          "coverage": 0.0
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 0,
+          "total": 15,
+          "coverage": 0.0
+        }
+      }
+    }
+  }
+}

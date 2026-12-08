@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use ontofit, please cite it as below."
+title: "ontofit: fitness-for-use audit of biomedical ontologies"
+type: software
+version: 0.1.0
+license: MIT
+# doi: 10.5281/zenodo.XXXXXXX   (add after the Zenodo release)
+# repository-code: https://github.com/GITHUB-USERNAME/ontofit
+authors:
+  - family-names: "Sulaiman"
+    given-names: "Salim Liman"
+    email: "salim_26003832@utp.edu.my"
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
+    orcid: "https://orcid.org/0009-0006-0130-995X"
+  - family-names: "Che Lah"
+    given-names: "Nur Syadhila"
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
+  - family-names: "Haron"
+    given-names: "Nazleeni Samiha Bt"
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
+  - family-names: "Garba"
+    given-names: "Aliyu"
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia; Department of Computer Science, Ahmadu Bello University, Zaria, Nigeria"
+  - family-names: "Sulaiman"
+    given-names: "Abdullahi Babamini"
+    affiliation: "Department of Obstetrics and Gynecology, Federal Medical Centre, Bida, Nigeria"
+  - family-names: "Idris"
+    given-names: "Ibrahim"
+    affiliation: "IBB Specialist Hospital, Minna, Nigeria"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+keywords: [ontology, ontology evaluation, sepsis, BioPortal, FAIR, Sepsis-3]

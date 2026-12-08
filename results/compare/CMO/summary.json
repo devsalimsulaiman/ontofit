@@ -1,0 +1,1453 @@
+{
+  "ontology": "CMO",
+  "source": "KGX:/tmp/kgcache/kgx/CMO",
+  "structure": {
+    "classes": 4206,
+    "deprecated": 0,
+    "subclass_links": 4875,
+    "roots": [
+      {
+        "id": "CMO:0000000",
+        "label": "clinical measurement",
+        "children": 27
+      },
+      {
+        "id": "CMO:0000704",
+        "label": "blood vessel distensibility",
+        "children": 1
+      },
+      {
+        "id": "CMO:0001818",
+        "label": "calculated weight of islet beta cells in duodenal region of pancreas",
+        "children": 1
+      },
+      {
+        "id": "CMO:0001819",
+        "label": "calculated weight of islet beta cells in splenic region of pancreas",
+        "children": 1
+      },
+      {
+        "id": "CMO:0002133",
+        "label": "calculated voluntary body movement measurement",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003369",
+        "label": "forebrain ribonucleic acid level",
+        "children": 2
+      },
+      {
+        "id": "CMO:0003929",
+        "label": "midbrain ribonucleic acid level",
+        "children": 3
+      },
+      {
+        "id": "CMO:0003084",
+        "label": "retinal inner layer thickness",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003083",
+        "label": "retinal outer layer thickness",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003732",
+        "label": "blood asymmetric dimethylarginine level",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003733",
+        "label": "blood symmetric dimethylarginine level",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003365",
+        "label": "hippocampus proper ribonucleic acid level",
+        "children": 2
+      },
+      {
+        "id": "CMO:0003368",
+        "label": "telencephalon ribonucleic acid level",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003384",
+        "label": "frontal cortex ribonucleic acid level",
+        "children": 2
+      },
+      {
+        "id": "CMO:0003303",
+        "label": "hippocampal formation ribonucleic acid level",
+        "children": 1
+      },
+      {
+        "id": "CMO:0003326",
+        "label": "medulla oblongata ribonucleic acid level",
+        "children": 1
+      }
+    ],
+    "orphans": 123,
+    "orphan_examples": [
+      "OBO:cmo#has_component",
+      "part_of",
+      "obsolete kidney ribonucleic acid composition measurement",
+      "obsolete retina cell count",
+      "obsolete serum total immunoglobulin E level",
+      "obsolete mean corpuscular hemoglobin level",
+      "obsolete peripheral nervous system ribonucleic acid composition measurement",
+      "obsolete liver/biliary morphological measurement",
+      "obsolete blood globulin measurement",
+      "obsolete pancreatic islet area to total pancreatic area ratio",
+      "obsolete plasma E. coli specific antibody measurement",
+      "longest distance run on treadmill",
+      "obsolete number of prompted entries into a discrete space in an experimental apparatus",
+      "brain meninx ribonucleic acid level",
+      "obsolete serum globulin measurement",
+      "obsolete heart left ventricle wet weight",
+      "obsolete sperm count",
+      "temporal lobe ribonucleic acid level",
+      "sinoatrial node ribonucleic acid level",
+      "combined pituitary and diencephalon ribonucleic acid level"
+    ],
+    "leaves": 2116,
+    "leaf_share": 0.518,
+    "max_depth": 13,
+    "mean_depth": 5.62,
+    "median_depth": 6,
+    "depth_histogram": {
+      "0": 16,
+      "1": 46,
+      "2": 162,
+      "3": 341,
+      "4": 650,
+      "5": 727,
+      "6": 820,
+      "7": 644,
+      "8": 371,
+      "9": 183,
+      "10": 86,
+      "11": 29,
+      "12": 7,
+      "13": 1
+    },
+    "mean_children_nonleaf": 2.48,
+    "single_child_classes": 803,
+    "classes_over_25_children": 4,
+    "multi_parent_classes": 760,
+    "cycles": 0,
+    "namespaces": {
+      "CMO:": 4200,
+      "OBO:": 3,
+      "OBO:cmo#": 2,
+      "https://creativecommons.org/licenses/by/4.0/": 1
+    },
+    "properties": 1,
+    "property_labels": [
+      "OBO:cmo.owl"
+    ],
+    "class_relations": 134,
+    "class_relation_predicates": {
+      "OBO:cmo#part_of": 75,
+      "IAO:0100001": 54,
+      "OBO:cmo#has_component": 5
+    },
+    "classes_in_relations": 215,
+    "top_branches": [
+      {
+        "id": "CMO:0000669",
+        "label": "organ measurement",
+        "root": "clinical measurement",
+        "descendants": 1288,
+        "leaf_share": 0.509,
+        "max_depth": 11
+      },
+      {
+        "id": "CMO:0000021",
+        "label": "body morphological measurement",
+        "root": "clinical measurement",
+        "descendants": 1047,
+        "leaf_share": 0.532,
+        "max_depth": 11
+      },
+      {
+        "id": "CMO:0000035",
+        "label": "blood measurement",
+        "root": "clinical measurement",
+        "descendants": 906,
+        "leaf_share": 0.524,
+        "max_depth": 13
+      },
+      {
+        "id": "CMO:0000001",
+        "label": "cardiovascular measurement",
+        "root": "clinical measurement",
+        "descendants": 564,
+        "leaf_share": 0.521,
+        "max_depth": 10
+      },
+      {
+        "id": "CMO:0000107",
+        "label": "tissue composition measurement",
+        "root": "clinical measurement",
+        "descendants": 430,
+        "leaf_share": 0.595,
+        "max_depth": 11
+      },
+      {
+        "id": "CMO:0000080",
+        "label": "renal/urinary measurement",
+        "root": "clinical measurement",
+        "descendants": 356,
+        "leaf_share": 0.593,
+        "max_depth": 11
+      },
+      {
+        "id": "CMO:0001579",
+        "label": "immune system measurement",
+        "root": "clinical measurement",
+        "descendants": 280,
+        "leaf_share": 0.432,
+        "max_depth": 13
+      },
+      {
+        "id": "CMO:0001232",
+        "label": "nervous system measurement",
+        "root": "clinical measurement",
+        "descendants": 261,
+        "leaf_share": 0.46,
+        "max_depth": 11
+      },
+      {
+        "id": "CMO:0001149",
+        "label": "disease population measurement",
+        "root": "clinical measurement",
+        "descendants": 230,
+        "leaf_share": 0.513,
+        "max_depth": 10
+      },
+      {
+        "id": "CMO:0000916",
+        "label": "musculoskeletal system measurement",
+        "root": "clinical measurement",
+        "descendants": 228,
+        "leaf_share": 0.531,
+        "max_depth": 10
+      },
+      {
+        "id": "CMO:0000227",
+        "label": "cell measurement",
+        "root": "clinical measurement",
+        "descendants": 219,
+        "leaf_share": 0.502,
+        "max_depth": 12
+      },
+      {
+        "id": "CMO:0000783",
+        "label": "endocrine/exocrine system measurement",
+        "root": "clinical measurement",
+        "descendants": 171,
+        "leaf_share": 0.585,
+        "max_depth": 10
+      },
+      {
+        "id": "CMO:0000341",
+        "label": "tumor measurement",
+        "root": "clinical measurement",
+        "descendants": 157,
+        "leaf_share": 0.503,
+        "max_depth": 9
+      },
+      {
+        "id": "CMO:0000086",
+        "label": "liver/biliary measurement",
+        "root": "clinical measurement",
+        "descendants": 152,
+        "leaf_share": 0.48,
+        "max_depth": 9
+      },
+      {
+        "id": "CMO:0001766",
+        "label": "body movement/balance measurement",
+        "root": "clinical measurement",
+        "descendants": 147,
+        "leaf_share": 0.537,
+        "max_depth": 10
+      },
+      {
+        "id": "CMO:0000389",
+        "label": "reproduction measurement",
+        "root": "clinical measurement",
+        "descendants": 125,
+        "leaf_share": 0.576,
+        "max_depth": 8
+      },
+      {
+        "id": "CMO:0001107",
+        "label": "disease process measurement",
+        "root": "clinical measurement",
+        "descendants": 94,
+        "leaf_share": 0.436,
+        "max_depth": 9
+      },
+      {
+        "id": "CMO:0000426",
+        "label": "consumption measurement",
+        "root": "clinical measurement",
+        "descendants": 92,
+        "leaf_share": 0.489,
+        "max_depth": 6
+      },
+      {
+        "id": "CMO:0000094",
+        "label": "respiratory system measurement",
+        "root": "clinical measurement",
+        "descendants": 76,
+        "leaf_share": 0.579,
+        "max_depth": 8
+      },
+      {
+        "id": "CMO:0000995",
+        "label": "alimentary/gastrointestinal measurement",
+        "root": "clinical measurement",
+        "descendants": 48,
+        "leaf_share": 0.604,
+        "max_depth": 7
+      },
+      {
+        "id": "CMO:0000719",
+        "label": "chemical response/sensitivity measurement",
+        "root": "clinical measurement",
+        "descendants": 39,
+        "leaf_share": 0.641,
+        "max_depth": 8
+      },
+      {
+        "id": "CMO:0001367",
+        "label": "skin measurement",
+        "root": "clinical measurement",
+        "descendants": 32,
+        "leaf_share": 0.594,
+        "max_depth": 7
+      },
+      {
+        "id": "CMO:0001020",
+        "label": "mortality/survival measurement",
+        "root": "clinical measurement",
+        "descendants": 31,
+        "leaf_share": 0.645,
+        "max_depth": 6
+      },
+      {
+        "id": "CMO:0001427",
+        "label": "exudate measurement",
+        "root": "clinical measurement",
+        "descendants": 19,
+        "leaf_share": 0.526,
+        "max_depth": 6
+      },
+      {
+        "id": "CMO:0003954",
+        "label": "whole body physiology measurement",
+        "root": "clinical measurement",
+        "descendants": 5,
+        "leaf_share": 0.6,
+        "max_depth": 4
+      },
+      {
+        "id": "CMO:0000015",
+        "label": "body temperature",
+        "root": "clinical measurement",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "CMO:0002134",
+        "label": "vocalization measurement",
+        "root": "clinical measurement",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "CMO:0003735",
+        "label": "plasma asymmetric dimethylarginine level",
+        "root": "blood asymmetric dimethylarginine level",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 7
+      },
+      {
+        "id": "CMO:0004039",
+        "label": "CA1 field of hippocampus ribonucleic acid level",
+        "root": "hippocampus proper ribonucleic acid level",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "CMO:0004069",
+        "label": "striatum ribonucleic acid level",
+        "root": "telencephalon ribonucleic acid level",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "CMO:0000715",
+        "label": "calculated blood vessel distensibility",
+        "root": "blood vessel distensibility",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "CMO:0001820",
+        "label": "duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area",
+        "root": "calculated weight of islet beta cells in duodenal region of pancreas",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0001821",
+        "label": "splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area",
+        "root": "calculated weight of islet beta cells in splenic region of pancreas",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0002136",
+        "label": "tameness/aggressiveness composite score",
+        "root": "calculated voluntary body movement measurement",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
+        "id": "CMO:0003318",
+        "label": "diencephalon ribonucleic acid level",
+        "root": "forebrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003930",
+        "label": "hypothalamus ribonucleic acid level",
+        "root": "forebrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004142",
+        "label": "ventral tegmental area ribonucleic acid level",
+        "root": "midbrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003331",
+        "label": "substantia nigra ribonucleic acid level",
+        "root": "midbrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004044",
+        "label": "central gray substance of midbrain ribonucleic acid level",
+        "root": "midbrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003668",
+        "label": "retinal inner nuclear layer thickness",
+        "root": "retinal inner layer thickness",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003669",
+        "label": "photoreceptor inner segment layer thickness",
+        "root": "retinal outer layer thickness",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003736",
+        "label": "plasma symmetric dimethylarginine level",
+        "root": "blood symmetric dimethylarginine level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004140",
+        "label": "CA3 field of hippocampus ribonucleic acid level",
+        "root": "hippocampus proper ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004133",
+        "label": "prefrontal cortex ribonucleic acid level",
+        "root": "frontal cortex ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004113",
+        "label": "primary motor cortex ribonucleic acid level",
+        "root": "frontal cortex ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004131",
+        "label": "dentate gyrus of hippocampal formation ribonucleic acid level",
+        "root": "hippocampal formation ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004160",
+        "label": "ventral cochlear nucleus ribonucleic acid level",
+        "root": "medulla oblongata ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "CMO:0004140",
+        "label": "CA3 field of hippocampus ribonucleic acid level",
+        "depth": 1,
+        "parent": "hippocampus proper ribonucleic acid level"
+      },
+      {
+        "id": "CMO:0000194",
+        "label": "blood viscoelasticity",
+        "depth": 2,
+        "parent": "blood measurement"
+      },
+      {
+        "id": "CMO:0000036",
+        "label": "complete blood count and differential",
+        "depth": 2,
+        "parent": "blood measurement, cell measurement"
+      },
+      {
+        "id": "CMO:0000315",
+        "label": "arm span",
+        "depth": 2,
+        "parent": "body morphological measurement"
+      },
+      {
+        "id": "CMO:0000316",
+        "label": "chest circumference",
+        "depth": 2,
+        "parent": "body morphological measurement"
+      },
+      {
+        "id": "CMO:0000014",
+        "label": "hip circumference",
+        "depth": 2,
+        "parent": "body morphological measurement"
+      },
+      {
+        "id": "CMO:0000468",
+        "label": "horn number",
+        "depth": 2,
+        "parent": "body morphological measurement"
+      },
+      {
+        "id": "CMO:0000294",
+        "label": "pulse",
+        "depth": 2,
+        "parent": "cardiovascular measurement"
+      },
+      {
+        "id": "CMO:0000324",
+        "label": "Purkinje cell count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000325",
+        "label": "Schwann cell count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000321",
+        "label": "bronchial epithelial cell count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000318",
+        "label": "hepatocyte count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000326",
+        "label": "oocyte count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000322",
+        "label": "osteoblast cell count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000323",
+        "label": "osteoclast cell count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0003225",
+        "label": "osteoclast surface area to total bone area ratio",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000319",
+        "label": "pancreatic beta cell count",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000705",
+        "label": "vascular endothelial cell measurement",
+        "depth": 2,
+        "parent": "cell measurement"
+      },
+      {
+        "id": "CMO:0000261",
+        "label": "urination frequency",
+        "depth": 2,
+        "parent": "renal/urinary measurement"
+      },
+      {
+        "id": "CMO:0000392",
+        "label": "age of puberty",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0000423",
+        "label": "copulation duration",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0000467",
+        "label": "gestation period length",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0002510",
+        "label": "maternal age at birth of first offspring",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0000391",
+        "label": "maternal age at birth of last offspring",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0000390",
+        "label": "maternal age at first egg production",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0003816",
+        "label": "number of blastocysts implanted per litter",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0000394",
+        "label": "time interval between offspring",
+        "depth": 2,
+        "parent": "reproduction measurement"
+      },
+      {
+        "id": "CMO:0000133",
+        "label": "end-tidal partial pressure of carbon dioxide (PETCO2)",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000254",
+        "label": "forced expiratory volume",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000241",
+        "label": "forced expiratory volume to forced vital capacity ratio",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000251",
+        "label": "forced vital capacity (FVC)",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000134",
+        "label": "maximal carbon dioxide production (VCO2)",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000252",
+        "label": "maximum inspiratory flow (PIF)",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000253",
+        "label": "maximum mid-expiratory flow (MMEF)",
+        "depth": 2,
+        "parent": "respiratory system measurement"
+      },
+      {
+        "id": "CMO:0000126",
+        "label": "bioimpedance",
+        "depth": 2,
+        "parent": "tissue composition measurement"
+      },
+      {
+        "id": "CMO:0000476",
+        "label": "adipocyte count",
+        "depth": 3,
+        "parent": "adipocyte measurement"
+      },
+      {
+        "id": "CMO:0002756",
+        "label": "anogenital distance to cube root of body weight ratio",
+        "depth": 3,
+        "parent": "anogenital distance, calculated body morphological measurement"
+      },
+      {
+        "id": "CMO:0002295",
+        "label": "post insult time to regain baseline tilted plane angle at loss of balance/traction",
+        "depth": 3,
+        "parent": "balance measurement"
+      },
+      {
+        "id": "CMO:0002294",
+        "label": "tilted plane angle at loss of balance/traction",
+        "depth": 3,
+        "parent": "balance measurement"
+      },
+      {
+        "id": "CMO:0002923",
+        "label": "plasma osmolality",
+        "depth": 3,
+        "parent": "blood chemistry measurement"
+      },
+      {
+        "id": "CMO:0003657",
+        "label": "central venous pressure",
+        "depth": 3,
+        "parent": "blood pressure measurement"
+      },
+      {
+        "id": "CMO:0000301",
+        "label": "body density",
+        "depth": 3,
+        "parent": "body fat morphological measurement"
+      },
+      {
+        "id": "CMO:0003087",
+        "label": "stress-related movement measurement",
+        "depth": 3,
+        "parent": "body movement measurement"
+      },
+      {
+        "id": "CMO:0000020",
+        "label": "waist to hip ratio (WHR)",
+        "depth": 3,
+        "parent": "calculated body morphological measurement"
+      },
+      {
+        "id": "CMO:0002651",
+        "label": "total calorie intake level",
+        "depth": 3,
+        "parent": "calorie intake measurement"
+      },
+      {
+        "id": "CMO:0002253",
+        "label": "total calorie intake rate",
+        "depth": 3,
+        "parent": "calorie intake measurement"
+      },
+      {
+        "id": "CMO:0000457",
+        "label": "carcass circumference, butt",
+        "depth": 3,
+        "parent": "carcass morphological measurement"
+      },
+      {
+        "id": "CMO:0000458",
+        "label": "carcass weight",
+        "depth": 3,
+        "parent": "carcass morphological measurement"
+      },
+      {
+        "id": "CMO:0000463",
+        "label": "carcass width",
+        "depth": 3,
+        "parent": "carcass morphological measurement"
+      },
+      {
+        "id": "CMO:0003937",
+        "label": "dry feces weight",
+        "depth": 3,
+        "parent": "defecation measurement"
+      },
+      {
+        "id": "CMO:0003938",
+        "label": "fecal calorie level",
+        "depth": 3,
+        "parent": "defecation measurement"
+      },
+      {
+        "id": "CMO:0004026",
+        "label": "number of fecal boluses",
+        "depth": 3,
+        "parent": "defecation measurement"
+      },
+      {
+        "id": "CMO:0003784",
+        "label": "percentage of study population developing ascites during a period of time",
+        "depth": 3,
+        "parent": "disease incidence/prevalence measurement"
+      },
+      {
+        "id": "CMO:0003785",
+        "label": "percentage of study population developing extra-hepatic metastases during a period of time",
+        "depth": 3,
+        "parent": "disease incidence/prevalence measurement"
+      },
+      {
+        "id": "CMO:0003780",
+        "label": "percentage of study population developing peritoneal carcinomatosis during a period of time",
+        "depth": 3,
+        "parent": "disease incidence/prevalence measurement"
+      },
+      {
+        "id": "CMO:0003722",
+        "label": "percentage of study population developing radiation pneumonitis during a period of time",
+        "depth": 3,
+        "parent": "disease incidence/prevalence measurement, lung measurement"
+      },
+      {
+        "id": "CMO:0003666",
+        "label": "dose of whole thorax lung irradiation that causes 50% of the total study population to have lung dysfunction",
+        "depth": 3,
+        "parent": "disease population measurement, lung measurement"
+      },
+      {
+        "id": "CMO:0000454",
+        "label": "drink intake duration",
+        "depth": 3,
+        "parent": "drink intake measurement"
+      },
+      {
+        "id": "CMO:0001345",
+        "label": "egg length, fowl",
+        "depth": 3,
+        "parent": "egg measurement, fowl"
+      },
+      {
+        "id": "CMO:0001347",
+        "label": "egg specific gravity, fowl",
+        "depth": 3,
+        "parent": "egg measurement, fowl"
+      },
+      {
+        "id": "CMO:0001333",
+        "label": "egg weight, fowl",
+        "depth": 3,
+        "parent": "egg measurement, fowl"
+      },
+      {
+        "id": "CMO:0001346",
+        "label": "egg width, fowl",
+        "depth": 3,
+        "parent": "egg measurement, fowl"
+      },
+      {
+        "id": "CMO:0001051",
+        "label": "exocrine pancreas measurement",
+        "depth": 3,
+        "parent": "exocrine gland measurement, pancreas measurement"
+      },
+      {
+        "id": "CMO:0001313",
+        "label": "dry matter intake",
+        "depth": 3,
+        "parent": "food intake measurement"
+      },
+      {
+        "id": "CMO:0000452",
+        "label": "food intake duration",
+        "depth": 3,
+        "parent": "food intake measurement"
+      },
+      {
+        "id": "CMO:0001315",
+        "label": "residual feed intake",
+        "depth": 3,
+        "parent": "food intake measurement"
+      },
+      {
+        "id": "CMO:0000183",
+        "label": "head circumference",
+        "depth": 3,
+        "parent": "head morphological measurement"
+      },
+      {
+        "id": "CMO:0001436",
+        "label": "inflammatory exudate nitric oxide level",
+        "depth": 3,
+        "parent": "inflammatory exudate measurement"
+      },
+      {
+        "id": "CMO:0001429",
+        "label": "inflammatory exudate volume",
+        "depth": 3,
+        "parent": "inflammatory exudate measurement"
+      },
+      {
+        "id": "CMO:0003634",
+        "label": "ileocecal immunocytoma latency period",
+        "depth": 3,
+        "parent": "intestine tumor measurement"
+      },
+      {
+        "id": "CMO:0001489",
+        "label": "joint mobility measurement",
+        "depth": 3,
+        "parent": "joint measurement"
+      },
+      {
+        "id": "CMO:0003950",
+        "label": "total body lean mass",
+        "depth": 3,
+        "parent": "lean tissue morphological measurement"
+      },
+      {
+        "id": "CMO:0000307",
+        "label": "residual lung volume",
+        "depth": 3,
+        "parent": "lung measurement"
+      },
+      {
+        "id": "CMO:0000380",
+        "label": "total lung capacity",
+        "depth": 3,
+        "parent": "lung measurement"
+      },
+      {
+        "id": "CMO:0003958",
+        "label": "ANCOVA-adjusted average metabolic rate",
+        "depth": 3,
+        "parent": "metabolic rate"
+      },
+      {
+        "id": "CMO:0003955",
+        "label": "basal metabolic rate",
+        "depth": 3,
+        "parent": "metabolic rate"
+      },
+      {
+        "id": "CMO:0003665",
+        "label": "dose of irradiation that is fatal to 50% of the total study population",
+        "depth": 3,
+        "parent": "mortality measurement"
+      },
+      {
+        "id": "CMO:0000903",
+        "label": "urinary bladder morphological measurement",
+        "depth": 3,
+        "parent": "organ morphological measurement, urinary bladder measurement"
+      },
+      {
+        "id": "CMO:0003664",
+        "label": "phenylephrine-induced blood vessel contractile force expressed as percent of contractile force generated by potassium chloride",
+        "depth": 3,
+        "parent": "phenylephrine response/sensitivity measurement"
+      },
+      {
+        "id": "CMO:0001352",
+        "label": "abnormal sperm count to total sperm count ratio",
+        "depth": 3,
+        "parent": "sperm measurement"
+      },
+      {
+        "id": "CMO:0000638",
+        "label": "motile sperm count to total sperm count ratio",
+        "depth": 3,
+        "parent": "sperm measurement"
+      },
+      {
+        "id": "CMO:0000644",
+        "label": "normal sperm count to total sperm count ratio",
+        "depth": 3,
+        "parent": "sperm measurement"
+      },
+      {
+        "id": "CMO:0001351",
+        "label": "viable sperm count to total sperm count ratio",
+        "depth": 3,
+        "parent": "sperm measurement"
+      },
+      {
+        "id": "CMO:0003845",
+        "label": "urine 8-hydroxy-2'-deoxyguanosine level",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000279",
+        "label": "urine bilirubin level",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000386",
+        "label": "urine color",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000383",
+        "label": "urine glucose level",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000385",
+        "label": "urine osmolality",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000258",
+        "label": "urine pH",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000257",
+        "label": "urine specific gravity",
+        "depth": 3,
+        "parent": "urine measurement"
+      },
+      {
+        "id": "CMO:0000255",
+        "label": "maximal volume ventilation",
+        "depth": 3,
+        "parent": "ventilation measurement"
+      },
+      {
+        "id": "CMO:0000132",
+        "label": "minute ventilation",
+        "depth": 3,
+        "parent": "ventilation measurement"
+      },
+      {
+        "id": "CMO:0000288",
+        "label": "percent change in ventilation",
+        "depth": 3,
+        "parent": "ventilation measurement"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 5,
+    "duplicate_labels": 1,
+    "duplicate_examples": [
+      [
+        "heart left ventricle infarction area to total heart left ventricle area  ratio",
+        "heart left ventricle infarction area to total heart left ventricle area ratio"
+      ]
+    ],
+    "style_issues": {
+      "underscore": {
+        "count": 1,
+        "examples": [
+          "part_of"
+        ]
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 24,
+        "examples": [
+          "blood lutenizing hormone  level",
+          "number of podocytes per  kidney glomerulus",
+          "number of nucleated cells per  kidney glomerulus",
+          "acetylcholine-induced blood vessel dilation expressed as percent reduction of  the force generated in a pre-constricted blood vessel",
+          "carbachol-induced blood vessel dilation expressed as percent reduction of  the force generated in a pre-constricted blood vessel",
+          "BAY 60-4552-induced  blood vessel dilation expressed as percent reduction of  the force generated in a pre-constricted blood vessel",
+          "GSK2181236A-induced blood vessel dilation expressed as percent reduction of  the force generated in a pre-constricted blood vessel",
+          "percentage of study population developing  cerebral small vessel thrombosis and adjacent tissue infarction during a period of time"
+        ]
+      }
+    },
+    "casing": {
+      "Sentence case": 4077,
+      "mixed": 76,
+      "Title Case": 1
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "https://creativecommons.org/licenses/by/4.0/",
+      "result": "pass"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "2026-11-28",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "CMO:",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 4,
+        "core": 8,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 26
+      },
+      "covered": 12,
+      "coverage": 0.316,
+      "covered_but_leaf": 2,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 4,
+          "total": 7,
+          "coverage": 0.571
+        },
+        "coagulation": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "metabolic": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        },
+        "respiratory": {
+          "covered": 1,
+          "total": 4,
+          "coverage": 0.25
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 11,
+        "core": 21,
+        "fuzzy": 5,
+        "related": 9,
+        "none": 32
+      },
+      "covered": 37,
+      "coverage": 0.474,
+      "covered_but_leaf": 13,
+      "covered_in_relations": 2,
+      "by_category": {
+        "blood_gas": {
+          "covered": 2,
+          "total": 8,
+          "coverage": 0.25
+        },
+        "demographic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "hemodynamic": {
+          "covered": 5,
+          "total": 5,
+          "coverage": 1.0
+        },
+        "laboratory": {
+          "covered": 22,
+          "total": 29,
+          "coverage": 0.759
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 1,
+          "total": 11,
+          "coverage": 0.091
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 6,
+          "total": 7,
+          "coverage": 0.857
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 3,
+        "core": 10,
+        "fuzzy": 0,
+        "related": 2,
+        "none": 97
+      },
+      "covered": 13,
+      "coverage": 0.116,
+      "covered_but_leaf": 1,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 1,
+          "total": 20,
+          "coverage": 0.05
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "fluids": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "initial resuscitation": {
+          "covered": 1,
+          "total": 4,
+          "coverage": 0.25
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 5,
+          "total": 10,
+          "coverage": 0.5
+        },
+        "ventilation": {
+          "covered": 3,
+          "total": 15,
+          "coverage": 0.2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+id,label,root,descendants,leaf_share,max_depth
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Etiology,Etiology,Sepsis,1205,0.756,21
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Diagnostic_Procedure,Diagnostic Procedure,Sepsis,449,0.902,12
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Therapeutic_Procedure,Therapeutic Procedure,Sepsis,252,0.77,9
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Prognosis,Prognostic Procedure,Sepsis,190,0.968,10
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Public_Health_Practice,Public Health Practice,Sepsis,157,0.643,21

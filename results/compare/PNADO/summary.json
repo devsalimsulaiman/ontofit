@@ -1,0 +1,2855 @@
+{
+  "ontology": "PNADO",
+  "source": "KGX:/tmp/kgcache/kgx/PNADO",
+  "structure": {
+    "classes": 1485,
+    "deprecated": 0,
+    "subclass_links": 1467,
+    "roots": [
+      {
+        "id": "OGMS:0000018",
+        "label": "OGMS:0000018",
+        "children": 9
+      },
+      {
+        "id": "OGMS:0000029",
+        "label": "OGMS:0000029",
+        "children": 5
+      },
+      {
+        "id": "OGMS:0000031",
+        "label": "OGMS:0000031",
+        "children": 12
+      },
+      {
+        "id": "OGMS:0000056",
+        "label": "OGMS:0000056",
+        "children": 4
+      },
+      {
+        "id": "OGMS:0000034",
+        "label": "OGMS:0000034",
+        "children": 1
+      },
+      {
+        "id": "OGMS:0000085",
+        "label": "OGMS:0000085",
+        "children": 5
+      },
+      {
+        "id": "OGMS:0000083",
+        "label": "OGMS:0000083",
+        "children": 2
+      },
+      {
+        "id": "OGMS:0000017",
+        "label": "OGMS:0000017",
+        "children": 8
+      },
+      {
+        "id": "OGMS:0000037",
+        "label": "OGMS:0000037",
+        "children": 1
+      },
+      {
+        "id": "OGMS:0000093",
+        "label": "OGMS:0000093",
+        "children": 1
+      },
+      {
+        "id": "BFO:0000023",
+        "label": "BFO:0000023",
+        "children": 3
+      },
+      {
+        "id": "BFO:0000016",
+        "label": "BFO:0000016",
+        "children": 1
+      },
+      {
+        "id": "OGMS:0000020",
+        "label": "OGMS:0000020",
+        "children": 9
+      },
+      {
+        "id": "OGMS:0000108",
+        "label": "OGMS:0000108",
+        "children": 2
+      },
+      {
+        "id": "OBO:PNADO_0000829",
+        "label": "Patient infection exposure",
+        "children": 10
+      },
+      {
+        "id": "BFO:0000040",
+        "label": "BFO:0000040",
+        "children": 2
+      },
+      {
+        "id": "OGMS:0000014",
+        "label": "OGMS:0000014",
+        "children": 1
+      },
+      {
+        "id": "RO:0002093",
+        "label": "ends during",
+        "children": 1
+      },
+      {
+        "id": "RO:0002323",
+        "label": "mereotopologically related to",
+        "children": 1
+      },
+      {
+        "id": "RO:0002502",
+        "label": "depends on",
+        "children": 1
+      },
+      {
+        "id": "RO:0002410",
+        "label": "causally related to",
+        "children": 1
+      },
+      {
+        "id": "RO:0002580",
+        "label": "RO:0002580",
+        "children": 1
+      }
+    ],
+    "orphans": 40,
+    "orphan_examples": [
+      "RO:0001901",
+      "BFO:0000002",
+      "BFO:0000003",
+      "BFO:0000004",
+      "BFO:0000017",
+      "BFO:0000019",
+      "BFO:0000020",
+      "BFO:0000031",
+      "OBO:valid_for_go_annotation_extension",
+      "OBO:valid_for_go_gp2term",
+      "OBO:valid_for_go_ontology",
+      "OBO:valid_for_gocam",
+      "http://ontologydesignpatterns.org/wiki/Community:Parts_and_Collections",
+      "http://ontologydesignpatterns.org/wiki/Submissions:PartOf",
+      "OBO:ro/subsets#ro-eco",
+      "contains process",
+      "OBO:bfo.owl",
+      "BFO:0000034",
+      "OGMS:0000090",
+      "OGMS:0000057"
+    ],
+    "leaves": 1045,
+    "leaf_share": 0.723,
+    "max_depth": 14,
+    "mean_depth": 4.26,
+    "median_depth": 4,
+    "depth_histogram": {
+      "0": 22,
+      "1": 81,
+      "2": 268,
+      "3": 302,
+      "4": 247,
+      "5": 156,
+      "6": 119,
+      "7": 111,
+      "8": 42,
+      "9": 34,
+      "10": 14,
+      "11": 15,
+      "12": 17,
+      "13": 15,
+      "14": 2
+    },
+    "mean_children_nonleaf": 3.67,
+    "single_child_classes": 194,
+    "classes_over_25_children": 6,
+    "multi_parent_classes": 44,
+    "cycles": 0,
+    "namespaces": {
+      "http://purl.bioontology.org/ontology/SNOMEDCT/": 796,
+      "OBO:": 213,
+      "http://purl.bioontology.org/ontology/NCBITAXON/": 184,
+      "HP:": 96,
+      "http://radlex.org/RID/": 55,
+      "DOID:": 35,
+      "http://purl.bioontology.org/ontology/LNC/": 26,
+      "RO:": 21,
+      "OGMS:": 19,
+      "BFO:": 15,
+      "IDO:": 11,
+      "http://purl.org/cpr/": 4,
+      "http://ontologydesignpatterns.org/wiki/": 2,
+      "dct:": 2,
+      "OBO:ro/subsets#": 1,
+      "https://en.wikipedia.org/wiki/": 1,
+      "PMID:": 1,
+      "https://github.com/oborel/obo-relations/wiki/ROGuide#": 1,
+      "http://data.bioontology.org/metadata/": 1,
+      "Nb9ebb3a7152e4db98d30545141f4c57c:": 1
+    },
+    "properties": 28,
+    "property_labels": [
+      "Complication of",
+      "Complication of disease",
+      "Complication of function",
+      "Complication of procedure",
+      "Complication of treatment",
+      "Detects",
+      "Differential diagnosis of",
+      "Finding of",
+      "Has clinical finding",
+      "Has clinical history",
+      "Has diagnosis",
+      "Has diagnostic process",
+      "Has physical sign",
+      "Has symptom",
+      "Is diagnosis of",
+      "bearer of",
+      "causes condition",
+      "has disposition",
+      "has participant",
+      "has role",
+      "inheres in",
+      "occurs in",
+      "part of",
+      "participates in",
+      "patient ID",
+      "precedes",
+      "starts during",
+      "temporally related to"
+    ],
+    "class_relations": 32,
+    "class_relation_predicates": {
+      "OIO:inSubset": 15,
+      "RO:0001900": 4,
+      "RO:0000087": 3,
+      "rdfs:seeAlso": 2,
+      "RO:0000091": 2,
+      "IAO:0000119": 1,
+      "owl:disjointWith": 1,
+      "RO:0000056": 1,
+      "OBO:PNADO_0000001": 1,
+      "OBO:PNADO_0001288": 1,
+      "OBO:PNADO_0001291": 1
+    },
+    "classes_in_relations": 35,
+    "top_branches": [
+      {
+        "id": "OBO:PNADO_0000123",
+        "label": "Organism",
+        "root": "BFO:0000040",
+        "descendants": 312,
+        "leaf_share": 0.628,
+        "max_depth": 14
+      },
+      {
+        "id": "DOID:850",
+        "label": "lung disease",
+        "root": "OGMS:0000031",
+        "descendants": 233,
+        "leaf_share": 0.773,
+        "max_depth": 8
+      },
+      {
+        "id": "OBO:SYMP_0000410",
+        "label": "neurological and physiological symptom",
+        "root": "OGMS:0000020",
+        "descendants": 144,
+        "leaf_share": 0.736,
+        "max_depth": 9
+      },
+      {
+        "id": "OBO:SYMP_0000514",
+        "label": "respiratory system and chest symptom",
+        "root": "OGMS:0000020",
+        "descendants": 72,
+        "leaf_share": 0.847,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:SYMP_0000597",
+        "label": "head and neck symptom",
+        "root": "OGMS:0000020",
+        "descendants": 68,
+        "leaf_share": 0.824,
+        "max_depth": 7
+      },
+      {
+        "id": "OBO:PNADO_0000003",
+        "label": "General symptom",
+        "root": "OGMS:0000020",
+        "descendants": 53,
+        "leaf_share": 0.868,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:SYMP_0000459",
+        "label": "digestive system symptom",
+        "root": "OGMS:0000020",
+        "descendants": 47,
+        "leaf_share": 0.851,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:PNADO_0000005",
+        "label": "Abnormal pulmonary examination",
+        "root": "OGMS:0000083",
+        "descendants": 40,
+        "leaf_share": 0.725,
+        "max_depth": 5
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/29857009",
+        "label": "Chest pain",
+        "root": "OGMS:0000085",
+        "descendants": 32,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/75367002",
+        "label": "Blood pressure",
+        "root": "OGMS:0000029",
+        "descendants": 28,
+        "leaf_share": 0.786,
+        "max_depth": 5
+      },
+      {
+        "id": "OBO:PNADO_0000007",
+        "label": "Medical imaging",
+        "root": "OGMS:0000108",
+        "descendants": 26,
+        "leaf_share": 0.808,
+        "max_depth": 5
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/392570002",
+        "label": "Blood pressure finding",
+        "root": "OGMS:0000083",
+        "descendants": 24,
+        "leaf_share": 0.958,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:SYMP_0000488",
+        "label": "skin and integumentary tissue symptom",
+        "root": "OGMS:0000020",
+        "descendants": 24,
+        "leaf_share": 0.792,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:PNADO_0000008",
+        "label": "Procedure",
+        "root": "OGMS:0000108",
+        "descendants": 24,
+        "leaf_share": 0.75,
+        "max_depth": 4
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP72677-5",
+        "label": "Heart rate",
+        "root": "OGMS:0000029",
+        "descendants": 21,
+        "leaf_share": 0.952,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:PNADO_0000016",
+        "label": "Cardiovascular disease",
+        "root": "OGMS:0000031",
+        "descendants": 17,
+        "leaf_share": 0.765,
+        "max_depth": 4
+      },
+      {
+        "id": "http://radlex.org/RID/RID4843",
+        "label": "fistula",
+        "root": "OGMS:0000017",
+        "descendants": 16,
+        "leaf_share": 0.938,
+        "max_depth": 3
+      },
+      {
+        "id": "http://radlex.org/RID/RID43255",
+        "label": "consolidation",
+        "root": "OGMS:0000017",
+        "descendants": 14,
+        "leaf_share": 0.857,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:PNADO_0000804",
+        "label": "Blood examination",
+        "root": "OGMS:0000056",
+        "descendants": 11,
+        "leaf_share": 0.636,
+        "max_depth": 4
+      },
+      {
+        "id": "http://radlex.org/RID/RID28530",
+        "label": "opacity",
+        "root": "OGMS:0000017",
+        "descendants": 11,
+        "leaf_share": 0.909,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:PNADO_0000830",
+        "label": "General clinical finding",
+        "root": "OGMS:0000014",
+        "descendants": 11,
+        "leaf_share": 0.909,
+        "max_depth": 3
+      },
+      {
+        "id": "IDO:0000436",
+        "label": "infectious disease",
+        "root": "OGMS:0000031",
+        "descendants": 9,
+        "leaf_share": 0.556,
+        "max_depth": 4
+      },
+      {
+        "id": "HP:0012824",
+        "label": "Severity",
+        "root": "OGMS:0000093",
+        "descendants": 9,
+        "leaf_share": 0.889,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:SYMP_0000473",
+        "label": "nutrition, metabolism, and development symptom",
+        "root": "OGMS:0000020",
+        "descendants": 7,
+        "leaf_share": 0.714,
+        "max_depth": 4
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/167944006",
+        "label": "Pleural fluid examination",
+        "root": "OGMS:0000056",
+        "descendants": 6,
+        "leaf_share": 0.667,
+        "max_depth": 3
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/73452002",
+        "label": "Abscess of lung",
+        "root": "OGMS:0000017",
+        "descendants": 6,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "IDO:0000450",
+        "label": "pathogenic disposition",
+        "root": "BFO:0000016",
+        "descendants": 6,
+        "leaf_share": 0.667,
+        "max_depth": 4
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/191816009",
+        "label": "Drug dependence",
+        "root": "OGMS:0000031",
+        "descendants": 5,
+        "leaf_share": 0.4,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:PNADO_0000802",
+        "label": "Antigen test",
+        "root": "OGMS:0000056",
+        "descendants": 5,
+        "leaf_share": 0.6,
+        "max_depth": 4
+      },
+      {
+        "id": "http://radlex.org/RID/RID3711",
+        "label": "abscess",
+        "root": "OGMS:0000017",
+        "descendants": 5,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:PNADO_0000231",
+        "label": "Tracheal aspiration finding",
+        "root": "OGMS:0000018",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:PNADO_0000806",
+        "label": "Respiratory tract specimen examination",
+        "root": "OGMS:0000056",
+        "descendants": 4,
+        "leaf_share": 0.5,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:PNADO_0000834",
+        "label": "Seasons",
+        "root": "Patient infection exposure",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:PNADO_0000825",
+        "label": "Respiratory lab test finding",
+        "root": "OGMS:0000018",
+        "descendants": 3,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/75934005",
+        "label": "Metabolic disease",
+        "root": "OGMS:0000031",
+        "descendants": 3,
+        "leaf_share": 0.333,
+        "max_depth": 4
+      },
+      {
+        "id": "DOID:18",
+        "label": "urinary system disease",
+        "root": "OGMS:0000031",
+        "descendants": 3,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "RO:0002131",
+        "label": "overlaps",
+        "root": "mereotopologically related to",
+        "descendants": 3,
+        "leaf_share": 0.667,
+        "max_depth": 3
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/MTHU001929",
+        "label": "Albumin",
+        "root": "OGMS:0000018",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/250767002",
+        "label": "Pulmonary artery pressure",
+        "root": "OGMS:0000029",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/86290005",
+        "label": "Respiratory rate",
+        "root": "OGMS:0000029",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/111590001",
+        "label": "Disorder of lymphoid system",
+        "root": "OGMS:0000031",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "http://radlex.org/RID/RID4872",
+        "label": "effusion",
+        "root": "OGMS:0000017",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://radlex.org/RID/RID28493",
+        "label": "atelectasis",
+        "root": "OGMS:0000017",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.org/cpr/healthcare-professional-role",
+        "label": "healthcare professional role",
+        "root": "BFO:0000023",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:SYMP_0000486",
+        "label": "urinary system symptom",
+        "root": "OGMS:0000020",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:PNADO_0000833",
+        "label": "History of recent travel",
+        "root": "Patient infection exposure",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "HP:0001882",
+        "label": "Leukopenia",
+        "root": "OGMS:0000018",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP14492-0",
+        "label": "Urea nitrogen",
+        "root": "OGMS:0000018",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP14752-7",
+        "label": "pH",
+        "root": "OGMS:0000018",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP29701-7",
+        "label": "Body temperature",
+        "root": "OGMS:0000029",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "DOID:14566",
+        "label": "disease of cellular proliferation",
+        "root": "OGMS:0000031",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "DOID:526",
+        "label": "human immunodeficiency virus infectious disease",
+        "root": "OGMS:0000031",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "DOID:3342",
+        "label": "bone inflammation disease",
+        "root": "OGMS:0000031",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "DOID:77",
+        "label": "gastrointestinal system disease",
+        "root": "OGMS:0000031",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/128139000",
+        "label": "Inflammatory disorder",
+        "root": "OGMS:0000031",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "HP:0003326",
+        "label": "Myalgia",
+        "root": "OGMS:0000085",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/40196000",
+        "label": "Mild pain",
+        "root": "OGMS:0000085",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/76948002",
+        "label": "Severe pain",
+        "root": "OGMS:0000085",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "IDO:0000405",
+        "label": "pathogen role",
+        "root": "BFO:0000023",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:SYMP_0000528",
+        "label": "cardiovascular system symptom",
+        "root": "OGMS:0000020",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:PNADO_0000874",
+        "label": "Pathogen",
+        "root": "BFO:0000040",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "RO:0003302",
+        "label": "causes or contributes to condition",
+        "root": "causally related to",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "RO:0002581",
+        "label": "is a defining property chain axiom",
+        "root": "RO:0002580",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "HP:0001873",
+        "label": "Thrombocytopenia",
+        "root": "OGMS:0000018",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LA24772-8",
+        "label": "Lactic acidosis in blood",
+        "root": "OGMS:0000018",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "HP:0001974",
+        "label": "Leukocytosis",
+        "root": "OGMS:0000018",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/190905008",
+        "label": "Cystic fibrosis",
+        "root": "OGMS:0000034",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/50415004",
+        "label": "Moderate pain",
+        "root": "OGMS:0000085",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000021",
+        "label": "Elevation of hemidiaphragm",
+        "root": "OGMS:0000017",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "HP:0000969",
+        "label": "Edema",
+        "root": "OGMS:0000037",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/cpr/patient-role",
+        "label": "patient role",
+        "root": "BFO:0000023",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0001174",
+        "label": "History of exposure to bat or bird dropping",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000831",
+        "label": "Infectious contact",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0001170",
+        "label": "History of exposure to rabbits",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0001176",
+        "label": "History of hotel stay",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0001173",
+        "label": "History of exposure to birds",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000832",
+        "label": "Invasive mechanical ventilation",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000039",
+        "label": "Workplace contact",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000038",
+        "label": "Household contact",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002092",
+        "label": "happens during",
+        "root": "ends during",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002314",
+        "label": "inheres in part of",
+        "root": "depends on",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "http://purl.org/cpr/patient-role",
+        "label": "patient role",
+        "depth": 1,
+        "parent": "BFO:0000023"
+      },
+      {
+        "id": "OBO:PNADO_0000021",
+        "label": "Elevation of hemidiaphragm",
+        "depth": 1,
+        "parent": "OGMS:0000017"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LA24772-8",
+        "label": "Lactic acidosis in blood",
+        "depth": 1,
+        "parent": "OGMS:0000018"
+      },
+      {
+        "id": "HP:0001974",
+        "label": "Leukocytosis",
+        "depth": 1,
+        "parent": "OGMS:0000018"
+      },
+      {
+        "id": "HP:0001873",
+        "label": "Thrombocytopenia",
+        "depth": 1,
+        "parent": "OGMS:0000018"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/50415004",
+        "label": "Moderate pain",
+        "depth": 1,
+        "parent": "OGMS:0000085"
+      },
+      {
+        "id": "OBO:PNADO_0001174",
+        "label": "History of exposure to bat or bird dropping",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0001173",
+        "label": "History of exposure to birds",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0001170",
+        "label": "History of exposure to rabbits",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0001176",
+        "label": "History of hotel stay",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0000038",
+        "label": "Household contact",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0000831",
+        "label": "Infectious contact",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0000832",
+        "label": "Invasive mechanical ventilation",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "OBO:PNADO_0000039",
+        "label": "Workplace contact",
+        "depth": 1,
+        "parent": "Patient infection exposure"
+      },
+      {
+        "id": "HP:0046507",
+        "label": "Bradypnea",
+        "depth": 2,
+        "parent": "Abnormal pulmonary examination"
+      },
+      {
+        "id": "OBO:PNADO_0000230",
+        "label": "Increased work of breathing",
+        "depth": 2,
+        "parent": "Abnormal pulmonary examination"
+      },
+      {
+        "id": "OBO:PNADO_0000232",
+        "label": "Panting respiration",
+        "depth": 2,
+        "parent": "Abnormal pulmonary examination"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/71420008",
+        "label": "Central venous pressure",
+        "depth": 2,
+        "parent": "Blood pressure"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/129899009",
+        "label": "Blood pressure alteration",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/12763006",
+        "label": "Decreased blood pressure, not hypotension",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/55973006",
+        "label": "Decreased pulmonary arterial wedge pressure",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/24184005",
+        "label": "Elevated blood pressure",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/392571003",
+        "label": "Finding of arterial pulse pressure",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/301141002",
+        "label": "Finding of pulmonary arterial pressure",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/301140001",
+        "label": "Finding of systemic arterial pressure",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/9027003",
+        "label": "Normal pulmonary arterial wedge pressure",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/163020007",
+        "label": "O/E - blood pressure reading",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/707304009",
+        "label": "Post exercise systolic blood pressure response normal",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/702817009",
+        "label": "Prehypertension",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/102584008",
+        "label": "Unequal blood pressure in arms",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/366161004",
+        "label": "Venous pressure - finding",
+        "depth": 2,
+        "parent": "Blood pressure finding"
+      },
+      {
+        "id": "HP:0005110",
+        "label": "Atrial fibrillation",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/42343007",
+        "label": "Congestive heart failure",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "HP:0100584",
+        "label": "Endocarditis",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/3238004",
+        "label": "Pericarditis",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "HP:0100806",
+        "label": "Sepsis",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "HP:0003095",
+        "label": "Septic arthritis",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "DOID:3393",
+        "label": "coronary artery disease",
+        "depth": 2,
+        "parent": "Cardiovascular disease"
+      },
+      {
+        "id": "OBO:PNADO_0000009",
+        "label": "Cardiopulmonary",
+        "depth": 2,
+        "parent": "Cardiovascular disease, lung disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/397669002",
+        "label": "Age",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP35925-4",
+        "label": "Body mass index",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0000844",
+        "label": "Date of birth",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0000846",
+        "label": "Gender finding",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0000847",
+        "label": "Height finding",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0000845",
+        "label": "Race and ethnicity information",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0001139",
+        "label": "Vaccination status",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0000849",
+        "label": "Weight finding",
+        "depth": 2,
+        "parent": "General clinical finding"
+      },
+      {
+        "id": "OBO:PNADO_0000083",
+        "label": "Blue face",
+        "depth": 2,
+        "parent": "General symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/162743000",
+        "label": "Blue lips",
+        "depth": 2,
+        "parent": "General symptom"
+      },
+      {
+        "id": "HP:0025143",
+        "label": "Chills",
+        "depth": 2,
+        "parent": "General symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000035",
+        "label": "Feeling cold",
+        "depth": 2,
+        "parent": "General symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/399017001",
+        "label": "Heart rate on admission",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415755-0",
+        "label": "Heart rate | Arterial system | General heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP416415-0",
+        "label": "Heart rate | Arterial system | Heart rate taken in specific position",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415780-8",
+        "label": "Heart rate | Arterial system | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP408317-8",
+        "label": "Heart rate | Blood Postductal | Cardiopulmonary",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP408318-6",
+        "label": "Heart rate | Blood Preductal | Cardiopulmonary",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415781-6",
+        "label": "Heart rate | Capillary bed | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415782-4",
+        "label": "Heart rate | Cardiac apex | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415787-3",
+        "label": "Heart rate | Fetus | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415783-2",
+        "label": "Heart rate | Heart | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415784-0",
+        "label": "Heart rate | Intra arterial line | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415785-7",
+        "label": "Heart rate | Peripheral artery | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415756-8",
+        "label": "Heart rate | XXX | General heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP416416-8",
+        "label": "Heart rate | XXX | Heart rate taken in specific position",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415786-5",
+        "label": "Heart rate | XXX | Specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/LNC/LP415805-3",
+        "label": "Heart rate | XXX | Timed specific heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/444981005",
+        "label": "Resting heart rate",
+        "depth": 2,
+        "parent": "Heart rate"
+      },
+      {
+        "id": "IDO:0000596",
+        "label": "Infectious agent",
+        "depth": 2,
+        "parent": "Organism, Pathogen"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/78603008",
+        "label": "Biopsy of lung",
+        "depth": 2,
+        "parent": "Procedure"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/708065004",
+        "label": "Pulse oximetry",
+        "depth": 2,
+        "parent": "Procedure"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/91602002",
+        "label": "Thoracentesis",
+        "depth": 2,
+        "parent": "Procedure"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/258066000",
+        "label": "Polymerase chain reaction",
+        "depth": 2,
+        "parent": "Respiratory tract specimen examination"
+      },
+      {
+        "id": "HP:0012827",
+        "label": "Borderline",
+        "depth": 2,
+        "parent": "Severity"
+      },
+      {
+        "id": "HP:0012825",
+        "label": "Mild",
+        "depth": 2,
+        "parent": "Severity"
+      },
+      {
+        "id": "HP:0012826",
+        "label": "Moderate",
+        "depth": 2,
+        "parent": "Severity"
+      },
+      {
+        "id": "HP:0012829",
+        "label": "Profound",
+        "depth": 2,
+        "parent": "Severity"
+      },
+      {
+        "id": "HP:0012828",
+        "label": "Severe",
+        "depth": 2,
+        "parent": "Severity"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/73681006",
+        "label": "Acinar",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000797",
+        "label": "Air alveologram",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000794",
+        "label": "Air bronchogram",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000800",
+        "label": "Airspace nodule",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000796",
+        "label": "Fluffy opacity",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000793",
+        "label": "Homogeneous opacity obscuring vessel",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000795",
+        "label": "Ill-defined",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "OBO:PNADO_0000798",
+        "label": "Patchy opacity",
+        "depth": 2,
+        "parent": "consolidation"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4851",
+        "label": "arteriovenous fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4860",
+        "label": "bronchoesophageal fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4845",
+        "label": "colovesical fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4849",
+        "label": "enterocutaneous fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4850",
+        "label": "enteroenteric fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4848",
+        "label": "enterovesical fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4847",
+        "label": "perianal fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4858",
+        "label": "perilymphatic fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4846",
+        "label": "rectovaginal fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4844",
+        "label": "rectovesical fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://radlex.org/RID/RID4859",
+        "label": "tracheoesophageal fistula",
+        "depth": 2,
+        "parent": "fistula"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/195967001",
+        "label": "Asthma",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/50417007",
+        "label": "Lower respiratory tract infection",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "OBO:PNADO_0000860",
+        "label": "Multilobar disease",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "HP:0100598",
+        "label": "Pulmonary edema",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/398447004",
+        "label": "Severe acute respiratory syndrome",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "OBO:PNADO_0000027",
+        "label": "Severe structural lung disease",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "DOID:3770",
+        "label": "pulmonary fibrosis",
+        "depth": 2,
+        "parent": "lung disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/16277007",
+        "label": "Collapse",
+        "depth": 2,
+        "parent": "neurological and physiological symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/161898004",
+        "label": "Falls",
+        "depth": 2,
+        "parent": "neurological and physiological symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/44169009",
+        "label": "Loss of sense of smell",
+        "depth": 2,
+        "parent": "neurological and physiological symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000541",
+        "label": "Unconsciousness state",
+        "depth": 2,
+        "parent": "neurological and physiological symptom"
+      },
+      {
+        "id": "OBO:SYMP_0000021",
+        "label": "delirium",
+        "depth": 2,
+        "parent": "neurological and physiological symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000031",
+        "label": "difficult to rouse",
+        "depth": 2,
+        "parent": "neurological and physiological symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000682",
+        "label": "Failure to thrive",
+        "depth": 2,
+        "parent": "nutrition, metabolism, and development symptom"
+      },
+      {
+        "id": "HP:0002902",
+        "label": "Hyponatremia",
+        "depth": 2,
+        "parent": "nutrition, metabolism, and development symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000679",
+        "label": "Inability to drink",
+        "depth": 2,
+        "parent": "nutrition, metabolism, and development symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000680",
+        "label": "Inability to take oral medication",
+        "depth": 2,
+        "parent": "nutrition, metabolism, and development symptom"
+      },
+      {
+        "id": "http://radlex.org/RID/RID28531",
+        "label": "ground-glass opacity",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://radlex.org/RID/RID43413",
+        "label": "juxtaphrenic peak",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://radlex.org/RID/RID28532",
+        "label": "parenchymal band",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://radlex.org/RID/RID28533",
+        "label": "parenchymal opacification",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://radlex.org/RID/RID28534",
+        "label": "pseudoplaque",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://radlex.org/RID/RID46009",
+        "label": "semi-consolidation",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://radlex.org/RID/RID28536",
+        "label": "subpleural curvilinear line",
+        "depth": 2,
+        "parent": "opacity"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/279084009",
+        "label": "Chest discomfort",
+        "depth": 2,
+        "parent": "respiratory system and chest symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000217",
+        "label": "Focal chest signs",
+        "depth": 2,
+        "parent": "respiratory system and chest symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/62085005",
+        "label": "Grunting respiration",
+        "depth": 2,
+        "parent": "respiratory system and chest symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/423662002",
+        "label": "Respiratory secretion",
+        "depth": 2,
+        "parent": "respiratory system and chest symptom"
+      },
+      {
+        "id": "OBO:SYMP_0000517",
+        "label": "hemoptysis",
+        "depth": 2,
+        "parent": "respiratory system and chest symptom"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/406128001",
+        "label": "Mottling of skin",
+        "depth": 2,
+        "parent": "skin and integumentary tissue symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000036",
+        "label": "Pallor of skin",
+        "depth": 2,
+        "parent": "skin and integumentary tissue symptom"
+      },
+      {
+        "id": "OBO:SYMP_0000894",
+        "label": "cold clammy skin",
+        "depth": 2,
+        "parent": "skin and integumentary tissue symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000020",
+        "label": "Breath sounds diffusely",
+        "depth": 3,
+        "parent": "Abnormal breath sound"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/58840004",
+        "label": "Decreased breath sounds",
+        "depth": 3,
+        "parent": "Abnormal breath sound"
+      },
+      {
+        "id": "OBO:PNADO_0000013",
+        "label": "Rhonchi",
+        "depth": 3,
+        "parent": "Abnormal breath sound"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/782971002",
+        "label": "Bronchoalveolar lavage",
+        "depth": 3,
+        "parent": "Bronchoscopy"
+      },
+      {
+        "id": "OBO:PNADO_0000778",
+        "label": "Bronchoscopic irrigation",
+        "depth": 3,
+        "parent": "Bronchoscopy"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/55198006",
+        "label": "Bronchoscopy with biopsy",
+        "depth": 3,
+        "parent": "Bronchoscopy"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/173141004",
+        "label": "Fiberoptic endoscopic aspiration of trachea",
+        "depth": 3,
+        "parent": "Bronchoscopy, Procedure on trachea"
+      },
+      {
+        "id": "HP:0100759",
+        "label": "Clubbing of fingers",
+        "depth": 3,
+        "parent": "Clubbing"
+      },
+      {
+        "id": "HP:0100760",
+        "label": "Clubbing of toes",
+        "depth": 3,
+        "parent": "Clubbing"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/300959008",
+        "label": "Allergic cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/17986004",
+        "label": "Barking cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/62427007",
+        "label": "Bovine cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/20670007",
+        "label": "Brassy cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/272039006",
+        "label": "C/O - cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/68154008",
+        "label": "Chronic cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/248589007",
+        "label": "Clearing throat - hawking",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/46789001",
+        "label": "Cough after eating",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/7142008",
+        "label": "Cough at rest",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/19282004",
+        "label": "Cough on exercise",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/123819004",
+        "label": "Cough reflex absent",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/102580004",
+        "label": "Cough suppression",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/248593001",
+        "label": "Cough when swallowing",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/276314008",
+        "label": "Coughing ineffective",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/289965001",
+        "label": "Croupy cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/52673003",
+        "label": "Decreased coughing",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/62618004",
+        "label": "Early morning cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/301236000",
+        "label": "Effective cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/161933007",
+        "label": "Evening cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/366124008",
+        "label": "Finding related to ability to cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/62731002",
+        "label": "Increasing frequency of cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/161932002",
+        "label": "Morning cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/769211009",
+        "label": "No cough strength",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "OBO:PNADO_0000015",
+        "label": "Occasional cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/247410004",
+        "label": "Painful cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/43025008",
+        "label": "Paroxysmal cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/111962006",
+        "label": "Postural cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "OBO:PNADO_0000012",
+        "label": "Recurrent cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/417850002",
+        "label": "Respiratory tract congestion and cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/46802002",
+        "label": "Smokers' cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/63000007",
+        "label": "Spasmodic cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/248594007",
+        "label": "Tracheal esophageal fistula cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/315246003",
+        "label": "Unexplained cough",
+        "depth": 3,
+        "parent": "Cough"
+      },
+      {
+        "id": "HP:0002204",
+        "label": "Pulmonary embolism",
+        "depth": 3,
+        "parent": "Differential diagnosis for pneumonia, lung disease"
+      },
+      {
+        "id": "DOID:1324",
+        "label": "lung cancer",
+        "depth": 3,
+        "parent": "Differential diagnosis for pneumonia, lung disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/13791008",
+        "label": "Asthenia",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/71674005",
+        "label": "Cancer-related fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "HP:0012432",
+        "label": "Chronic fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "HP:0033236",
+        "label": "Cognitive fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "HP:0012431",
+        "label": "Episodic fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/420900006",
+        "label": "Fatigue associated with AIDS",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/784317004",
+        "label": "Fatigue due to chemotherapy",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/784318009",
+        "label": "Fatigue due to radiation therapy",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/704369007",
+        "label": "Fatigue due to treatment",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/161874006",
+        "label": "Heavy feeling",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "HP:0030973",
+        "label": "Postexertional fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/442099003",
+        "label": "Psychogenic fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "OBO:SYMP_0000280",
+        "label": "extreme fatigue",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "OBO:SYMP_0000075",
+        "label": "lethargy",
+        "depth": 3,
+        "parent": "Fatigue"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/7269287005",
+        "label": "Hypothermia caused by anesthetic",
+        "depth": 3,
+        "parent": "Hypothermia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/7123461000119109",
+        "label": "Hypothermia not associated with low environmental temperature",
+        "depth": 3,
+        "parent": "Hypothermia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/7398052002",
+        "label": "Induced hypothermia",
+        "depth": 3,
+        "parent": "Hypothermia"
+      },
+      {
+        "id": "HP:0005964",
+        "label": "Intermittent hypothermia",
+        "depth": 3,
+        "parent": "Hypothermia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/332856005",
+        "label": "Aspiration of trachea with lavage",
+        "depth": 3,
+        "parent": "Procedure on trachea"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/52176005",
+        "label": "Aspiration of trachea, percutaneous",
+        "depth": 3,
+        "parent": "Procedure on trachea"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/225715000",
+        "label": "Endotracheal tube suction",
+        "depth": 3,
+        "parent": "Procedure on trachea"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/41360004",
+        "label": "Nasotracheal aspiration",
+        "depth": 3,
+        "parent": "Procedure on trachea"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/232702005",
+        "label": "Orotracheal suction",
+        "depth": 3,
+        "parent": "Procedure on trachea"
+      },
+      {
+        "id": "HP:0004885",
+        "label": "Episodic respiratory distress",
+        "depth": 3,
+        "parent": "Respiratory distress"
+      },
+      {
+        "id": "HP:0030864",
+        "label": "Intercostal retractions",
+        "depth": 3,
+        "parent": "Respiratory distress"
+      },
+      {
+        "id": "OBO:PNADO_0000032",
+        "label": "Mild respiratory distress",
+        "depth": 3,
+        "parent": "Respiratory distress"
+      },
+      {
+        "id": "HP:0030863",
+        "label": "Nasal flaring",
+        "depth": 3,
+        "parent": "Respiratory distress"
+      },
+      {
+        "id": "OBO:PNADO_0000238",
+        "label": "Progressive respiratory distress",
+        "depth": 3,
+        "parent": "Respiratory distress"
+      },
+      {
+        "id": "OBO:PNADO_0000239",
+        "label": "Severe respiratory distress",
+        "depth": 3,
+        "parent": "Respiratory distress"
+      },
+      {
+        "id": "HP:0040325",
+        "label": "Bull's eye rash",
+        "depth": 3,
+        "parent": "Skin rash"
+      },
+      {
+        "id": "HP:0007417",
+        "label": "Discoid lupus rash",
+        "depth": 3,
+        "parent": "Skin rash"
+      },
+      {
+        "id": "HP:0040186",
+        "label": "Maculopapular exanthema",
+        "depth": 3,
+        "parent": "Skin rash"
+      },
+      {
+        "id": "HP:0025300",
+        "label": "Malar rash",
+        "depth": 3,
+        "parent": "Skin rash"
+      },
+      {
+        "id": "HP:0012282",
+        "label": "Morbilliform rash",
+        "depth": 3,
+        "parent": "Skin rash"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/42192008",
+        "label": "Purulent sputum",
+        "depth": 3,
+        "parent": "Sputum production"
+      },
+      {
+        "id": "HP:0002876",
+        "label": "Episodic tachypnea",
+        "depth": 3,
+        "parent": "Tachypnea"
+      },
+      {
+        "id": "OBO:PNADO_0000818",
+        "label": "Streptococcus pneumoniae urinary antigen",
+        "depth": 3,
+        "parent": "Urine examination"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/408243000",
+        "label": "Urinary pneumococcal antigen test",
+        "depth": 3,
+        "parent": "Urine examination"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/23971007",
+        "label": "Acute vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/63722008",
+        "label": "Chronic vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/38685005",
+        "label": "Concealed vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/18773000",
+        "label": "Cyclical vomiting syndrome",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "HP:0002572",
+        "label": "Episodic vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/45994004",
+        "label": "Erotic vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "HP:0025089",
+        "label": "Feculent vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/49206006",
+        "label": "Habit vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/236083006",
+        "label": "Intermittent vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/16932000",
+        "label": "Nausea and vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/424580008",
+        "label": "Post-tussive vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/72245005",
+        "label": "Postoperative vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/8579004",
+        "label": "Projectile vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/37224001",
+        "label": "Psychogenic vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/34923007",
+        "label": "Self-induced vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/332982000",
+        "label": "Uncontrollable vomiting",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/765480005",
+        "label": "Vomiting co-occurrent and due to infectious disease",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "OBO:PNADO_0000033",
+        "label": "Vomiting everything",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/134021000119105",
+        "label": "Vomiting fecal matter",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/225586007",
+        "label": "Vomiting food",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/3094009",
+        "label": "Vomiting in infants AND/OR children",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/90325002",
+        "label": "Vomiting of pregnancy",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/14691000119108",
+        "label": "Vomiting without nausea",
+        "depth": 3,
+        "parent": "Vomiting"
+      },
+      {
+        "id": "OBO:SYMP_0000887",
+        "label": "Pel-Epstein fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000207",
+        "label": "afebrile",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000888",
+        "label": "continuous fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000243",
+        "label": "cyclic fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000880",
+        "label": "prolonged fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000890",
+        "label": "relapsing fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000889",
+        "label": "remittent fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000671",
+        "label": "sudden onset of fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "OBO:SYMP_0000878",
+        "label": "transient fever",
+        "depth": 3,
+        "parent": "fever"
+      },
+      {
+        "id": "IDO:0000623",
+        "label": "communicability",
+        "depth": 3,
+        "parent": "infectious disposition"
+      },
+      {
+        "id": "IDO:0000406",
+        "label": "opportunistic infectious disposition",
+        "depth": 3,
+        "parent": "infectious disposition"
+      },
+      {
+        "id": "IDO:0000407",
+        "label": "primary infectious disposition",
+        "depth": 3,
+        "parent": "infectious disposition"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/249489001",
+        "label": "Choking",
+        "depth": 3,
+        "parent": "nervous system symptom"
+      },
+      {
+        "id": "OBO:PNADO_0000023",
+        "label": "Severe obstructive lung disease",
+        "depth": 3,
+        "parent": "obstructive lung disease"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/50804000",
+        "label": "Catarrhal pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/471272001",
+        "label": "Cavitary pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/102361000119104",
+        "label": "Chronic pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/123591006",
+        "label": "Confluent pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/78895009",
+        "label": "Congenital pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/123590007",
+        "label": "Focal pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/7063008",
+        "label": "Gangrenous pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/72656004",
+        "label": "Granulomatous pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "OBO:PNADO_0001231",
+        "label": "Healthcare associated pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/233617005",
+        "label": "Hemorrhagic pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "OBO:PNADO_0000030",
+        "label": "Multifocal pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "OBO:PNADO_0000026",
+        "label": "Multilobar pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/68409003",
+        "label": "Organized pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/55679008",
+        "label": "Peribronchial pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/421671002",
+        "label": "Pneumonia associated with AIDS",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "OBO:PNADO_0000029",
+        "label": "Polymicrobial pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/371072008",
+        "label": "Postobstructive pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/699014000",
+        "label": "Recurrent pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "OBO:PNADO_0001230",
+        "label": "Slowly resolving pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/429271009",
+        "label": "Ventilator associated pneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "DOID:14319",
+        "label": "pleuropneumonia",
+        "depth": 3,
+        "parent": "pneumonia"
+      },
+      {
+        "id": "DOID:551",
+        "label": "toxic pneumonitis",
+        "depth": 3,
+        "parent": "pneumonia"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 54,
+    "duplicate_labels": 0,
+    "duplicate_examples": [],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 1,
+        "examples": [
+          "Pleural fluid cell count  differential"
+        ]
+      }
+    },
+    "casing": {
+      "Sentence case": 1011,
+      "mixed": 86,
+      "Title Case": 12
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "http://creativecommons.org/licenses/by/4.0/",
+      "result": "pass"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "Version 2.0, 2024/07/10",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "http://purl.bioontology.org/ontology/SNOMEDCT/",
+      "result": "pass"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 6,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 5,
+        "none": 27
+      },
+      "covered": 6,
+      "coverage": 0.158,
+      "covered_but_leaf": 3,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        },
+        "infection": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "liver": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 1,
+          "total": 4,
+          "coverage": 0.25
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 15,
+        "core": 1,
+        "fuzzy": 0,
+        "related": 10,
+        "none": 52
+      },
+      "covered": 16,
+      "coverage": 0.205,
+      "covered_but_leaf": 7,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 1,
+          "total": 5,
+          "coverage": 0.2
+        },
+        "hemodynamic": {
+          "covered": 3,
+          "total": 5,
+          "coverage": 0.6
+        },
+        "laboratory": {
+          "covered": 3,
+          "total": 29,
+          "coverage": 0.103
+        },
+        "microbiology": {
+          "covered": 2,
+          "total": 2,
+          "coverage": 1.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 6,
+          "total": 7,
+          "coverage": 0.857
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 8,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 4,
+        "none": 100
+      },
+      "covered": 8,
+      "coverage": 0.071,
+      "covered_but_leaf": 4,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 0,
+          "total": 20,
+          "coverage": 0.0
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 2,
+          "total": 7,
+          "coverage": 0.286
+        },
+        "fluids": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 1,
+          "total": 8,
+          "coverage": 0.125
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 4,
+          "total": 15,
+          "coverage": 0.267
+        }
+      }
+    }
+  }
+}

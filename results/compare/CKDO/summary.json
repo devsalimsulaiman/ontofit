@@ -1,0 +1,835 @@
+{
+  "ontology": "CKDO",
+  "source": "KGX:/tmp/kgcache/kgx/CKDO",
+  "structure": {
+    "classes": 280,
+    "deprecated": 0,
+    "subclass_links": 271,
+    "roots": [
+      {
+        "id": "http://clininf.eu/ckdo#Procedures",
+        "label": "http://clininf.eu/ckdo#Procedures",
+        "children": 5
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "label": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "children": 5
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Past_medical_history",
+        "label": "http://clininf.eu/ckdo#Past_medical_history",
+        "children": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Investigations",
+        "label": "http://clininf.eu/ckdo#Investigations",
+        "children": 4
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Process_of_care",
+        "label": "http://clininf.eu/ckdo#Process_of_care",
+        "children": 4
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Medication",
+        "label": "http://clininf.eu/ckdo#Medication",
+        "children": 4
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Diagnoses",
+        "label": "http://clininf.eu/ckdo#Diagnoses",
+        "children": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Complications_of_care",
+        "label": "http://clininf.eu/ckdo#Complications_of_care",
+        "children": 5
+      }
+    ],
+    "orphans": 1,
+    "orphan_examples": [
+      "http://clininf.eu/ckdo"
+    ],
+    "leaves": 212,
+    "leaf_share": 0.76,
+    "max_depth": 5,
+    "mean_depth": 2.64,
+    "median_depth": 3,
+    "depth_histogram": {
+      "0": 8,
+      "1": 31,
+      "2": 91,
+      "3": 78,
+      "4": 66,
+      "5": 5
+    },
+    "mean_children_nonleaf": 4.04,
+    "single_child_classes": 2,
+    "classes_over_25_children": 0,
+    "multi_parent_classes": 0,
+    "cycles": 0,
+    "namespaces": {
+      "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#": 154,
+      "http://clininf.eu/ckdo#": 125,
+      "http://clininf.eu/": 1
+    },
+    "properties": 0,
+    "property_labels": [],
+    "class_relations": 0,
+    "class_relation_predicates": {},
+    "classes_in_relations": 0,
+    "top_branches": [
+      {
+        "id": "http://clininf.eu/ckdo#Primary_diagnoses",
+        "label": "http://clininf.eu/ckdo#Primary_diagnoses",
+        "root": "http://clininf.eu/ckdo#Diagnoses",
+        "descendants": 122,
+        "leaf_share": 0.795,
+        "max_depth": 5
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Laboratory_tests",
+        "label": "http://clininf.eu/ckdo#Laboratory_tests",
+        "root": "http://clininf.eu/ckdo#Investigations",
+        "descendants": 19,
+        "leaf_share": 0.684,
+        "max_depth": 4
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Dialysis_access",
+        "label": "http://clininf.eu/ckdo#Dialysis_access",
+        "root": "http://clininf.eu/ckdo#Procedures",
+        "descendants": 17,
+        "leaf_share": 0.706,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_dialysis_access",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_dialysis_access",
+        "root": "http://clininf.eu/ckdo#Complications_of_care",
+        "descendants": 15,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_renal_transplant",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_renal_transplant",
+        "root": "http://clininf.eu/ckdo#Complications_of_care",
+        "descendants": 11,
+        "leaf_share": 0.818,
+        "max_depth": 3
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Secondary_diagnoses",
+        "label": "http://clininf.eu/ckdo#Secondary_diagnoses",
+        "root": "http://clininf.eu/ckdo#Diagnoses",
+        "descendants": 9,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Dialysis",
+        "label": "http://clininf.eu/ckdo#Dialysis",
+        "root": "http://clininf.eu/ckdo#Procedures",
+        "descendants": 7,
+        "leaf_share": 0.857,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_haemodialysis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_haemodialysis",
+        "root": "http://clininf.eu/ckdo#Complications_of_care",
+        "descendants": 7,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Renal_transplant_procedure",
+        "label": "http://clininf.eu/ckdo#Renal_transplant_procedure",
+        "root": "http://clininf.eu/ckdo#Procedures",
+        "descendants": 5,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Phosphate_binders",
+        "label": "http://clininf.eu/ckdo#Phosphate_binders",
+        "root": "http://clininf.eu/ckdo#Medication",
+        "descendants": 5,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_peritoneal_dialysis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_peritoneal_dialysis",
+        "root": "http://clininf.eu/ckdo#Complications_of_care",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Renal_transplantation",
+        "label": "http://clininf.eu/ckdo#Renal_transplantation",
+        "root": "http://clininf.eu/ckdo#Procedures",
+        "descendants": 3,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Imaging",
+        "label": "http://clininf.eu/ckdo#Imaging",
+        "root": "http://clininf.eu/ckdo#Investigations",
+        "descendants": 3,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Other_CKD_procedure",
+        "label": "http://clininf.eu/ckdo#Other_CKD_procedure",
+        "root": "http://clininf.eu/ckdo#Procedures",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Renal_biopsy",
+        "label": "http://clininf.eu/ckdo#Renal_biopsy",
+        "root": "http://clininf.eu/ckdo#Investigations",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Urinalysis",
+        "label": "http://clininf.eu/ckdo#Urinalysis",
+        "root": "http://clininf.eu/ckdo#Investigations",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#RRT_preparation",
+        "label": "http://clininf.eu/ckdo#RRT_preparation",
+        "root": "http://clininf.eu/ckdo#Process_of_care",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Specialist_care",
+        "label": "http://clininf.eu/ckdo#Specialist_care",
+        "root": "http://clininf.eu/ckdo#Process_of_care",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_CKD_management_complications",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_CKD_management_complications",
+        "root": "http://clininf.eu/ckdo#Complications_of_care",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Management",
+        "label": "http://clininf.eu/ckdo#Management",
+        "root": "http://clininf.eu/ckdo#Process_of_care",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ",
+        "label": "http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Renal_transplant_graft_in_situ",
+        "label": "http://clininf.eu/ckdo#Renal_transplant_graft_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ",
+        "label": "http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Persistant_proteinuria",
+        "label": "http://clininf.eu/ckdo#Persistant_proteinuria",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Dialysis_fistula_or_graft_in_situ",
+        "label": "http://clininf.eu/ckdo#Dialysis_fistula_or_graft_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#History_of_CKD",
+        "label": "http://clininf.eu/ckdo#History_of_CKD",
+        "root": "http://clininf.eu/ckdo#Past_medical_history",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#History_of_renal_transplantation",
+        "label": "http://clininf.eu/ckdo#History_of_renal_transplantation",
+        "root": "http://clininf.eu/ckdo#Past_medical_history",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Monitoring_of_CKD",
+        "label": "http://clininf.eu/ckdo#Monitoring_of_CKD",
+        "root": "http://clininf.eu/ckdo#Process_of_care",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
+        "root": "http://clininf.eu/ckdo#Medication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Erythropoeitin_therapy",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Erythropoeitin_therapy",
+        "root": "http://clininf.eu/ckdo#Medication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
+        "root": "http://clininf.eu/ckdo#Medication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
+        "depth": 1,
+        "parent": "http://clininf.eu/ckdo#Medication"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Erythropoeitin_therapy",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Erythropoeitin_therapy",
+        "depth": 1,
+        "parent": "http://clininf.eu/ckdo#Medication"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
+        "depth": 1,
+        "parent": "http://clininf.eu/ckdo#Medication"
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Monitoring_of_CKD",
+        "label": "http://clininf.eu/ckdo#Monitoring_of_CKD",
+        "depth": 1,
+        "parent": "http://clininf.eu/ckdo#Process_of_care"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Haemodiafiltration",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Haemodiafiltration",
+        "depth": 2,
+        "parent": "http://clininf.eu/ckdo#Dialysis"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Haemodialysis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Haemodialysis",
+        "depth": 2,
+        "parent": "http://clininf.eu/ckdo#Dialysis"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Home_dialysis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Home_dialysis",
+        "depth": 2,
+        "parent": "http://clininf.eu/ckdo#Dialysis"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Obstruction_or_hydronephrosis_of_renal_transplant",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Obstruction_or_hydronephrosis_of_renal_transplant",
+        "depth": 2,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_renal_transplant"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_complication_associated_with_renal_transplant",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_complication_associated_with_renal_transplant",
+        "depth": 2,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_renal_transplant"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Renal_transplant_artery_stenosis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Renal_transplant_artery_stenosis",
+        "depth": 2,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_renal_transplant"
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Creatinine_clearance",
+        "label": "http://clininf.eu/ckdo#Creatinine_clearance",
+        "depth": 3,
+        "parent": "http://clininf.eu/ckdo#Estimations_of_renal_function"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_association_with_neoplastic_disease",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_association_with_neoplastic_disease",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_association_with_other_conditions"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_pregnancy",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_pregnancy",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_association_with_other_conditions"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Hypertensive_nephropathy",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Hypertensive_nephropathy",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_in_association_with_other_conditions"
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Unspecified_glomerulopathy",
+        "label": "http://clininf.eu/ckdo#Unspecified_glomerulopathy",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_of_unspecified_aetiology"
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Unspecified_nephritis",
+        "label": "http://clininf.eu/ckdo#Unspecified_nephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_of_unspecified_aetiology"
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Unspecified_nephropathy",
+        "label": "http://clininf.eu/ckdo#Unspecified_nephropathy",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_of_unspecified_aetiology"
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Unspecified_renal_disease",
+        "label": "http://clininf.eu/ckdo#Unspecified_renal_disease",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#CKD_of_unspecified_aetiology"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Chronic_obstructive_and_reflux_nephropathy",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Chronic_obstructive_and_reflux_nephropathy",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Chronic_tubulo-intersitial_diseases"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Chronic_pyelonephritis_or_pyelitis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Chronic_pyelonephritis_or_pyelitis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Chronic_tubulo-intersitial_diseases"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Dense_deposit_disease",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Dense_deposit_disease",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_crescentic_glomerulonephritis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_crescentic_glomerulonephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_endocapillary_proliferative_glomerulonephritis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_endocapillary_proliferative_glomerulonephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_membranous_glomerulonephritis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_membranous_glomerulonephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_mesangiocapillary_glomerulonephritis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Diffuse_mesangiocapillary_glomerulonephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_specified_glomerulonephritis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_specified_glomerulonephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Unspecified_glomerulonephritis",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Unspecified_glomerulonephritis",
+        "depth": 3,
+        "parent": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Glomerular_disease"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 280,
+    "duplicate_labels": 0,
+    "duplicate_examples": [],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "casing": {}
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "",
+      "result": "fail"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "v1.0",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 38
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 78
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 0,
+          "total": 29,
+          "coverage": 0.0
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 112
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 0,
+          "total": 20,
+          "coverage": 0.0
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 0,
+          "total": 15,
+          "coverage": 0.0
+        }
+      }
+    }
+  }
+}

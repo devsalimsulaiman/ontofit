@@ -1,0 +1,12 @@
+ontology,classes,roots,orphans,max_depth,mean_depth,leaf_share,mean_children_nonleaf,single_child,multi_parent,properties,class_relations,hollow_categories,duplicate_labels,license,coverage_sepsis3_definition,coverage_mimic_sepsis_variables,coverage_ssc2026_concepts
+SEPON,1912,1,4,21,6.51,0.772,5.3,109,303,17,14,28,0,,0.5,0.513,0.134
+PNADO,1485,22,40,14,4.26,0.723,3.67,194,44,28,32,270,0,http://creativecommons.org/licenses/by/4.0/,0.158,0.205,0.071
+HFO,1655,4,3,8,1.68,0.799,6.22,183,307,0,0,1089,4,,0.368,0.436,0.214
+STO-DRAFT,1806,1,95,12,5.27,0.776,5.11,78,157,24,2006,91,7,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),0.132,0.231,0.071
+ACVD_ONTOLOGY,1737,10,18,10,3.77,0.78,5.06,81,130,0,0,432,4,,0.079,0.128,0.036
+CVDO,914,4,188,16,7.16,0.676,3.15,99,18,66,805,6,1,http://creativecommons.org/licenses/by/4.0/,0.0,0.0,0.0
+CMO,4206,16,123,13,5.62,0.518,2.48,803,760,1,134,93,1,https://creativecommons.org/licenses/by/4.0/,0.316,0.474,0.116
+IDO,420,8,86,8,4.54,0.677,3.02,34,0,32,334,15,0,,0.0,0.013,0.0
+ID-AMR,332,35,53,3,1.11,0.835,5.76,9,21,0,46,23,0,,0.0,0.026,0.0
+LABO,205,12,78,8,2.59,0.551,2.04,28,1,27,86,19,1,http://creativecommons.org/licenses/by/4.0/,0.0,0.0,0.0
+CKDO,280,8,1,5,2.64,0.76,4.04,2,0,0,0,27,0,,0.0,0.0,0.0

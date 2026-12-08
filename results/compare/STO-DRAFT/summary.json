@@ -1,0 +1,1117 @@
+{
+  "ontology": "STO-DRAFT",
+  "source": "KGX:/tmp/kgcache/kgx/STO-DRAFT",
+  "structure": {
+    "classes": 1806,
+    "deprecated": 0,
+    "subclass_links": 1959,
+    "roots": [
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ecb492cd_8e6c_4aad_9a65_fc16b1845ac6",
+        "label": "Stroke",
+        "children": 8
+      }
+    ],
+    "orphans": 95,
+    "orphan_examples": [
+      "result_from",
+      "preceded_by",
+      "part_of",
+      "result_in",
+      "describes",
+      "derives_from",
+      "contained_in",
+      "is_a",
+      "causes",
+      "associated_with",
+      "has_participant",
+      "http://mre.zcu.cz/ontology/nihss.owl#Dysarthria_NORMAL",
+      "http://mre.zcu.cz/ontology/nihss.owl#Visual_BILATERAL_HEMIANOPIA",
+      "http://mre.zcu.cz/ontology/nihss.owl#AFTER_03M",
+      "http://mre.zcu.cz/ontology/nihss.owl#Commands_NEITHER",
+      "Embolic",
+      "references",
+      "http://mre.zcu.cz/ontology/nihss.owl#ExtinctionAndInattention_INATTENTION_OR_EXTINCTION",
+      "http://mre.zcu.cz/ontology/nihss.owl#MotorArmRight_NO_DRIFT",
+      "http://mre.zcu.cz/ontology/nihss.owl#OTHER"
+    ],
+    "leaves": 1328,
+    "leaf_share": 0.776,
+    "max_depth": 12,
+    "mean_depth": 5.27,
+    "median_depth": 5,
+    "depth_histogram": {
+      "0": 1,
+      "1": 8,
+      "2": 34,
+      "3": 156,
+      "4": 376,
+      "5": 429,
+      "6": 392,
+      "7": 191,
+      "8": 40,
+      "9": 41,
+      "10": 23,
+      "11": 16,
+      "12": 4
+    },
+    "mean_children_nonleaf": 5.11,
+    "single_child_classes": 78,
+    "classes_over_25_children": 3,
+    "multi_parent_classes": 157,
+    "cycles": 0,
+    "namespaces": {
+      "http://www.semanticweb.org/ontologies/STO.owl#": 1706,
+      "http://mre.zcu.cz/ontology/nihss.owl#": 87,
+      "http://www.semanticweb.org/ontologies/2015/11/CVAO#": 9,
+      "http://webprotege.stanford.edu/": 1,
+      "HP:": 1,
+      "http://www.semanticweb.org/ontologies/STO#": 1,
+      "http://www.semanticweb.org/ontologies/2017-11-01/": 1
+    },
+    "properties": 24,
+    "property_labels": [
+      "Stroke Ontology (STO)",
+      "http://mre.zcu.cz/ontology/nihss.owl#avg",
+      "http://mre.zcu.cz/ontology/nihss.owl#bestGaze",
+      "http://mre.zcu.cz/ontology/nihss.owl#bestLanguage",
+      "http://mre.zcu.cz/ontology/nihss.owl#commands",
+      "http://mre.zcu.cz/ontology/nihss.owl#consciousness",
+      "http://mre.zcu.cz/ontology/nihss.owl#datetimeExam",
+      "http://mre.zcu.cz/ontology/nihss.owl#dysarthria",
+      "http://mre.zcu.cz/ontology/nihss.owl#explain",
+      "http://mre.zcu.cz/ontology/nihss.owl#extinctionAndInattention",
+      "http://mre.zcu.cz/ontology/nihss.owl#facialPalsy",
+      "http://mre.zcu.cz/ontology/nihss.owl#limbAtaxia",
+      "http://mre.zcu.cz/ontology/nihss.owl#motorArmLeft",
+      "http://mre.zcu.cz/ontology/nihss.owl#motorArmRight",
+      "http://mre.zcu.cz/ontology/nihss.owl#motorLegLeft",
+      "http://mre.zcu.cz/ontology/nihss.owl#motorLegRight",
+      "http://mre.zcu.cz/ontology/nihss.owl#onlyTotalScoreAvailable",
+      "http://mre.zcu.cz/ontology/nihss.owl#patientID",
+      "http://mre.zcu.cz/ontology/nihss.owl#questions",
+      "http://mre.zcu.cz/ontology/nihss.owl#score",
+      "http://mre.zcu.cz/ontology/nihss.owl#sensory",
+      "http://mre.zcu.cz/ontology/nihss.owl#timepoint",
+      "http://mre.zcu.cz/ontology/nihss.owl#visual",
+      "participated_in"
+    ],
+    "class_relations": 2006,
+    "class_relation_predicates": {
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_b608fa68_c9dc_4e3c_ac48_e7d76313ee14": 1725,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_c5c1d63b_9676_45d8_a7af_e2c7cd19ff4b": 88,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_7ea83c5e_ab7d_46e8_a783_d99e0a29cdde": 75,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_af11698c_4a1d_4fbd_af2a_000196d132da": 31,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_93172175_7663_4680_8177_8990cf274f6e": 30,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_cded25ff_94f5_4f32_8ef9_6b1ea8fc47bb": 24,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_da87d2a6_637f_476f_b0e3_1849164edac7": 15,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_eaed488c_d371_4926_a927_739cbd4f57d9": 8,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_8dda0201_879c_4f6c_8f05_35dfa89b4e81": 5,
+      "dc:source": 1,
+      "owl:topObjectProperty": 1,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_a7e9ddb1_e204_4272_9895_752bff172b38": 1,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_39383a0b_da20_444c_a02e_3896acd3c0c7": 1,
+      "http://www.semanticweb.org/ontologies/STO.owl#OWLObjectProperty_6602c2d6_c3c6_46c1_a52f_a14eaf0ee5d4": 1
+    },
+    "classes_in_relations": 1712,
+    "top_branches": [
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_321ce95e_efab_49cb_a9fe_9a67b031f3cd",
+        "label": "Stroke type",
+        "root": "Stroke",
+        "descendants": 736,
+        "leaf_share": 0.762,
+        "max_depth": 12
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6a3f318d_18bf_46fe_adde_6e4aa411ff57",
+        "label": "Diagnosis",
+        "root": "Stroke",
+        "descendants": 472,
+        "leaf_share": 0.847,
+        "max_depth": 10
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_efe5e404_4a25_4646_99e3_1cf111ff6108",
+        "label": "Treatment",
+        "root": "Stroke",
+        "descendants": 219,
+        "leaf_share": 0.717,
+        "max_depth": 8
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_63253b48_3b2a_4ff5_9a7b_a053a782e05f",
+        "label": "Risk factor",
+        "root": "Stroke",
+        "descendants": 170,
+        "leaf_share": 0.788,
+        "max_depth": 9
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_f2ef9bab_d1ec_431e_8b71_77c20177645c",
+        "label": "Stroke prevention",
+        "root": "Stroke",
+        "descendants": 118,
+        "leaf_share": 0.788,
+        "max_depth": 8
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b6952aac_a285_45fa_9f2c_ec5965a2dc2d",
+        "label": "Model of stroke",
+        "root": "Stroke",
+        "descendants": 71,
+        "leaf_share": 0.761,
+        "max_depth": 6
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_df1d2c09_c3c4_4119_bdf4_efebe312b191",
+        "label": "Comorbidity",
+        "root": "Stroke",
+        "descendants": 65,
+        "leaf_share": 0.738,
+        "max_depth": 9
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ba54a40e_9936_4f56_8d2e_4b8a2f4968fb",
+        "label": "Complication",
+        "root": "Stroke",
+        "descendants": 13,
+        "leaf_share": 0.846,
+        "max_depth": 11
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_96f4021a_651a_4ff0_b86c_976115fa4d32",
+        "label": "Dehydration",
+        "depth": 2,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_7d9faf4c_a47c_4332_8107_38f050df3d5f",
+        "label": "Gastrointestinal bleeding",
+        "depth": 2,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_a031e043_d33f_4a73_82d5_31d61e704671",
+        "label": "Oxygen desaturation",
+        "depth": 2,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9039c794_ec76_4946_b2f5_3b107ed4bd2d",
+        "label": "Pneumonia",
+        "depth": 2,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_82ae73c3_2f39_4004_9b03_fefce5ddd16b",
+        "label": "Urinary tract infection",
+        "depth": 2,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ed5f5a0d_ddd0_4976_a33e_f0dd46d513d2",
+        "label": "Computer model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b7d6565c_4eb4_4a8e_9a7c_727d3fa0774f",
+        "label": "In silico model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_788e2377_b003_490d_b83c_37b7dea5292b",
+        "label": "In vitro model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9d3d88fb_578a_4cea_a732_a1dc2ae6a848",
+        "label": "In vivo model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_d84481b3_9661_4f26_b259_d0c626f2f053",
+        "label": "Mathematical model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_22913111_939f_4d34_8c6d_77b897da982b",
+        "label": "Model of stroke care",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_640bc414_7115_413f_bc6b_dd503253cb83",
+        "label": "Network model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_de1de8ad_8541_4690_9637_b2898895a06f",
+        "label": "Porcine ischemic stroke model",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_214bfdfc_5887_40f6_87fb_a70450787387",
+        "label": "Semantic model of stroke",
+        "depth": 2,
+        "parent": "Model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8b00cf60_cfe4_43e3_b9c2_bd6efb7427ee",
+        "label": "Cardiac imaging biomarkers of stroke",
+        "depth": 3,
+        "parent": "Biomarkers in the diagnosis of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_67092557_87e4_4329_adec_bdc459972e38",
+        "label": "Electrophysiological biomarkers of stroke",
+        "depth": 3,
+        "parent": "Biomarkers in the diagnosis of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e5d3cbe1_e261_46ad_bd08_a5039db8116c",
+        "label": "Histological biomarkers of stroke",
+        "depth": 3,
+        "parent": "Biomarkers in the diagnosis of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_474b8450_aa7c_4035_bcff_8ffc14d957c4",
+        "label": "Physical biomarkers of stroke",
+        "depth": 3,
+        "parent": "Biomarkers in the diagnosis of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_70a019bd_dfdc_4962_93cf_5266039e2201",
+        "label": "Human adipose stromal cell",
+        "depth": 3,
+        "parent": "Cell culture model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8c5144a5_0aa2_4be7_871a_ec6d9351b678",
+        "label": "Human neural stem cell",
+        "depth": 3,
+        "parent": "Cell culture model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ec71d8be_9a97_4b80_9e37_6d6d64cbb75a",
+        "label": "Induced pluripotent stem cell derived neural stem cell",
+        "depth": 3,
+        "parent": "Cell culture model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_17fd409e_f6c4_4368_a011_3eec648a19bf",
+        "label": "glial cell line derived neurotrophic factor",
+        "depth": 3,
+        "parent": "Cell culture model of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_a3a17c77_a344_4ea6_a34b_3bdcb70a1eb5",
+        "label": "Electrocardiographic abnormality",
+        "depth": 3,
+        "parent": "Complication, Prestroke comorbidity"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9207debf_5f4d_4bbe_bd68_c14e6746b075",
+        "label": "Stroke team",
+        "depth": 3,
+        "parent": "Evaluation of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_011165e5_29dc_4124_a8b2_718f1cbc34b2",
+        "label": "Telemedicine",
+        "depth": 3,
+        "parent": "Evaluation of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_1185b6a4_451b_4c18_86ef_43634161a7c3",
+        "label": "Telestroke",
+        "depth": 3,
+        "parent": "Evaluation of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e0fb7650_7863_4245_a1a6_d31cce076beb",
+        "label": "Airway breathing circulation control",
+        "depth": 3,
+        "parent": "General treatment of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_737735cf_55ac_4ddc_bd97_d3338dca5ad0",
+        "label": "Cardiac Monitoring",
+        "depth": 3,
+        "parent": "General treatment of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6500860d_b63c_4151_a307_0cceaec3881b",
+        "label": "Temperature control",
+        "depth": 3,
+        "parent": "General treatment of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_c140dd1f_da01_4f1e_a063_704bda6e5262",
+        "label": "Treatment of pain and anxiety",
+        "depth": 3,
+        "parent": "General treatment of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_95097d1f_5b4c_428d_b044_cf79ab353699",
+        "label": "Pediatric hemorrhagic stroke",
+        "depth": 3,
+        "parent": "Intracranial hemorrhage"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_85e4cb7d_f277_4d7d_8e2e_653563ccdb7d",
+        "label": "Subarachnoid hemorrhage",
+        "depth": 3,
+        "parent": "Intracranial hemorrhage"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_3a11274f_7f8e_47a9_ae57_6ba23bae7105",
+        "label": "Cryptogenic stroke",
+        "depth": 3,
+        "parent": "Ischemic stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_84dd20c9_11c6_4624_85d5_754825bde706",
+        "label": "Pediatric ischemic stroke",
+        "depth": 3,
+        "parent": "Ischemic stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_3223f153_9169_4e60_9002_cbfbcc6dd318",
+        "label": "Binge alcohol drinking",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_dd475441_8dfd_4971_826d_39421cbcfaf6",
+        "label": "Carotid artery stenosis",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#b45c_6823_4e94_ae10_625c0e4d2206",
+        "label": "Endothelial dysfunction",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_12c3903d_fd2a_40c6_b4e3_2f67d3a70b11",
+        "label": "Estrogen replacement therapy",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6c194b69_354c_4d7f_9087_20cf75eae20f",
+        "label": "History of Transient ischemic attack",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#c6e5c_e603_427b_ad87_8d224d302afd",
+        "label": "Hyperuricemia",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e48efb74_d2ae_4ae8_a317_85c4c2d374dc",
+        "label": "Hypoxemia",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e713ebbc_fa50_45ef_b54c_1d76b6bc0f21",
+        "label": "Obstructive sleep apnea",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e2a7b752_3bb3_4a7b_9fd4_6b3af89dca32",
+        "label": "Oral contraceptive pill",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b7217ee7_3b70_4f3e_86d4_8d719dddc167",
+        "label": "Sedentary lifestyle",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_dbe05eb7_60db_4b63_baae_fb5c2e16ccc2",
+        "label": "Smoking",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f96d753_cf83_47ee_bbb3_52052ec3aad1",
+        "label": "Snoring",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_7e9352f2_0ac7_42c0_b209_0a9d82297f36",
+        "label": "Tobacco use",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f28e3f5_7a28_4ca0_8b13_4857b7a067c9",
+        "label": "chronic kidney insufficiency",
+        "depth": 3,
+        "parent": "Modifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8977f799_bb76_4c65_a496_6801bc1f005d",
+        "label": "Age factor",
+        "depth": 3,
+        "parent": "Nonmodifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f41d71_096f_45ac_9a7b_fe5ddf707e90",
+        "label": "Family history of stroke",
+        "depth": 3,
+        "parent": "Nonmodifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_fc0128ee_dae3_4fe9_8c64_043c02f76012",
+        "label": "Gender",
+        "depth": 3,
+        "parent": "Nonmodifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_a9798871_f61a_49c1_9028_347685f1b858",
+        "label": "Geographic area",
+        "depth": 3,
+        "parent": "Nonmodifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#b50fd_e7e4_40a7_ae3f_51da37eed11f",
+        "label": "Low birth weight",
+        "depth": 3,
+        "parent": "Nonmodifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9d05e5aa_f887_4453_ab25_2fdd508fe503",
+        "label": "Race",
+        "depth": 3,
+        "parent": "Nonmodifiable risk factors"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#c330b355_9f40_46e5_8954_81a8b3caae0b",
+        "label": "Jak-Stat signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f48852_f050_4746_94f0_0736bf9a4f48",
+        "label": "Mitogen-Activated Protein Kinase Signaling Pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f3bf6b9_9787_4de1_b3ca_ae502574d803",
+        "label": "Notch signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#a50140d4_6c88_458b_8d87_abfa9f84ad8a",
+        "label": "Toll-like receptor signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#c05be1c9_54c2_4ddb_a07b_b4513e3861a5",
+        "label": "angiopoietin signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#a61b2f96_5d0a_4aed_b310_31e62e630661",
+        "label": "brain-derived neurotrophic factor signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#b60c_c44d_492e_95b2_77fa416b42d5",
+        "label": "c-Jun N-terminal kinases MAPK signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#e82a5_da2e_4a70_8c1c_087debcfccb1",
+        "label": "chemokine (C-C motif) ligand 2 signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f7e84cef_d074_4daf_98d3_2eddcbd76e09",
+        "label": "endoplasmic reticulum stress - the unfolded protein response pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#dbf17_c9c0_412f_8e4f_38d84fdd831c",
+        "label": "homocysteine metabolic pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#e2de72_5c5a_4c80_82dd_9b3dff9120ba",
+        "label": "immune response pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#ba32cac_a40b_4d53_a5f7_e91527f7182a",
+        "label": "inflammatory response pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#bfec70d0_115d_4525_ac47_ade273cb9c24",
+        "label": "lipid metabolic pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#e608ab18_1d45_4b78_8002_7d67e1f105b8",
+        "label": "mTOR signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#f09e0b39_008f_41b4_b7e9_cbf7ce4f1db5",
+        "label": "necrosis pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#a1a5621d_cf37_4551_9f9e_dea4fdffdda6",
+        "label": "nuclear factor kappa B signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#b04d32_022f_412c_bf00_163a8abd314a",
+        "label": "nuclear factor, erythroid 2 like 2 signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#a8a3911e_9506_4167_9cf1_08fbda8fd13f",
+        "label": "oxidative stress response pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#b_ecbf_4257_91c5_f5a5e69afaa3",
+        "label": "p38 MAPK signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#e0442c_c28d_44ca_8a87_13bd37843bac",
+        "label": "phosphatidylinositol 3-kinase-Akt signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#b54883_b1c9_4533_b8c2_e685480c95ba",
+        "label": "retinoic acid signaling pathway",
+        "depth": 3,
+        "parent": "Pathway"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_022cbdcd_3fff_4455_b270_46d6036d44f8",
+        "label": "Low hemoglobin level",
+        "depth": 3,
+        "parent": "Prestroke comorbidity"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_2f0a3867_aba2_4867_9dd8_cb2061fb1432",
+        "label": "Poor nutritional status",
+        "depth": 3,
+        "parent": "Prestroke comorbidity"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_948397ce_3064_4c81_b4e8_e11baedb9d0a",
+        "label": "Prior stroke",
+        "depth": 3,
+        "parent": "Prestroke comorbidity"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8e839d79_7c1d_4f14_ad45_ef40c785730b",
+        "label": "Renal dysfunction",
+        "depth": 3,
+        "parent": "Prestroke comorbidity"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_29d0402d_04f4_46ad_b156_3c6c372a481c",
+        "label": "Risk factor reduction",
+        "depth": 3,
+        "parent": "Primary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_c7f8485a_093b_4500_a95d_748824587064",
+        "label": "Screening for sleep apnea",
+        "depth": 3,
+        "parent": "Primary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_d00aada0_e196_4ffc_93f3_03814e5e0166",
+        "label": "Self monitoring of blood pressure",
+        "depth": 3,
+        "parent": "Primary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6ff7f659_65cb_49e7_8ec4_d2b4a33203fa",
+        "label": "Carotid revascularization",
+        "depth": 3,
+        "parent": "Secondary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_74cf6ef6_64b8_4ab5_83ad_218dcd7e93c1",
+        "label": "Chronic blood transfusion",
+        "depth": 3,
+        "parent": "Secondary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_550741a9_df25_46a1_8314_68487099818e",
+        "label": "Measurement of body mass index",
+        "depth": 3,
+        "parent": "Secondary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ae25a0e5_01f8_44fc_8769_20cf4f9a77ef",
+        "label": "Nutritional counseling",
+        "depth": 3,
+        "parent": "Secondary prevention of stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_3a5aa8ca_3fe4_4638_a4ca_66db3fb85393",
+        "label": "Carotid endarterectomy",
+        "depth": 3,
+        "parent": "Secondary prevention of stroke, Treatment of ischemic stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b66851a5_5d9a_485a_89b0_404e0260ce74",
+        "label": "Procoagulant medications",
+        "depth": 3,
+        "parent": "Treatment of hemorrhagic stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_cc0669bb_dfbc_4fdc_927b_79ba78033ee2",
+        "label": "Recombinant Activated Factor VII",
+        "depth": 3,
+        "parent": "Treatment of hemorrhagic stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_50d63b48_6702_418a_9560_cf1ea383c8c5",
+        "label": "Treatment of fibrinolize",
+        "depth": 3,
+        "parent": "Treatment of hemorrhagic stroke"
+      },
+      {
+        "id": "http://www.semanticweb.org/ontologies/STO.owl#OWLClass_14307b04_e3e7_44e1_8b4e_a95f317dbdde",
+        "label": "Bone marrow stromal cell therapy",
+        "depth": 3,
+        "parent": "Treatment of ischemic stroke"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 72,
+    "duplicate_labels": 7,
+    "duplicate_examples": [
+      [
+        "Barbiturate",
+        "Barbiturate"
+      ],
+      [
+        "interleukin 6",
+        "Interleukin 6"
+      ],
+      [
+        "Heroin",
+        "Heroin"
+      ],
+      [
+        "Phenylpropanolamine",
+        "Phenylpropanolamine"
+      ],
+      [
+        "Transforming growth factor beta",
+        "Transforming growth factor beta"
+      ],
+      [
+        "Heart failure",
+        "Heart failure"
+      ],
+      [
+        "coagulation factor XIIIa",
+        "Coagulation factor XIIIa"
+      ]
+    ],
+    "style_issues": {
+      "underscore": {
+        "count": 9,
+        "examples": [
+          "result_from",
+          "preceded_by",
+          "part_of",
+          "result_in",
+          "derives_from",
+          "contained_in",
+          "is_a",
+          "associated_with"
+        ]
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 4,
+        "examples": [
+          "Ipsilateral third cranial nerve  palsy",
+          "Deficiency of  protein C",
+          "Deficiency of  protein S",
+          "Injection of tPA  using catheter"
+        ]
+      }
+    },
+    "casing": {
+      "Title Case": 120,
+      "Sentence case": 1103,
+      "mixed": 37
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "result": "pass"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "2017-11-01",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "http://www.semanticweb.org/ontologies/STO.owl#",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 5,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 32
+      },
+      "covered": 5,
+      "coverage": 0.132,
+      "covered_but_leaf": 5,
+      "covered_in_relations": 5,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "coagulation": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 14,
+        "core": 4,
+        "fuzzy": 0,
+        "related": 8,
+        "none": 52
+      },
+      "covered": 18,
+      "coverage": 0.231,
+      "covered_but_leaf": 18,
+      "covered_in_relations": 17,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 3,
+          "total": 5,
+          "coverage": 0.6
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 11,
+          "total": 29,
+          "coverage": 0.379
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 3,
+          "total": 7,
+          "coverage": 0.429
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 5,
+        "core": 1,
+        "fuzzy": 2,
+        "related": 4,
+        "none": 100
+      },
+      "covered": 8,
+      "coverage": 0.071,
+      "covered_but_leaf": 7,
+      "covered_in_relations": 8,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 1,
+          "total": 4,
+          "coverage": 0.25
+        },
+        "adjunctive therapies": {
+          "covered": 2,
+          "total": 20,
+          "coverage": 0.1
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 1,
+          "total": 10,
+          "coverage": 0.1
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 2,
+          "total": 15,
+          "coverage": 0.133
+        }
+      }
+    }
+  }
+}

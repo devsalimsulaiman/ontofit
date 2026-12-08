@@ -1,0 +1,9 @@
+id	subject	predicate	object	category	relation
+e1	ex:Diag	biolink:subclass_of	ex:Sepsis		rdfs:subClassOf
+e2	ex:Shock	biolink:subclass_of	ex:Sepsis		rdfs:subClassOf
+e3	ex:Lab	biolink:subclass_of	ex:Diag		rdfs:subClassOf
+e4	ex:Creat	biolink:subclass_of	ex:Lab		rdfs:subClassOf
+e5	ex:Q	biolink:subclass_of	ex:Diag		rdfs:subClassOf
+e6	ex:Multi	biolink:subclass_of	ex:Lab		rdfs:subClassOf
+e7	ex:Multi	biolink:subclass_of	ex:Q		rdfs:subClassOf
+e8	ex:has_symptom	rdfs:domain	ex:Sepsis		rdfs:domain

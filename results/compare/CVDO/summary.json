@@ -1,0 +1,781 @@
+{
+  "ontology": "CVDO",
+  "source": "KGX:/tmp/kgcache/kgx/CVDO",
+  "structure": {
+    "classes": 914,
+    "deprecated": 0,
+    "subclass_links": 740,
+    "roots": [
+      {
+        "id": "BFO:0000001",
+        "label": "entity",
+        "children": 2
+      },
+      {
+        "id": "BFO:0000169",
+        "label": "specifically depends on at some time",
+        "children": 1
+      },
+      {
+        "id": "BFO:0000111",
+        "label": "has proper continuant part at all times",
+        "children": 1
+      },
+      {
+        "id": "BFO:0000137",
+        "label": "proper part of continuant at all times",
+        "children": 1
+      }
+    ],
+    "orphans": 188,
+    "orphan_examples": [
+      "OBO:bfo.owl",
+      "contains process",
+      "located in at all times",
+      "has specific dependent at all times",
+      "concretizes at all times",
+      "concretized by at all times",
+      "participates in at all times",
+      "has location at all times",
+      "OBO:fma.owl",
+      "OBO:doid.owl",
+      "OBO:iao.owl",
+      "OBO:doid#gram-positive_bacterial_infectious_disease",
+      "BFO CLIF specification label",
+      "http://example.com/bfo-spec-label",
+      "OBO:ogms.owl",
+      "CVDO definition",
+      "BFO OWL specification label",
+      "foaf:homepage",
+      "CVDO editor note",
+      "BFO:0000134"
+    ],
+    "leaves": 491,
+    "leaf_share": 0.676,
+    "max_depth": 16,
+    "mean_depth": 7.16,
+    "median_depth": 7.0,
+    "depth_histogram": {
+      "0": 4,
+      "1": 5,
+      "2": 7,
+      "3": 11,
+      "4": 19,
+      "5": 91,
+      "6": 145,
+      "7": 166,
+      "8": 110,
+      "9": 77,
+      "10": 42,
+      "11": 28,
+      "12": 7,
+      "13": 6,
+      "14": 3,
+      "15": 2,
+      "16": 3
+    },
+    "mean_children_nonleaf": 3.15,
+    "single_child_classes": 99,
+    "classes_over_25_children": 4,
+    "multi_parent_classes": 18,
+    "cycles": 0,
+    "namespaces": {
+      "OBO:": 298,
+      "DOID:": 293,
+      "FMA:": 90,
+      "BFO:": 51,
+      "OGMS:": 12,
+      "foaf:": 2,
+      "dct:": 2,
+      "OBO:doid#": 1,
+      "http://example.com/": 1,
+      "N5c8951ae8c024aaf8eeb0da77293a773:": 1,
+      "N1b99abd16a78476f8b693c8ea3c345f1:": 1,
+      "N76f7d1383a1947d2b4cf30c7dc3d7f58:": 1,
+      "N06a896fa2622447a98af6b7ac0ecd00c:": 1,
+      "Nbcf86ed8832a47bba6a520e1b8ac70ed:": 1,
+      "N383593592f8f47b4b04c5208ec9addb9:": 1,
+      "Ne128dbf97a6e4c2697220b4462f22328:": 1,
+      "Nd0b6769a725244ff975788c6b4af173c:": 1,
+      "N689f56009e7a4d3f8d6310331ad5666d:": 1,
+      "Nbf455876b14d461aae0c8702d8365c25:": 1,
+      "N343d2cedd5924b298eda07c4060b90cd:": 1,
+      "N021b88a23eb142ad9d3e38e7b21b7538:": 1,
+      "N5ff759d6d3a24123b28f6c52915f565c:": 1,
+      "N7a92bf1d3af5470bb787f88f91788202:": 1,
+      "N3fbe9cd38a2a47b48eb5e40e07e52f50:": 1,
+      "N35093995515d423eb3f5eb7b9e7cdcf9:": 1,
+      "N7e85aa381af04e8a986b0d8b1187cd6a:": 1,
+      "N5ee00f67fb5c45b2b847364ab79aa126:": 1,
+      "N00bd1e4a221644819e3aeb0e6253fa46:": 1,
+      "Nb756df18bf4c498099ea64484fe6c27c:": 1,
+      "N581ab5f1ab794cc7827a843418239a8d:": 1,
+      "Nab2979df02a543e58c5ff3694cefc79e:": 1,
+      "N1ad9370f1602494e99fa082ff8b109b1:": 1,
+      "Na2597b762ac7443a9fd38ef89fdd2e09:": 1,
+      "N76b59cd02ebe483097f1b391c1a6c980:": 1,
+      "Nf2a38f8c3f0145e3b234f703e945f593:": 1,
+      "N5098d173be724f3588da9a295b8421bd:": 1,
+      "N54bf9d317fde4599b17bdc221ac409b8:": 1,
+      "Nb8ac25f8d8cf41c6952b8b96528ca6fd:": 1,
+      "Na6171f9a6a964bb2b72d512a98ffcd9c:": 1,
+      "N58b7c311f0ca43d4bacafe6b1141e590:": 1,
+      "N7c31c846e60b4a0eb79f64b79ff8ed64:": 1,
+      "Nf4867b623e934c4ea1c01aa6f10697c1:": 1,
+      "Nd714d5de9704494b850f684736fc2633:": 1,
+      "Ncefba13761bf4ad596fa0270373bab2a:": 1,
+      "N85af9e965eee466b95883c9a913f49d4:": 1,
+      "Nf476064f963d47b8a836aaa7ae04794b:": 1,
+      "N56dbfc8a0efe49e7a7772ccbab4d6864:": 1,
+      "Nc6ff8ba6837c439abf25e2d9f6ef5b49:": 1,
+      "N4fd67983344f4c1aa8709853f526ea90:": 1,
+      "Nda6f48b704cf46d7a0495a4773930f86:": 1,
+      "N5adf1ccefa794b078fd93eaf3b2dd859:": 1,
+      "N88d0b8829eb844858866bcc596aa9cc4:": 1,
+      "N1ae8e7baea2d459a931d79d7deb6ee08:": 1,
+      "N87699f23051f4806b43d37e2bef36202:": 1,
+      "N5c68a20de80348839106a661547bd176:": 1,
+      "N48b6ebf4a98f4ac7a55bd765a185bbc2:": 1,
+      "Nf5f27c619e144d4b8b400171ccdc6030:": 1,
+      "N5edba3a53f364ef4883333413c48584e:": 1,
+      "N8d4b15ee4b164c97b1b3b9f127314994:": 1,
+      "N5e435ff3e3c043d4af01e6c92b9b3768:": 1,
+      "N0c8bec5035244634b789e77798d13f4c:": 1,
+      "N3ed49bf57f3a4a019b6344faf24ac0f3:": 1,
+      "Ndbf4dacc8a6c4d0e914cc713ed8f6ed4:": 1,
+      "N122c94d68e794f139786645bac233edd:": 1,
+      "N813ceae9508f4254a3623ce3de1ce30f:": 1,
+      "N6c0142c62d284a279e4c60f014b96c6c:": 1,
+      "N3e4a804eb00244fba8f7033f61154a20:": 1,
+      "N3a4930a19e6f4e5ab60cff3d5f8605e3:": 1,
+      "Nf978b767d9684e7383d575d7b7617617:": 1,
+      "Na8a6e0f6ad2544a893612e539c6427bd:": 1,
+      "Nd57faf0f45a64cd8865a2992bde079b8:": 1,
+      "Nbaf27791110645e5a22c8bd434353188:": 1,
+      "N989fb18b22e04a6fad8060f802f84825:": 1,
+      "N4b7c7cb5e93c431d9fcdd540e7f45cc9:": 1,
+      "Nbc2fac5bea194f04947ef1a772fdbb02:": 1,
+      "Nfd16a086129a4735be16f1057c3904a3:": 1,
+      "N2d5f75f4e893480aafef6c296c70dfbf:": 1,
+      "Nf47056c545934464a509d9094472411f:": 1,
+      "N9c9db02fd8c24eeb97ef6b2e3eec6506:": 1,
+      "Nb4b644b8d26744768c9ed982a4dcc4e7:": 1,
+      "N62717c44f17e4dffa9371a17b7e768ff:": 1,
+      "Ndd2f5660116249fc9cee1bdad3061383:": 1,
+      "Na5b09208c6494f2884eb5733fb4f7bae:": 1,
+      "Nb82ba4fe82bd4ca4b2713bbb0e874a82:": 1,
+      "N3b54a5bfa48d45a88e149b13cda83e09:": 1,
+      "N2da376b5289f46ea80c259d507cb9083:": 1,
+      "N7d1fd488baa543c8a5df980fe86a5ba2:": 1,
+      "Nfd36bfd72b62425fa28cd8147293e7d1:": 1,
+      "N1fbd120462524cfca8c23e9079a58b9a:": 1,
+      "Nfc8519d2f37541b8b384733505ab09ed:": 1,
+      "N1e723c2dcd1645ad9219fd45c06e8238:": 1,
+      "Ned05553ca68349f981b6e69c3d32488f:": 1,
+      "Naeadfb2bbf594a70b3b1242b01f3d88f:": 1,
+      "N142688ff10524ee8aeb46b2c8d0a3d6a:": 1,
+      "N05673d9578644fe3b77c8c6c9dc2abf5:": 1,
+      "N1a0d9b25cd554df0ad443c9180224250:": 1,
+      "N2ea49c83a16b486bb869d50e8554e4da:": 1,
+      "N1212ab013a67413e8dfe0360ca07bfc3:": 1,
+      "N8f57c11d89f142a499c8899967c001ab:": 1,
+      "N80d57b3ae9224d0dbcb2496c1cbd75b9:": 1,
+      "N4aacb548c7a74f1b96e11cce89a73234:": 1,
+      "N07392f8e56754a4087a91d1b41db43e1:": 1,
+      "N98ebcb9f24574f63a3feb77aaffaae12:": 1,
+      "N14aef20279024e519e72885a49ef69fc:": 1,
+      "N374bce8b32164599acbdb638f298e8e2:": 1,
+      "N5e79392e408f4bf880822de79edd82f7:": 1,
+      "N97c438830b21406c9606ef7eabf32fc8:": 1,
+      "N4784bba1d81340448a344c491abe81d3:": 1,
+      "N5b404755932144908e368ede574f7c66:": 1,
+      "Ncfdaaa941e854410a71cc56d4f39c628:": 1,
+      "N6d38b977b09a479fb817504193b5d77c:": 1,
+      "N18cfbf99902b4482a273ed7893520ac9:": 1,
+      "Nb33076936c5c409f99679b587755b63b:": 1,
+      "Nba0a8d199ede4d059a318346abdaa53a:": 1,
+      "N0efd407550f449b6865abaa9a7cf323c:": 1,
+      "N7d886c311ca34c3ba4d7a2ca0ecd16ed:": 1,
+      "N202daeb9bea74f86ac3dfd275e1190e9:": 1,
+      "Nc3848ea42bd344d6901801b4a8f1f4a6:": 1,
+      "N714e3b5ff1144d6dbdb381ea1d69e957:": 1,
+      "N39bdce8a01d74c6485cc1cd3c12bbd7e:": 1,
+      "N6bf22f0fac894afb871b32f6a25e57b4:": 1,
+      "N3756ea50c394472fbb83daed198aa7c3:": 1,
+      "N851aa3bd12c64bf98d64d735dba2a66f:": 1,
+      "Nf593c8c346ac4921b9b61c7694bbe668:": 1,
+      "Na07b06276e334500b972940649c0a6b7:": 1,
+      "N6d7842cbe56a4d1c8a204b5e88d5ddff:": 1,
+      "Nbf3385f28b99439d8427b06e61a56011:": 1,
+      "N9bc0e08edbe6463b9d4d00a88dfd9587:": 1,
+      "Nfe2451b9384347738409972ddc5891fb:": 1,
+      "N4ab92aa69c204b43a6f33625d244f675:": 1,
+      "N82c5e1f7a1784922915baf1d0ce7f1c4:": 1,
+      "N47548e4eb7bc4d6f90af30c385b4a70e:": 1,
+      "N1f4dcd44e6e04de3a49c35c58f8097b3:": 1,
+      "Nb590d3d08afa4a1fb1522a00f3020eb0:": 1,
+      "N61e4ab97830b4c7b9e44a7722177a81d:": 1,
+      "N73db73c234e6460995c8b73910631b21:": 1,
+      "N7bfb17ce29774096ac1188b02d7d2c41:": 1,
+      "N9a240bd6a0014e198c4a95a91bc97cf1:": 1,
+      "Nfffecc8424f543c5aa6be7b08695d9f6:": 1,
+      "N872c58e8511a44b491e5c80a2e82a77d:": 1,
+      "N7a53a4aa55524ec681e8e36559eb10ef:": 1,
+      "N5c52627836ba4b3d8f002066f5a9b3f2:": 1,
+      "Ndd981c2a97df476ab646308603eb5b31:": 1,
+      "N1d8fc08dbc3d4ddbbe0cb6b8f5b5a58b:": 1,
+      "N7276b205259b4d0fbdf38455fa2da725:": 1,
+      "Nb59a94658bdf4826988532e8fb486588:": 1,
+      "Na1edc35cab8c479d9dd438ea21d98ce4:": 1,
+      "N97beb80e0cd04e85bd45449f014458ff:": 1,
+      "N1851c39d12684b9695b4788c989b1e61:": 1,
+      "N5ee66bc7bf6c408591ab20fd57275394:": 1,
+      "N8dd5e62bf9734ce883900df21691655b:": 1,
+      "N2043079efea349a68be0048c645aae07:": 1,
+      "N60caff236ed64655937c429fa76bf9c6:": 1,
+      "N48c83968abf54111a9f17bad350dfe01:": 1,
+      "Nf3877af067364d8da4f8e450da9feaa3:": 1,
+      "N581800e398494e14b4cd754abe22e472:": 1,
+      "N5e560d9e84414879b38711cb68dbb77e:": 1,
+      "N82792ac21ae0440281db00db39a09ce2:": 1,
+      "N2dea7cfe44894033b1c80fc8fd57e9b8:": 1,
+      "Nb32f45ebc922470eba61952e061316d8:": 1,
+      "Ne052bced27ad479dbb5a35dbdfb94467:": 1,
+      "N72baff26c09045308f9098c814455158:": 1,
+      "N951e01826bcb4b7782c640188f09ba5e:": 1,
+      "Nf2d7db008d194ea58a3fe22a3259c851:": 1,
+      "N21650f3a64954cf597ed32c66d75b6e2:": 1,
+      "N36d475ccb0b74f9ea78351747a68a2a8:": 1,
+      "N16cc2f9c258b4a9eacb49f8af614f9f9:": 1,
+      "N5005036aae334860bf4fbe674cbb27b3:": 1,
+      "N2353bac4cdbb48b3acd0779db42f2690:": 1,
+      "N3c950bba65f64e8889b594beea3d4f2c:": 1,
+      "N88a9f8dd0ba141c884a0636aeb5bfc60:": 1,
+      "Naabdc0a5d952484b896ead21b11c7741:": 1,
+      "N8f12e5e785f94787b54860ad053db16e:": 1
+    },
+    "properties": 66,
+    "property_labels": [
+      "Cardio Vascular Disease Ontology",
+      "bearer of at all times",
+      "bearer of at some time",
+      "concretized by at some time",
+      "concretizes at some time",
+      "disposition of at all times",
+      "during which exists",
+      "exists at",
+      "function of at all times",
+      "generically depends on at some time",
+      "has continuant part at all times",
+      "has continuant part at all times that part exists",
+      "has continuant part at some time",
+      "has disposition at all times",
+      "has disposition at some time",
+      "has function at all times",
+      "has function at some time",
+      "has generic dependent at some time",
+      "has history",
+      "has location at some time",
+      "has material basis at all times",
+      "has member part at some time",
+      "has occurrent part",
+      "has participant at all times",
+      "has participant at some time",
+      "has profile",
+      "has proper continuant part at some time",
+      "has proper occurrent part",
+      "has proper temporal part",
+      "has quality at all times",
+      "has quality at some time",
+      "has role at all times",
+      "has role at some time",
+      "has spatial occupant at some time",
+      "has spatiotemporal occupant",
+      "has specific dependent at some time",
+      "has temporal occupant",
+      "has temporal part",
+      "history of",
+      "inheres in at all times",
+      "located in at some time",
+      "material basis of at all times",
+      "material basis of at some time",
+      "member part of at some time",
+      "occupies spatial region at some time",
+      "occupies spatiotemporal region",
+      "occupies temporal region",
+      "occurs in",
+      "part of continuant at all times",
+      "part of continuant at all times that whole exists",
+      "part of continuant at some time",
+      "part of occurrent",
+      "participates in at some time",
+      "process profile of",
+      "projects onto spatial region at some time",
+      "projects onto temporal region",
+      "proper part of continuant at some time",
+      "proper part of occurrent",
+      "proper temporal part of",
+      "quality of at all times",
+      "realized in",
+      "realizes",
+      "role of at all times",
+      "spatial projection of spatiotemporal at some time",
+      "temporal part of",
+      "temporal projection of spatiotemporal"
+    ],
+    "class_relations": 805,
+    "class_relation_predicates": {
+      "IAO:0000412": 395,
+      "BFO:0000054": 130,
+      "BFO:0000066": 76,
+      "BFO:0000082": 47,
+      "BFO:0000113": 40,
+      "BFO:0000167": 29,
+      "BFO:0000132": 23,
+      "BFO:0000176": 9,
+      "BFO:0000186": 9,
+      "BFO:0000178": 8,
+      "BFO:0000187": 8,
+      "BFO:0000117": 8,
+      "owl:disjointWith": 7,
+      "BFO:0000083": 3,
+      "OIO:inSubset": 2,
+      "BFO:0000052": 2,
+      "BFO:0000108": 2,
+      "owl:equivalentClass": 1,
+      "BFO:0000058": 1,
+      "BFO:0000153": 1,
+      "BFO:0000169": 1,
+      "BFO:0000130": 1,
+      "BFO:0000184": 1,
+      "BFO:0000151": 1
+    },
+    "classes_in_relations": 779,
+    "top_branches": [
+      {
+        "id": "BFO:0000002",
+        "label": "continuant",
+        "root": "entity",
+        "descendants": 497,
+        "leaf_share": 0.656,
+        "max_depth": 16
+      },
+      {
+        "id": "BFO:0000003",
+        "label": "occurrent",
+        "root": "entity",
+        "descendants": 220,
+        "leaf_share": 0.736,
+        "max_depth": 11
+      },
+      {
+        "id": "BFO:0000070",
+        "label": "specifically depends on at all times",
+        "root": "specifically depends on at some time",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "BFO:0000172",
+        "label": "has member part at all times",
+        "root": "has proper continuant part at all times",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "BFO:0000173",
+        "label": "member part of at all times",
+        "root": "proper part of continuant at all times",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "BFO:0000031",
+        "label": "generically dependent continuant",
+        "depth": 2,
+        "parent": "continuant"
+      },
+      {
+        "id": "BFO:0000035",
+        "label": "process boundary",
+        "depth": 2,
+        "parent": "occurrent"
+      },
+      {
+        "id": "BFO:0000011",
+        "label": "spatiotemporal region",
+        "depth": 2,
+        "parent": "occurrent"
+      },
+      {
+        "id": "OGMS:0000059",
+        "label": "etiological process",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "BFO:0000182",
+        "label": "history",
+        "depth": 3,
+        "parent": "process"
+      },
+      {
+        "id": "BFO:0000144",
+        "label": "process profile",
+        "depth": 3,
+        "parent": "process"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 177,
+    "duplicate_labels": 1,
+    "duplicate_examples": [
+      [
+        "left bundle branch block (process)",
+        "left bundle branch block (process)"
+      ]
+    ],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 0,
+        "examples": []
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    "casing": {
+      "Sentence case": 656,
+      "mixed": 3
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "http://creativecommons.org/licenses/by/4.0/",
+      "result": "pass"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "2024-05-17",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "OBO:",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 38
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 0,
+        "none": 78
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 0,
+          "total": 29,
+          "coverage": 0.0
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 0,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 111
+      },
+      "covered": 0,
+      "coverage": 0.0,
+      "covered_but_leaf": 0,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "adjunctive therapies": {
+          "covered": 0,
+          "total": 20,
+          "coverage": 0.0
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 0,
+          "total": 15,
+          "coverage": 0.0
+        }
+      }
+    }
+  }
+}

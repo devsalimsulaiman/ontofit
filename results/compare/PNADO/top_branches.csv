@@ -1,0 +1,82 @@
+id,label,root,descendants,leaf_share,max_depth
+OBO:PNADO_0000123,Organism,BFO:0000040,312,0.628,14
+DOID:850,lung disease,OGMS:0000031,233,0.773,8
+OBO:SYMP_0000410,neurological and physiological symptom,OGMS:0000020,144,0.736,9
+OBO:SYMP_0000514,respiratory system and chest symptom,OGMS:0000020,72,0.847,4
+OBO:SYMP_0000597,head and neck symptom,OGMS:0000020,68,0.824,7
+OBO:PNADO_0000003,General symptom,OGMS:0000020,53,0.868,4
+OBO:SYMP_0000459,digestive system symptom,OGMS:0000020,47,0.851,4
+OBO:PNADO_0000005,Abnormal pulmonary examination,OGMS:0000083,40,0.725,5
+http://purl.bioontology.org/ontology/SNOMEDCT/29857009,Chest pain,OGMS:0000085,32,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/75367002,Blood pressure,OGMS:0000029,28,0.786,5
+OBO:PNADO_0000007,Medical imaging,OGMS:0000108,26,0.808,5
+http://purl.bioontology.org/ontology/SNOMEDCT/392570002,Blood pressure finding,OGMS:0000083,24,0.958,3
+OBO:SYMP_0000488,skin and integumentary tissue symptom,OGMS:0000020,24,0.792,4
+OBO:PNADO_0000008,Procedure,OGMS:0000108,24,0.75,4
+http://purl.bioontology.org/ontology/LNC/LP72677-5,Heart rate,OGMS:0000029,21,0.952,3
+OBO:PNADO_0000016,Cardiovascular disease,OGMS:0000031,17,0.765,4
+http://radlex.org/RID/RID4843,fistula,OGMS:0000017,16,0.938,3
+http://radlex.org/RID/RID43255,consolidation,OGMS:0000017,14,0.857,3
+OBO:PNADO_0000804,Blood examination,OGMS:0000056,11,0.636,4
+http://radlex.org/RID/RID28530,opacity,OGMS:0000017,11,0.909,3
+OBO:PNADO_0000830,General clinical finding,OGMS:0000014,11,0.909,3
+IDO:0000436,infectious disease,OGMS:0000031,9,0.556,4
+HP:0012824,Severity,OGMS:0000093,9,0.889,3
+OBO:SYMP_0000473,"nutrition, metabolism, and development symptom",OGMS:0000020,7,0.714,4
+http://purl.bioontology.org/ontology/SNOMEDCT/167944006,Pleural fluid examination,OGMS:0000056,6,0.667,3
+http://purl.bioontology.org/ontology/SNOMEDCT/73452002,Abscess of lung,OGMS:0000017,6,1.0,2
+IDO:0000450,pathogenic disposition,BFO:0000016,6,0.667,4
+http://purl.bioontology.org/ontology/SNOMEDCT/191816009,Drug dependence,OGMS:0000031,5,0.4,4
+OBO:PNADO_0000802,Antigen test,OGMS:0000056,5,0.6,4
+http://radlex.org/RID/RID3711,abscess,OGMS:0000017,5,1.0,2
+OBO:PNADO_0000231,Tracheal aspiration finding,OGMS:0000018,4,1.0,2
+OBO:PNADO_0000806,Respiratory tract specimen examination,OGMS:0000056,4,0.5,4
+OBO:PNADO_0000834,Seasons,Patient infection exposure,4,1.0,2
+OBO:PNADO_0000825,Respiratory lab test finding,OGMS:0000018,3,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/75934005,Metabolic disease,OGMS:0000031,3,0.333,4
+DOID:18,urinary system disease,OGMS:0000031,3,1.0,2
+RO:0002131,overlaps,mereotopologically related to,3,0.667,3
+http://purl.bioontology.org/ontology/LNC/MTHU001929,Albumin,OGMS:0000018,2,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/250767002,Pulmonary artery pressure,OGMS:0000029,2,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/86290005,Respiratory rate,OGMS:0000029,2,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/111590001,Disorder of lymphoid system,OGMS:0000031,2,0.5,3
+http://radlex.org/RID/RID4872,effusion,OGMS:0000017,2,1.0,2
+http://radlex.org/RID/RID28493,atelectasis,OGMS:0000017,2,1.0,2
+http://purl.org/cpr/healthcare-professional-role,healthcare professional role,BFO:0000023,2,0.5,3
+OBO:SYMP_0000486,urinary system symptom,OGMS:0000020,2,1.0,2
+OBO:PNADO_0000833,History of recent travel,Patient infection exposure,2,1.0,2
+HP:0001882,Leukopenia,OGMS:0000018,1,1.0,2
+http://purl.bioontology.org/ontology/LNC/LP14492-0,Urea nitrogen,OGMS:0000018,1,1.0,2
+http://purl.bioontology.org/ontology/LNC/LP14752-7,pH,OGMS:0000018,1,1.0,2
+http://purl.bioontology.org/ontology/LNC/LP29701-7,Body temperature,OGMS:0000029,1,1.0,2
+DOID:14566,disease of cellular proliferation,OGMS:0000031,1,1.0,2
+DOID:526,human immunodeficiency virus infectious disease,OGMS:0000031,1,1.0,2
+DOID:3342,bone inflammation disease,OGMS:0000031,1,1.0,2
+DOID:77,gastrointestinal system disease,OGMS:0000031,1,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/128139000,Inflammatory disorder,OGMS:0000031,1,1.0,2
+HP:0003326,Myalgia,OGMS:0000085,1,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/40196000,Mild pain,OGMS:0000085,1,1.0,2
+http://purl.bioontology.org/ontology/SNOMEDCT/76948002,Severe pain,OGMS:0000085,1,1.0,2
+IDO:0000405,pathogen role,BFO:0000023,1,1.0,2
+OBO:SYMP_0000528,cardiovascular system symptom,OGMS:0000020,1,1.0,2
+OBO:PNADO_0000874,Pathogen,BFO:0000040,1,1.0,2
+RO:0003302,causes or contributes to condition,causally related to,1,1.0,2
+RO:0002581,is a defining property chain axiom,RO:0002580,1,1.0,2
+HP:0001873,Thrombocytopenia,OGMS:0000018,0,,1
+http://purl.bioontology.org/ontology/LNC/LA24772-8,Lactic acidosis in blood,OGMS:0000018,0,,1
+HP:0001974,Leukocytosis,OGMS:0000018,0,,1
+http://purl.bioontology.org/ontology/SNOMEDCT/190905008,Cystic fibrosis,OGMS:0000034,0,,1
+http://purl.bioontology.org/ontology/SNOMEDCT/50415004,Moderate pain,OGMS:0000085,0,,1
+OBO:PNADO_0000021,Elevation of hemidiaphragm,OGMS:0000017,0,,1
+HP:0000969,Edema,OGMS:0000037,0,,1
+http://purl.org/cpr/patient-role,patient role,BFO:0000023,0,,1
+OBO:PNADO_0001174,History of exposure to bat or bird dropping,Patient infection exposure,0,,1
+OBO:PNADO_0000831,Infectious contact,Patient infection exposure,0,,1
+OBO:PNADO_0001170,History of exposure to rabbits,Patient infection exposure,0,,1
+OBO:PNADO_0001176,History of hotel stay,Patient infection exposure,0,,1
+OBO:PNADO_0001173,History of exposure to birds,Patient infection exposure,0,,1
+OBO:PNADO_0000832,Invasive mechanical ventilation,Patient infection exposure,0,,1
+OBO:PNADO_0000039,Workplace contact,Patient infection exposure,0,,1
+OBO:PNADO_0000038,Household contact,Patient infection exposure,0,,1
+RO:0002092,happens during,ends during,0,,1
+RO:0002314,inheres in part of,depends on,0,,1

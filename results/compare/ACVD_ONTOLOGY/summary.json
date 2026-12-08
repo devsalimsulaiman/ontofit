@@ -1,0 +1,3475 @@
+{
+  "ontology": "ACVD_ONTOLOGY",
+  "source": "KGX:/tmp/kgcache/kgx/ACVD_ONTOLOGY",
+  "structure": {
+    "classes": 1737,
+    "deprecated": 0,
+    "subclass_links": 1911,
+    "roots": [
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859308",
+        "label": "Complication",
+        "children": 13
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859319",
+        "label": "危险因素",
+        "children": 2
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571344985979351040",
+        "label": "发病机制",
+        "children": 2
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571362618128723968",
+        "label": "临床表现",
+        "children": 13
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571338839176507399",
+        "label": "诊断",
+        "children": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571343138086449152",
+        "label": "预防",
+        "children": 2
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571338839176507396",
+        "label": "Treatment",
+        "children": 2
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571338839176507395",
+        "label": "合并症",
+        "children": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585118149809008645",
+        "label": "Rehabilitation",
+        "children": 4
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571351818555092992",
+        "label": "Classification of atherosclerotic cerebrovascular diseases",
+        "children": 4
+      }
+    ],
+    "orphans": 18,
+    "orphan_examples": [
+      "与...相关",
+      "oboInOwl:hasDbXref",
+      "editorialNote",
+      "references",
+      "historyNote",
+      "rdfs:resource",
+      "owl:incompatibleWith",
+      "rdfs:comment",
+      "HPO编号",
+      "altLabel",
+      "dc:description",
+      "http://www.ustb.edu.cn/thesauri/tocr/v1/data#",
+      "rdfs:seeAlso",
+      "HPO分类",
+      "definition",
+      "prefLabel",
+      "dc:source",
+      "scopeNote"
+    ],
+    "leaves": 1341,
+    "leaf_share": 0.78,
+    "max_depth": 10,
+    "mean_depth": 3.77,
+    "median_depth": 4,
+    "depth_histogram": {
+      "0": 10,
+      "1": 44,
+      "2": 250,
+      "3": 520,
+      "4": 404,
+      "5": 312,
+      "6": 110,
+      "7": 30,
+      "8": 19,
+      "9": 16,
+      "10": 4
+    },
+    "mean_children_nonleaf": 5.06,
+    "single_child_classes": 81,
+    "classes_over_25_children": 3,
+    "multi_parent_classes": 130,
+    "cycles": 0,
+    "namespaces": {
+      "http://www.ustb.edu.cn/thesauri/tocr/v1/data#": 1737
+    },
+    "properties": 0,
+    "property_labels": [],
+    "class_relations": 0,
+    "class_relation_predicates": {},
+    "classes_in_relations": 0,
+    "top_branches": [
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596123",
+        "label": "Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease",
+        "root": "诊断",
+        "descendants": 202,
+        "leaf_share": 0.827,
+        "max_depth": 6
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606380",
+        "label": "Evaluation of Atherosclerotic Cerebrovascular Disease",
+        "root": "诊断",
+        "descendants": 198,
+        "leaf_share": 0.914,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495177",
+        "label": "Thalamic infarction syndrome",
+        "root": "临床表现",
+        "descendants": 163,
+        "leaf_share": 0.742,
+        "max_depth": 8
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145007",
+        "label": "动脉粥样硬化性脑血管病的治疗",
+        "root": "Treatment",
+        "descendants": 126,
+        "leaf_share": 0.714,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495373",
+        "label": "脑干梗死综合征",
+        "root": "临床表现",
+        "descendants": 125,
+        "leaf_share": 0.648,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366048",
+        "label": "Mechanisms of atherosclerotic cerebrovascular disease",
+        "root": "发病机制",
+        "descendants": 117,
+        "leaf_share": 0.684,
+        "max_depth": 10
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365934",
+        "label": "动脉粥样硬化性脑血管病的病理生理学",
+        "root": "发病机制",
+        "descendants": 100,
+        "leaf_share": 0.72,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495410",
+        "label": "小脑梗死综合征",
+        "root": "临床表现",
+        "descendants": 91,
+        "leaf_share": 0.692,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585142456413057026",
+        "label": "康复类型",
+        "root": "Rehabilitation",
+        "descendants": 88,
+        "leaf_share": 0.852,
+        "max_depth": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495283",
+        "label": "大脑后动脉梗死综合征",
+        "root": "临床表现",
+        "descendants": 86,
+        "leaf_share": 0.779,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240161",
+        "label": "Primary prevention of atherosclerotic cerebrovascular disease",
+        "root": "预防",
+        "descendants": 79,
+        "leaf_share": 0.785,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585142456413057025",
+        "label": "rehabilitation assessment",
+        "root": "Rehabilitation",
+        "descendants": 74,
+        "leaf_share": 0.838,
+        "max_depth": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495388",
+        "label": "Vertebrobasilar infarction syndrome",
+        "root": "临床表现",
+        "descendants": 72,
+        "leaf_share": 0.75,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859289",
+        "label": "可改变的风险因素",
+        "root": "危险因素",
+        "descendants": 70,
+        "leaf_share": 0.771,
+        "max_depth": 8
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495370",
+        "label": "Basilar artery infarction syndrome",
+        "root": "临床表现",
+        "descendants": 66,
+        "leaf_share": 0.727,
+        "max_depth": 6
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495341",
+        "label": "大脑中动脉梗死综合征",
+        "root": "临床表现",
+        "descendants": 58,
+        "leaf_share": 0.81,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859303",
+        "label": "不可改变的风险因素",
+        "root": "危险因素",
+        "descendants": 53,
+        "leaf_share": 0.83,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585142456413057028",
+        "label": "康复管理",
+        "root": "Rehabilitation",
+        "descendants": 49,
+        "leaf_share": 0.898,
+        "max_depth": 4
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240083",
+        "label": "动脉粥样硬化性脑血管病二级预防",
+        "root": "预防",
+        "descendants": 47,
+        "leaf_share": 0.787,
+        "max_depth": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495217",
+        "label": "Lacunar stroke syndrome",
+        "root": "临床表现",
+        "descendants": 41,
+        "leaf_share": 0.756,
+        "max_depth": 7
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346494750191658",
+        "label": "Neuroanatomy",
+        "root": "诊断",
+        "descendants": 34,
+        "leaf_share": 0.765,
+        "max_depth": 6
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495293",
+        "label": "Hemispheric infarction syndrome",
+        "root": "临床表现",
+        "descendants": 32,
+        "leaf_share": 0.875,
+        "max_depth": 4
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967283",
+        "label": "卒中前合并症",
+        "root": "合并症",
+        "descendants": 32,
+        "leaf_share": 0.656,
+        "max_depth": 8
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244051",
+        "label": "鉴别诊断",
+        "root": "诊断",
+        "descendants": 28,
+        "leaf_share": 0.821,
+        "max_depth": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917122",
+        "label": "Nerve pathway",
+        "root": "诊断",
+        "descendants": 24,
+        "leaf_share": 0.958,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145064",
+        "label": "一般疗法",
+        "root": "Treatment",
+        "descendants": 21,
+        "leaf_share": 0.714,
+        "max_depth": 4
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495363",
+        "label": "Internal carotid artery infarction syndrome",
+        "root": "临床表现",
+        "descendants": 18,
+        "leaf_share": 0.778,
+        "max_depth": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495308",
+        "label": "大脑前动脉梗死综合征",
+        "root": "临床表现",
+        "descendants": 15,
+        "leaf_share": 1.0,
+        "max_depth": 4
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495304",
+        "label": "脉络膜前动脉梗死综合征",
+        "root": "临床表现",
+        "descendants": 9,
+        "leaf_share": 0.889,
+        "max_depth": 6
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967243",
+        "label": "共病措施",
+        "root": "合并症",
+        "descendants": 8,
+        "leaf_share": 1.0,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623295244201984",
+        "label": "rehabilitation equipment",
+        "root": "Rehabilitation",
+        "descendants": 8,
+        "leaf_share": 0.75,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967266",
+        "label": "卒中后合并症",
+        "root": "合并症",
+        "descendants": 7,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859314",
+        "label": "Dysphagia",
+        "root": "Complication",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 5
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495296",
+        "label": "Watershed infarction syndrome",
+        "root": "临床表现",
+        "descendants": 4,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859271",
+        "label": "心脏骤停",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495307",
+        "label": "Epileptic seizure",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670671495196672",
+        "label": "Cerebral hernia",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669404068802560",
+        "label": "Hemorrhagic transformation",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670871450251264",
+        "label": "Decubitus",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859192",
+        "label": "消化道出血",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859203",
+        "label": "肺炎",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859185",
+        "label": "深静脉血栓形成",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 9
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859229",
+        "label": "泌尿系感染",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859198",
+        "label": "Pulmonary embolism",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669600332869632",
+        "label": "出血性卒中",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877671658129715200",
+        "label": "心肌梗死",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593101366193287168",
+        "label": "Subtypes of Ischemic Stroke Classification System",
+        "root": "Classification of atherosclerotic cerebrovascular diseases",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099472632803328",
+        "label": "Trial of ORG 10172 in acute stroke treatment",
+        "root": "Classification of atherosclerotic cerebrovascular diseases",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099906101538816",
+        "label": "缺血性卒中病因分类系统",
+        "root": "Classification of atherosclerotic cerebrovascular diseases",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593100186683699200",
+        "label": "Chinese Ischemic Stroke Subclassification",
+        "root": "Classification of atherosclerotic cerebrovascular diseases",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      }
+    ],
+    "hollow_categories": [
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670671495196672",
+        "label": "Cerebral hernia",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670871450251264",
+        "label": "Decubitus",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669404068802560",
+        "label": "Hemorrhagic transformation",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859198",
+        "label": "Pulmonary embolism",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669600332869632",
+        "label": "出血性卒中",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877671658129715200",
+        "label": "心肌梗死",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859229",
+        "label": "泌尿系感染",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859192",
+        "label": "消化道出血",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859203",
+        "label": "肺炎",
+        "depth": 1,
+        "parent": "Complication"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495294",
+        "label": "Collier's sign",
+        "depth": 2,
+        "parent": "Basilar artery infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495330",
+        "label": "假性发作伴强直性痉挛",
+        "depth": 2,
+        "parent": "Basilar artery infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495399",
+        "label": "反向偏斜",
+        "depth": 2,
+        "parent": "Basilar artery infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495244",
+        "label": "偏身感觉减退",
+        "depth": 2,
+        "parent": "Basilar artery infarction syndrome, 大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596170",
+        "label": "Electrophysiological biomarkers of stroke",
+        "depth": 2,
+        "parent": "Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596024",
+        "label": "Histological biomarkers of stroke",
+        "depth": 2,
+        "parent": "Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596013",
+        "label": "Physical biomarkers of stroke",
+        "depth": 2,
+        "parent": "Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606319",
+        "label": "Telemedicine",
+        "depth": 2,
+        "parent": "Evaluation of Atherosclerotic Cerebrovascular Disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606270",
+        "label": "动脉粥样硬化性脑血管病小组",
+        "depth": 2,
+        "parent": "Evaluation of Atherosclerotic Cerebrovascular Disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606371",
+        "label": "远程卒中医疗",
+        "depth": 2,
+        "parent": "Evaluation of Atherosclerotic Cerebrovascular Disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495311",
+        "label": "Bilateral weakness",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495411",
+        "label": "Cortical blindness syndrome",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495422",
+        "label": "Cortical deafness",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495355",
+        "label": "Epilepsy",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495332",
+        "label": "Hemianacusia",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495200",
+        "label": "Post stroke depression",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495302",
+        "label": "听觉失认",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495206",
+        "label": "少动症",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495212",
+        "label": "震颤性轻偏瘫",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome, Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495415",
+        "label": "Post stroke dementia",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome, Lacunar stroke syndrome, 大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495249",
+        "label": "Alexia without agraphia syndrome",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome, 大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495224",
+        "label": "Cheyne-Stokes respiration",
+        "depth": 2,
+        "parent": "Hemispheric infarction syndrome, 脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495409",
+        "label": "Amaurosis fugax",
+        "depth": 2,
+        "parent": "Internal carotid artery infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495273",
+        "label": "下肢无力",
+        "depth": 2,
+        "parent": "Internal carotid artery infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495201",
+        "label": "肢体抖动性短暂性脑缺血发作",
+        "depth": 2,
+        "parent": "Internal carotid artery infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495171",
+        "label": "Capsular warning syndrome",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495235",
+        "label": "Dysarthria clumsy hand syndrome",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495228",
+        "label": "Homolateral ataxia",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495289",
+        "label": "Isolated monoparesis",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495423",
+        "label": "孤立性共济失调",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495182",
+        "label": "孤立性构音障碍",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495331",
+        "label": "纯运动性轻偏瘫",
+        "depth": 2,
+        "parent": "Lacunar stroke syndrome, 大脑中动脉梗死综合征, 脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917128",
+        "label": "Notch信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917123",
+        "label": "Toll样受体信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917125",
+        "label": "brain-derived neurotrophic factor signaling pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917141",
+        "label": "c-jun N端激酶MAPK信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917139",
+        "label": "endoplasmic reticulum stress - the unfolded protein response pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917140",
+        "label": "homocysteine metabolic pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917127",
+        "label": "immune response pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917135",
+        "label": "inflammatory response pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917126",
+        "label": "lipid metabolic pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917131",
+        "label": "mTOR signaling pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917143",
+        "label": "nuclear factor kappa B signaling pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917137",
+        "label": "nuclear factor, erythroid 2 like 2 signaling pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917134",
+        "label": "p38MAPK信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917138",
+        "label": "retinoic acid signaling pathway",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917136",
+        "label": "丝裂原活化蛋白激酶信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917142",
+        "label": "坏死途径",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917121",
+        "label": "氧化应激通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917130",
+        "label": "磷脂酰肌醇3-激酶-蛋白激酶B信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917129",
+        "label": "血管生成素信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917133",
+        "label": "趋化因子( C-C基序)配体2信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917132",
+        "label": "酪氨酸蛋白激酶/信号转导子和转录激活子信号通路",
+        "depth": 2,
+        "parent": "Nerve pathway"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240159",
+        "label": "Risk factor reduction",
+        "depth": 2,
+        "parent": "Primary prevention of atherosclerotic cerebrovascular disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240114",
+        "label": "Self monitoring of blood pressure",
+        "depth": 2,
+        "parent": "Primary prevention of atherosclerotic cerebrovascular disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240064",
+        "label": "睡眠呼吸暂停筛查",
+        "depth": 2,
+        "parent": "Primary prevention of atherosclerotic cerebrovascular disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495215",
+        "label": "过度警觉",
+        "depth": 2,
+        "parent": "Thalamic infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495219",
+        "label": "Acute unilateral deafness",
+        "depth": 2,
+        "parent": "Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495295",
+        "label": "Anisocoria",
+        "depth": 2,
+        "parent": "Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495378",
+        "label": "Confusion",
+        "depth": 2,
+        "parent": "Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495189",
+        "label": "Somnolence",
+        "depth": 2,
+        "parent": "Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495271",
+        "label": "共轭凝视轻瘫",
+        "depth": 2,
+        "parent": "Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495306",
+        "label": "眼倾斜反应",
+        "depth": 2,
+        "parent": "Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586512463256612865",
+        "label": "Evaluation of complications",
+        "depth": 2,
+        "parent": "rehabilitation assessment"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586512463256612864",
+        "label": "动脉粥样硬化性脑血管病危险因素评价",
+        "depth": 2,
+        "parent": "rehabilitation assessment"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586512463256612866",
+        "label": "深静脉血栓形成风险评价",
+        "depth": 2,
+        "parent": "rehabilitation assessment"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623111198142464",
+        "label": "Durable Medical Devices",
+        "depth": 2,
+        "parent": "rehabilitation equipment"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623111198142468",
+        "label": "Robotic and Electromechanics-Assisted Training Devices",
+        "depth": 2,
+        "parent": "rehabilitation equipment"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623111198142467",
+        "label": "Wheelchairs",
+        "depth": 2,
+        "parent": "rehabilitation equipment"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145047",
+        "label": "ABCs",
+        "depth": 2,
+        "parent": "一般疗法"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175144979",
+        "label": "Cardiac Monitoring",
+        "depth": 2,
+        "parent": "一般疗法"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145108",
+        "label": "Treatment of pain and anxiety",
+        "depth": 2,
+        "parent": "一般疗法"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175144962",
+        "label": "温度控制",
+        "depth": 2,
+        "parent": "一般疗法"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859253",
+        "label": "Age factor",
+        "depth": 2,
+        "parent": "不可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859262",
+        "label": "Gender",
+        "depth": 2,
+        "parent": "不可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859281",
+        "label": "Geographic area",
+        "depth": 2,
+        "parent": "不可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859301",
+        "label": "低体重儿",
+        "depth": 2,
+        "parent": "不可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859257",
+        "label": "卒中家族史",
+        "depth": 2,
+        "parent": "不可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859218",
+        "label": "种族",
+        "depth": 2,
+        "parent": "不可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240173",
+        "label": "Measurement of body mass index",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病二级预防"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240127",
+        "label": "Nutritional counseling",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病二级预防"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240093",
+        "label": "颈内血管重建术",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病二级预防"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240068",
+        "label": "颈动脉内膜剥脱术",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病二级预防, 动脉粥样硬化性脑血管病的治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365982",
+        "label": "Angiogenesis",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365936",
+        "label": "Elevation of intracellular Ca 2 pluse level",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366039",
+        "label": "Gene expression",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365960",
+        "label": "Glutamate excitotoxicity",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366137",
+        "label": "Mitochondrial cytopathy",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366164",
+        "label": "disruption of Brain blood barrier",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366120",
+        "label": "σ受体激活",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365908",
+        "label": "离子梯度损失",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365906",
+        "label": "细胞毒性水肿",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365899",
+        "label": "血管源性水肿",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365910",
+        "label": "谷氨酸与N-甲基-D-天冬氨酸受体结合",
+        "depth": 2,
+        "parent": "动脉粥样硬化性脑血管病的病理生理学"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967271",
+        "label": "Low hemoglobin level",
+        "depth": 2,
+        "parent": "卒中前合并症"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967285",
+        "label": "malnutrition",
+        "depth": 2,
+        "parent": "卒中前合并症"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967232",
+        "label": "既往卒中",
+        "depth": 2,
+        "parent": "卒中前合并症"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859298",
+        "label": "Endothelial dysfunction",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859310",
+        "label": "Estrogen replacement therapy",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859171",
+        "label": "Hyperuricemia",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859245",
+        "label": "Hypoxemia",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859167",
+        "label": "Obstructive sleep apnea",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859240",
+        "label": "Oral contraceptive pill",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859299",
+        "label": "Sedentary lifestyle",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859313",
+        "label": "heavy drinking",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859231",
+        "label": "吸烟",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859273",
+        "label": "慢性肾病",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859140",
+        "label": "短暂性脑缺血发作史",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859211",
+        "label": "颈动脉狭窄",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859266",
+        "label": "鼾症",
+        "depth": 2,
+        "parent": "可改变的风险因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495418",
+        "label": "Anosodiaphoria",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495321",
+        "label": "Asomatognosia",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495246",
+        "label": "Broca失语",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495183",
+        "label": "Ipsilateral conjugate gaze palsy",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495266",
+        "label": "Wernicke失语",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495414",
+        "label": "单侧肢体无力",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495175",
+        "label": "失用",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495376",
+        "label": "失读症伴失写",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495303",
+        "label": "疾病失认症",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495270",
+        "label": "观念运动性失用",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495347",
+        "label": "面臂轻瘫",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495318",
+        "label": "Head deviation",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征, 大脑前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495209",
+        "label": "眼球同向偏视",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征, 大脑前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495233",
+        "label": "失音症",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征, 大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495426",
+        "label": "急性躁狂性谵妄",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征, 大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495278",
+        "label": "Hemineglect",
+        "depth": 2,
+        "parent": "大脑中动脉梗死综合征, 脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495406",
+        "label": "Contralateral visual field neglect",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495424",
+        "label": "Palinopsia",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495229",
+        "label": "Spatial disorientation",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495186",
+        "label": "Visual agnosia",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495351",
+        "label": "健忘症",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495265",
+        "label": "同侧动眼神经麻痹",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495188",
+        "label": "视物变形",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495364",
+        "label": "面容失认",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495221",
+        "label": "麻木",
+        "depth": 2,
+        "parent": "大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495405",
+        "label": "Asterixis",
+        "depth": 2,
+        "parent": "小脑梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144479866941440",
+        "label": "公共健康教育",
+        "depth": 2,
+        "parent": "康复管理"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155532",
+        "label": "Rehabilitation of dysuria",
+        "depth": 2,
+        "parent": "康复类型"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155527",
+        "label": "Rehabilitation of emotional disorders",
+        "depth": 2,
+        "parent": "康复类型"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495287",
+        "label": "Upper quadrantanopsia without cognitive impairment",
+        "depth": 2,
+        "parent": "脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495325",
+        "label": "hemihypoesthesia without cognitive impairment",
+        "depth": 2,
+        "parent": "脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495356",
+        "label": "结构性失用",
+        "depth": 2,
+        "parent": "脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145027",
+        "label": "decompressive craniectomy",
+        "depth": 3,
+        "parent": "Antiedema Therapy"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145053",
+        "label": "Hypothermia",
+        "depth": 3,
+        "parent": "Antiedema Therapy, 神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145091",
+        "label": "Niacin",
+        "depth": 3,
+        "parent": "Antihyperlipidemic agents"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145040",
+        "label": "依替米贝",
+        "depth": 3,
+        "parent": "Antihyperlipidemic agents"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240125",
+        "label": "beta blockers",
+        "depth": 3,
+        "parent": "Antihypertensive drugs therapy"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240098",
+        "label": "α受体阻滞剂",
+        "depth": 3,
+        "parent": "Antihypertensive drugs therapy"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240168",
+        "label": "噻嗪类利尿药",
+        "depth": 3,
+        "parent": "Antihypertensive drugs therapy"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240071",
+        "label": "钙离子拮抗剂",
+        "depth": 3,
+        "parent": "Antihypertensive drugs therapy"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495223",
+        "label": "意识清晰",
+        "depth": 3,
+        "parent": "Basilar artery infarction syndrome, Internal carotid artery infarction syndrome, Vertebrobasilar infarction syndrome, 大脑后动脉梗死综合征, 旁动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495371",
+        "label": "视觉障碍",
+        "depth": 3,
+        "parent": "Basilar artery infarction syndrome, Tuberothalamic artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495169",
+        "label": "Unilateral deafness",
+        "depth": 3,
+        "parent": "Basilar artery infarction syndrome, 小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099472632803328",
+        "label": "Trial of ORG 10172 in acute stroke treatment",
+        "depth": 3,
+        "parent": "Classification of atherosclerotic cerebrovascular diseases, Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099906101538816",
+        "label": "缺血性卒中病因分类系统",
+        "depth": 3,
+        "parent": "Classification of atherosclerotic cerebrovascular diseases, Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495307",
+        "label": "Epileptic seizure",
+        "depth": 3,
+        "parent": "Complication, Hemispheric infarction syndrome, Internal carotid artery infarction syndrome, mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859271",
+        "label": "心脏骤停",
+        "depth": 3,
+        "parent": "Complication, 低灌注/栓子清除率下降"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460227",
+        "label": "Aerodynamics check",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891780",
+        "label": "Cold massage induced swallowing test",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586937706714492928",
+        "label": "Fiber optic endoscopy swallowing assessment",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606301",
+        "label": "Hyperviscosity",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606354",
+        "label": "Neurological tests",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891781",
+        "label": "Water swallow Test",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460225",
+        "label": "electromyogram",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891776",
+        "label": "swallowing examination",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460226",
+        "label": "光纤维腭咽喉内镜",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891779",
+        "label": "反复唾液吞咽检查",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891777",
+        "label": "数字成像检查",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606351",
+        "label": "查体",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586937706714492929",
+        "label": "电视透视下吞咽能力检查",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588054500611190784",
+        "label": "等速拍击试验",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891778",
+        "label": "进食试验",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606362",
+        "label": "颈动脉内膜增厚",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460224",
+        "label": "频谱分析",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586936842402656256",
+        "label": "骨密度测定",
+        "depth": 3,
+        "parent": "Diagnostic evaluation"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240137",
+        "label": "血管成形术",
+        "depth": 3,
+        "parent": "Endovascular Interventions, 动脉粥样硬化性脑血管病二级预防"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365961",
+        "label": "一氧化氮合成",
+        "depth": 3,
+        "parent": "Free radical synthesis"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495241",
+        "label": "Akathisia",
+        "depth": 3,
+        "parent": "Lacunar stroke syndrome, Midbrain infarction symptom, Subthalamus nucleus infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495180",
+        "label": "单侧抽搐",
+        "depth": 3,
+        "parent": "Lacunar stroke syndrome, Subthalamus nucleus infarction symptom, 大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495374",
+        "label": "Pure sensory stroke",
+        "depth": 3,
+        "parent": "Lacunar stroke syndrome, Thalamogeniculate artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495320",
+        "label": "Sensorimotor stroke",
+        "depth": 3,
+        "parent": "Lacunar stroke syndrome, Thalamogeniculate artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495194",
+        "label": "面瘫",
+        "depth": 3,
+        "parent": "Lacunar stroke syndrome, 小脑前下动脉梗死症状, 运动障碍"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859292",
+        "label": "Microalbuminuria",
+        "depth": 3,
+        "parent": "Metabolic disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859233",
+        "label": "代谢综合征",
+        "depth": 3,
+        "parent": "Metabolic disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859250",
+        "label": "糖尿病前期",
+        "depth": 3,
+        "parent": "Metabolic disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859270",
+        "label": "糖耐量异常",
+        "depth": 3,
+        "parent": "Metabolic disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859280",
+        "label": "胰岛素抵抗",
+        "depth": 3,
+        "parent": "Metabolic disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859184",
+        "label": "高胰岛素血症",
+        "depth": 3,
+        "parent": "Metabolic disease"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859297",
+        "label": "高血糖",
+        "depth": 3,
+        "parent": "Metabolic disease, 卒中前合并症"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495225",
+        "label": "血管性帕金森综合征",
+        "depth": 3,
+        "parent": "Midbrain infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596025",
+        "label": "Perfusion weighted magnetic resonance imaging",
+        "depth": 3,
+        "parent": "Neuroimaging biomarkers of stroke"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596098",
+        "label": "常规磁共振成像",
+        "depth": 3,
+        "parent": "Neuroimaging biomarkers of stroke"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596168",
+        "label": "质子磁共振波谱图像",
+        "depth": 3,
+        "parent": "Neuroimaging biomarkers of stroke"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495227",
+        "label": "Optokinetic nystagmus",
+        "depth": 3,
+        "parent": "Posterior Choroidal artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495290",
+        "label": "复杂运动过度",
+        "depth": 3,
+        "parent": "Posterior Choroidal artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495195",
+        "label": "对侧偏侧感觉障碍伴轻偏瘫",
+        "depth": 3,
+        "parent": "Posterior Choroidal artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495313",
+        "label": "水平扇形偏盲",
+        "depth": 3,
+        "parent": "Posterior Choroidal artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495170",
+        "label": "经皮质性失语",
+        "depth": 3,
+        "parent": "Posterior Choroidal artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495280",
+        "label": "Homonymous quadrantanopsia",
+        "depth": 3,
+        "parent": "Posterior Choroidal artery infarction symptom, 大脑中动脉梗死综合征, 大脑后动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495339",
+        "label": "Ipsilateral facial pain",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495282",
+        "label": "Ipsilateral lateropulsion",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495176",
+        "label": "Palatal weakness",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495272",
+        "label": "四肢和躯干的热性痛觉缺失",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495349",
+        "label": "枕颈性头痛",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495392",
+        "label": "同侧步态共济失调",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom, Superior cerebellar artery infarction symptom, Vertebrobasilar infarction syndrome, 小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495315",
+        "label": "闭合性共济失调",
+        "depth": 3,
+        "parent": "Posterior inferior cerebellar artery infarction symptom, Vertebrobasilar infarction syndrome"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585118149809008642",
+        "label": "Speech therapy",
+        "depth": 3,
+        "parent": "Rehabilitation of language and communication disorders"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856898",
+        "label": "Acupuncture",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587237897082499072",
+        "label": "Bobath神经发育疗法",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587237897082499073",
+        "label": "Brunnstrom movement therapy",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155535",
+        "label": "Continuous shoulder joint activity training",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587312446268502016",
+        "label": "Occupational therapy",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587237897082499074",
+        "label": "Rood sensorimotor apporoach",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856902",
+        "label": "Traditional Physiotherapeutic Approaches",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856901",
+        "label": "Virtual Reality",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155522",
+        "label": "joint activity training",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155524",
+        "label": "proprioceptive neuromuscular facilitaion",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856896",
+        "label": "下肢增强训练",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587240119149260800",
+        "label": "主动性(操作性)肌电生物反馈疗法",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588075448584368129",
+        "label": "主动运动",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155521",
+        "label": "增强肌力训练",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587239418880847872",
+        "label": "强制性诱导运动治疗",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074766519234560",
+        "label": "按摩",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856903",
+        "label": "水上锻炼",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856899",
+        "label": "经皮电神经刺激",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856900",
+        "label": "肌电生物反馈",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074917388349440",
+        "label": "肩胛骨松动术",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587238371080794112",
+        "label": "运动再学习法",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856897",
+        "label": "运动恢复药物治疗",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587240119149260801",
+        "label": "运动想象疗法",
+        "depth": 3,
+        "parent": "Rehabilitation of motor dysfunction"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606227",
+        "label": "ASCO Phenotypic System",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606357",
+        "label": "Amsterdam Nijmegen Everyday Language Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606276",
+        "label": "Arnadottir OT ADL神经行为评估",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606375",
+        "label": "Assessment of Motor and Process Skills",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606315",
+        "label": "Barthel Index",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587233769954471938",
+        "label": "Berg balance scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155523",
+        "label": "Bobath evaluation method",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603008",
+        "label": "Boston命名测验",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606252",
+        "label": "Box and Block Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606376",
+        "label": "Canadian neurological scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606214",
+        "label": "Catherine Bergego Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606366",
+        "label": "Chedoke Arm and Hand Activity Inventory",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588055688236756992",
+        "label": "Clinical Memory Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606303",
+        "label": "Composite Spasticity Index",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606229",
+        "label": "Disability Assessment Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586598761657004032",
+        "label": "Evaluation table of clinical neurological deficit in stroke patients",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606269",
+        "label": "Frenchay Aphasia Screening Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859716",
+        "label": "Frenchay活动指数",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606283",
+        "label": "Frenchay活动量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606369",
+        "label": "Fugl-Meyer评定法",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606260",
+        "label": "Functional Ambulation Category",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859713",
+        "label": "Functional Indenpendence Measure",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606222",
+        "label": "Glasgow Coma Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603011",
+        "label": "Hamilton Depression Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859715",
+        "label": "Hamrin活动指数",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606267",
+        "label": "Hemispheric Stroke Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606310",
+        "label": "Hunt and hess scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586598761657004033",
+        "label": "Japan stroke scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859712",
+        "label": "Katz index",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586599093342564352",
+        "label": "MRC法",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606212",
+        "label": "Modified Rankin Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606215",
+        "label": "Motor Assessment Scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606216",
+        "label": "Motor Evaluation Scale for Upper Extremity in Stroke Patients",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606249",
+        "label": "Motor-Free Visual Perception Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606286",
+        "label": "Oxfordshire Community Stroke Project",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859714",
+        "label": "Rivermead ADL  assessment",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606232",
+        "label": "Rivermead Behavioral Inattention Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606372",
+        "label": "Rivermead Motor Assessment",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606236",
+        "label": "Rivermead活动指数",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606266",
+        "label": "SATIS Stroke",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606305",
+        "label": "Scandinavian stroke scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606382",
+        "label": "Six Minute Walk Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606320",
+        "label": "Stroke Adapted Sickness Impact Profile",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606282",
+        "label": "Stroke Specific Quality Of Life scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587233769954471937",
+        "label": "Tinet平衡量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603014",
+        "label": "Trail Making Tests (A and B)",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606238",
+        "label": "Western Aphasia Battery",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606293",
+        "label": "Wolf Motor Function Test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606230",
+        "label": "World federation of neurological surgeons scale",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587216028266655744",
+        "label": "brunnstrom",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675138",
+        "label": "functional communication profile",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859717",
+        "label": "manual function score",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586599508473802752",
+        "label": "trunk control test",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606368",
+        "label": "切多克·麦克马斯特中风评估",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587233769954471936",
+        "label": "功能性及物试验",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606278",
+        "label": "卒中臂梯",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591043097456640",
+        "label": "国际功能、残疾和健康分类",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606356",
+        "label": "多伦多中风量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606300",
+        "label": "失语抑郁量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606363",
+        "label": "奥戈佐卒中量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606298",
+        "label": "安大略职业治疗师学会感性评估",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603013",
+        "label": "微型精神状态检查",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587217668570869760",
+        "label": "改良Ashworth量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606218",
+        "label": "改良TOAST分型",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675136",
+        "label": "日常生活交往活动检查",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606281",
+        "label": "格拉斯哥结局量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675139",
+        "label": "每日交往需求评价",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606231",
+        "label": "波士顿诊断性失语症检查",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588053012111421440",
+        "label": "简易精神状态检查量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606239",
+        "label": "线段等分试验",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603009",
+        "label": "线路删除测试",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675137",
+        "label": "美国言语与听力学会交流能力功能性评价",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606295",
+        "label": "职业治疗成人知觉筛查试验",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587217668570869761",
+        "label": "肌张力评测量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606313",
+        "label": "脑卒中双相抑郁问卷",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606352",
+        "label": "脑卒中后自我用药安全量表筛查",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606280",
+        "label": "脑卒中影响量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606277",
+        "label": "脑卒中患者体位评估量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606297",
+        "label": "脑卒中活动量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606358",
+        "label": "脑梗死时溶栓",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606308",
+        "label": "艾伯塔中风计划早期CT评分",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606350",
+        "label": "艾伯特测试",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606217",
+        "label": "行为学忽略测试",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603010",
+        "label": "诺丁汉感官评定",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603012",
+        "label": "贝克抑郁量表II",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586599293226315776",
+        "label": "运动力指数",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588055581151981568",
+        "label": "韦氏记忆量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606210",
+        "label": "马修卒中量表",
+        "depth": 3,
+        "parent": "Scales"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606321",
+        "label": "Charlson Comorbidity Index",
+        "depth": 3,
+        "parent": "Scales, 共病措施"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606302",
+        "label": "Orpington Prognostic Scale",
+        "depth": 3,
+        "parent": "Scales, 共病措施"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495250",
+        "label": "Graphomania",
+        "depth": 3,
+        "parent": "Subthalamus nucleus infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495255",
+        "label": "Logorrhea",
+        "depth": 3,
+        "parent": "Subthalamus nucleus infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495333",
+        "label": "强迫书写",
+        "depth": 3,
+        "parent": "Subthalamus nucleus infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495237",
+        "label": "对侧第四颅神经麻痹",
+        "depth": 3,
+        "parent": "Superior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495430",
+        "label": "舞蹈样运动障碍",
+        "depth": 3,
+        "parent": "Superior cerebellar artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495276",
+        "label": "Contralateral Thermoalgesic sensory deficit",
+        "depth": 3,
+        "parent": "Superior cerebellar artery infarction symptom, 小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365927",
+        "label": "Antiphospholipid syndrome",
+        "depth": 3,
+        "parent": "Thrombosis"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495317",
+        "label": "Automatic voluntary dissociation with facial paresis",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495400",
+        "label": "Buccofacial apraxia",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495187",
+        "label": "性格改变",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495340",
+        "label": "轻度对侧偏瘫",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495269",
+        "label": "顺行性遗忘",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom, 大脑前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C578968383974797316",
+        "label": "肢体失用",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom, 失用症"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495381",
+        "label": "丘脑性失语",
+        "depth": 3,
+        "parent": "Tuberothalamic artery infarction symptom, 脉络膜前动脉梗死综合征"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244037",
+        "label": "Brain abscess",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244047",
+        "label": "Epidural bleeding",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244032",
+        "label": "Familial hemiplegic migraine",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244042",
+        "label": "Osmotic demyelination",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244044",
+        "label": "Todds paralysis",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244041",
+        "label": "低血糖",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244045",
+        "label": "多发性硬化",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244046",
+        "label": "急性意识模糊状态",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244033",
+        "label": "癫痫发作后乏力",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244038",
+        "label": "短暂性脑缺血发作",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244049",
+        "label": "硬膜下出血",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244052",
+        "label": "脑肿瘤",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244036",
+        "label": "认知障碍",
+        "depth": 3,
+        "parent": "mimics"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696515",
+        "label": "Long-term Acute Care Hospitals",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182593",
+        "label": "Neurology Department",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696513",
+        "label": "Professional nursing institutions",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182592",
+        "label": "emergency department",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696512",
+        "label": "住院康复机构",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182597",
+        "label": "卒中单元",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696516",
+        "label": "家庭健康护理机构",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182595",
+        "label": "康复中心",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696514",
+        "label": "疗养院",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182596",
+        "label": "社区康复机构",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586624451622203392",
+        "label": "门诊",
+        "depth": 3,
+        "parent": "organization"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366018",
+        "label": "Heart failure",
+        "depth": 3,
+        "parent": "低灌注/栓子清除率下降"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366078",
+        "label": "系统性低血压",
+        "depth": 3,
+        "parent": "低灌注/栓子清除率下降"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145012",
+        "label": "二甲双胍",
+        "depth": 3,
+        "parent": "共存危险因素药物"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073416968368129",
+        "label": "Hufschmidt therapy",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073197664989184",
+        "label": "cryotherapy",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073363688124416",
+        "label": "functional electrical stimulation therapy",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155536",
+        "label": "neuromuscular electrical stimulation",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074074471657473",
+        "label": "体位摆放",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588075375771250689",
+        "label": "冷热交替浴",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155534",
+        "label": "局部经皮电刺激",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585118149809008644",
+        "label": "心理治疗",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073197664989185",
+        "label": "热疗法",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074074471657472",
+        "label": "肩关节支撑",
+        "depth": 3,
+        "parent": "其他康复"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891782",
+        "label": "Oral function evaluation",
+        "depth": 3,
+        "parent": "功能评价"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586511132064215056",
+        "label": "balance function",
+        "depth": 3,
+        "parent": "功能评价"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586511132064215044",
+        "label": "psychological assessment",
+        "depth": 3,
+        "parent": "功能评价"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586511132064215043",
+        "label": "吞咽功能评价",
+        "depth": 3,
+        "parent": "功能评价"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806471",
+        "label": "Headache (with pheochromocytoma)",
+        "depth": 3,
+        "parent": "头痛"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806466",
+        "label": "Tension-type headache",
+        "depth": 3,
+        "parent": "头痛"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806469",
+        "label": "丛集性头痛",
+        "depth": 3,
+        "parent": "头痛"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806465",
+        "label": "枕神经痛",
+        "depth": 3,
+        "parent": "头痛"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806464",
+        "label": "睡眠性头痛",
+        "depth": 3,
+        "parent": "头痛"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806467",
+        "label": "霹雳样头痛",
+        "depth": 3,
+        "parent": "头痛"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495390",
+        "label": "Thermoanesthesia",
+        "depth": 3,
+        "parent": "小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495372",
+        "label": "同侧面部感觉减退",
+        "depth": 3,
+        "parent": "小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495274",
+        "label": "听觉减退",
+        "depth": 3,
+        "parent": "小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495207",
+        "label": "多模式面部感觉减退",
+        "depth": 3,
+        "parent": "小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495173",
+        "label": "水平同侧注视麻痹",
+        "depth": 3,
+        "parent": "小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495309",
+        "label": "角膜感觉减退",
+        "depth": 3,
+        "parent": "小脑前下动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495204",
+        "label": "丧动力性失语",
+        "depth": 3,
+        "parent": "旁动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495367",
+        "label": "发音过弱",
+        "depth": 3,
+        "parent": "旁动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495285",
+        "label": "记忆丧失",
+        "depth": 3,
+        "parent": "旁动脉梗死症状"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240148",
+        "label": "Weight loss",
+        "depth": 3,
+        "parent": "生活方式改变"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240116",
+        "label": "passive smoking",
+        "depth": 3,
+        "parent": "生活方式改变"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240149",
+        "label": "戒烟",
+        "depth": 3,
+        "parent": "生活方式改变"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145057",
+        "label": "Cerovive",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145074",
+        "label": "Edaravon",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145035",
+        "label": "PARP inhibitors",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175144970",
+        "label": "α苯基2吡啶乙胺二盐酸盐",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145034",
+        "label": "吡拉西坦",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145023",
+        "label": "尼莫地平",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145003",
+        "label": "活化蛋白C",
+        "depth": 3,
+        "parent": "神经保护治疗"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606373",
+        "label": "Favorable outcome",
+        "depth": 3,
+        "parent": "结局"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859239",
+        "label": "Collagen type IV A1 associated vasculopathy",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859309",
+        "label": "Eales disease",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859155",
+        "label": "Hereditary cardiac conduction disorder",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859163",
+        "label": "Sneddon综合征",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859220",
+        "label": "Susac syndrome",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859294",
+        "label": "家族性低α脂蛋白血病",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859159",
+        "label": "家族性心房黏液瘤",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859190",
+        "label": "家族性高胆固醇血症",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859156",
+        "label": "血管性血友病因子升高",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859249",
+        "label": "载脂蛋白Eε2等位基因",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859317",
+        "label": "遗传性心肌病",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859165",
+        "label": "遗传性脂蛋白血症",
+        "depth": 3,
+        "parent": "遗传因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859141",
+        "label": "Creamed products",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859169",
+        "label": "Dietary cholesterol",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859251",
+        "label": "Fatty meats",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859235",
+        "label": "Fried food intake",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859212",
+        "label": "Magnesium deficiency",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859195",
+        "label": "人造奶油摄入量",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859293",
+        "label": "反式脂肪摄入",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859258",
+        "label": "含糖饮料",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859170",
+        "label": "食盐",
+        "depth": 3,
+        "parent": "饮食因素"
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859305",
+        "label": "黄油摄入量",
+        "depth": 3,
+        "parent": "饮食因素"
+      }
+    ]
+  },
+  "labels": {
+    "missing_label": 1,
+    "duplicate_labels": 4,
+    "duplicate_examples": [
+      [
+        "家族性高胆固醇血症",
+        "家族性高胆固醇血症"
+      ],
+      [
+        "对侧偏瘫",
+        "对侧偏瘫"
+      ],
+      [
+        "视觉障碍",
+        "视觉障碍"
+      ],
+      [
+        "头部震颤",
+        "头部震颤"
+      ]
+    ],
+    "style_issues": {
+      "underscore": {
+        "count": 0,
+        "examples": []
+      },
+      "non_ascii_punct": {
+        "count": 3,
+        "examples": [
+          "清道夫受体，A类",
+          "丙二醛（MDA）",
+          "国际功能、残疾和健康分类"
+        ]
+      },
+      "leading_trailing_space": {
+        "count": 0,
+        "examples": []
+      },
+      "double_space": {
+        "count": 2,
+        "examples": [
+          "Ipsilateral third cranial nerve  palsy",
+          "Rivermead ADL  assessment"
+        ]
+      }
+    },
+    "casing": {
+      "Sentence case": 530,
+      "mixed": 24,
+      "Title Case": 72
+    }
+  },
+  "annotations": null,
+  "fair": [
+    {
+      "check": "license",
+      "principle": "R1.1",
+      "question": "Is a usage license declared?",
+      "value": "",
+      "result": "fail"
+    },
+    {
+      "check": "version",
+      "principle": "F2/R1",
+      "question": "Is a version declared?",
+      "value": "2.0",
+      "result": "pass"
+    },
+    {
+      "check": "status",
+      "principle": "R1",
+      "question": "Is the release status production rather than alpha/beta?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "publication",
+      "principle": "R1.2",
+      "question": "Is there a publication describing the ontology?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "homepage",
+      "principle": "F2",
+      "question": "Is there a homepage or repository?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "contact",
+      "principle": "R1",
+      "question": "Is a contact listed?",
+      "value": "",
+      "result": "unknown"
+    },
+    {
+      "check": "persistent_iris",
+      "principle": "F1",
+      "question": "Do native IRIs use a persistent resolvable namespace (e.g. PURL/w3id)?",
+      "value": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#",
+      "result": "fail"
+    },
+    {
+      "check": "recent_update",
+      "principle": "R1",
+      "question": "Has it been updated in the last 24 months?",
+      "value": "",
+      "result": "unknown"
+    }
+  ],
+  "coverage": {
+    "sepsis3_definition": {
+      "concepts": 38,
+      "tiers": {
+        "exact": 3,
+        "core": 0,
+        "fuzzy": 0,
+        "related": 1,
+        "none": 34
+      },
+      "covered": 3,
+      "coverage": 0.079,
+      "covered_but_leaf": 2,
+      "covered_in_relations": 0,
+      "by_category": {
+        "cardiovascular": {
+          "covered": 1,
+          "total": 7,
+          "coverage": 0.143
+        },
+        "coagulation": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "condition": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "infection": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "liver": {
+          "covered": 1,
+          "total": 1,
+          "coverage": 1.0
+        },
+        "metabolic": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "organ dysfunction": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "temporal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        }
+      }
+    },
+    "mimic_sepsis_variables": {
+      "concepts": 78,
+      "tiers": {
+        "exact": 7,
+        "core": 3,
+        "fuzzy": 0,
+        "related": 8,
+        "none": 60
+      },
+      "covered": 10,
+      "coverage": 0.128,
+      "covered_but_leaf": 10,
+      "covered_in_relations": 0,
+      "by_category": {
+        "blood_gas": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "demographic": {
+          "covered": 2,
+          "total": 5,
+          "coverage": 0.4
+        },
+        "hemodynamic": {
+          "covered": 0,
+          "total": 5,
+          "coverage": 0.0
+        },
+        "laboratory": {
+          "covered": 7,
+          "total": 29,
+          "coverage": 0.241
+        },
+        "microbiology": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "neurological": {
+          "covered": 1,
+          "total": 2,
+          "coverage": 0.5
+        },
+        "outcome": {
+          "covered": 0,
+          "total": 3,
+          "coverage": 0.0
+        },
+        "renal": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "respiratory": {
+          "covered": 0,
+          "total": 11,
+          "coverage": 0.0
+        },
+        "score": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "treatment": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "vital": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        }
+      }
+    },
+    "ssc2026_concepts": {
+      "concepts": 112,
+      "tiers": {
+        "exact": 2,
+        "core": 0,
+        "fuzzy": 2,
+        "related": 2,
+        "none": 106
+      },
+      "covered": 4,
+      "coverage": 0.036,
+      "covered_but_leaf": 3,
+      "covered_in_relations": 0,
+      "by_category": {
+        "VTE prophylaxis": {
+          "covered": 1,
+          "total": 4,
+          "coverage": 0.25
+        },
+        "adjunctive therapies": {
+          "covered": 1,
+          "total": 20,
+          "coverage": 0.05
+        },
+        "antimicrobials": {
+          "covered": 0,
+          "total": 16,
+          "coverage": 0.0
+        },
+        "diagnostics": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "fluids": {
+          "covered": 0,
+          "total": 7,
+          "coverage": 0.0
+        },
+        "goals of care": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "hemodynamic management": {
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
+        },
+        "initial resuscitation": {
+          "covered": 0,
+          "total": 4,
+          "coverage": 0.0
+        },
+        "inotropes": {
+          "covered": 0,
+          "total": 2,
+          "coverage": 0.0
+        },
+        "recovery": {
+          "covered": 1,
+          "total": 10,
+          "coverage": 0.1
+        },
+        "screening": {
+          "covered": 0,
+          "total": 8,
+          "coverage": 0.0
+        },
+        "site of care": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "source control": {
+          "covered": 0,
+          "total": 1,
+          "coverage": 0.0
+        },
+        "vasopressors": {
+          "covered": 0,
+          "total": 10,
+          "coverage": 0.0
+        },
+        "ventilation": {
+          "covered": 0,
+          "total": 15,
+          "coverage": 0.0
+        }
+      }
+    }
+  }
+}

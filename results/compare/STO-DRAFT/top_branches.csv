@@ -1,0 +1,9 @@
+id,label,root,descendants,leaf_share,max_depth
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_321ce95e_efab_49cb_a9fe_9a67b031f3cd,Stroke type,Stroke,736,0.762,12
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6a3f318d_18bf_46fe_adde_6e4aa411ff57,Diagnosis,Stroke,472,0.847,10
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_efe5e404_4a25_4646_99e3_1cf111ff6108,Treatment,Stroke,219,0.717,8
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_63253b48_3b2a_4ff5_9a7b_a053a782e05f,Risk factor,Stroke,170,0.788,9
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_f2ef9bab_d1ec_431e_8b71_77c20177645c,Stroke prevention,Stroke,118,0.788,8
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b6952aac_a285_45fa_9f2c_ec5965a2dc2d,Model of stroke,Stroke,71,0.761,6
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_df1d2c09_c3c4_4119_bdf4_efebe312b191,Comorbidity,Stroke,65,0.738,9
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ba54a40e_9936_4f56_8d2e_4b8a2f4968fb,Complication,Stroke,13,0.846,11
