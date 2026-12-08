@@ -4,31 +4,31 @@ BFO:0000003,occurrent,entity,17,0.588,8
 OGMS:0000014,clinical finding,clinical data item,11,0.545,5
 OBO:LABO_0000023,valeur limite,value specification,4,0.5,3
 OBO:LABO_0000138,lower bound inclusion specification,range inclusion specification,2,1.0,2
-OBO:LABO_0000141,upper bound inclusion specification,range inclusion specification,2,1.0,2
-OBO:LABO_0000154,range value specification,value specification,2,0.5,3
 OBO:LABO_0000170,range calculated data item,calculated data item,2,0.5,3
+OBO:LABO_0000154,range value specification,value specification,2,0.5,3
+OBO:LABO_0000141,upper bound inclusion specification,range inclusion specification,2,1.0,2
+OBO:LABO_0000111,laboratory test objective specification,health care objective specification,1,1.0,2
 OBO:LABO_0000100,laboratory test reporting item,laboratory test reporting information,1,1.0,2
+OBO:OPMI_0000096,person last name,person name,1,1.0,2
 OBO:LABO_0000171,ratio calculated data item,calculated data item,1,1.0,2
 OBO:LABO_0000172,scalar calculated data item,calculated data item,1,1.0,2
-OBO:OPMI_0000096,person last name,person name,1,1.0,2
-OBO:LABO_0000111,laboratory test objective specification,health care objective specification,1,1.0,2
+OBO:OPMI_0000100,birth name,person name,0,,1
+OBO:LABO_0000119,has maximal value,has part,0,,1
+RO:0002351,has member,has part,0,,1
+OBO:LABO_0000118,has minimal value,has part,0,,1
 OBO:HADO_0000004,health insurance identifier,individual organism identifier,0,,1
-OBO:LABO_0000021,laboratory test reporting group,laboratory test reporting information,0,,1
-OBO:LABO_0000181,laboratory test reporting item identifier,laboratory test reporting information,0,,1
-OBO:LABO_0000101,laboratory test status specification,laboratory test reporting information,0,,1
-OBO:LABO_0000110,laboratory test reporting item time specification,laboratory test reporting information,0,,1
 OBO:LABO_0000137,interval-notation range inclusion specification,range inclusion specification,0,,1
+OBO:LABO_0000161,laboratory result-based calculated data item,calculated data item,0,,1
 OBO:LABO_0000178,laboratory test identifier,laboratory test specification,0,,1
 OBO:LABO_0000179,laboratory test name,laboratory test specification,0,,1
-OBI:0001931,scalar value specification,value specification,0,,1
-OBO:LABO_0000160,ratio value specification,value specification,0,,1
-OBO:LABO_0000161,laboratory result-based calculated data item,calculated data item,0,,1
-OBO:OPMI_0000095,person first name,person name,0,,1
-OBO:OPMI_0000100,birth name,person name,0,,1
-OBO:OPMI_0000097,person middle name,person name,0,,1
-OBO:OPMI_0000098,person full name,person name,0,,1
+OBO:LABO_0000021,laboratory test reporting group,laboratory test reporting information,0,,1
+OBO:LABO_0000181,laboratory test reporting item identifier,laboratory test reporting information,0,,1
+OBO:LABO_0000110,laboratory test reporting item time specification,laboratory test reporting information,0,,1
+OBO:LABO_0000101,laboratory test status specification,laboratory test reporting information,0,,1
 OBO:OPMI_0000324,person first and last name,person name,0,,1
+OBO:OPMI_0000095,person first name,person name,0,,1
+OBO:OPMI_0000098,person full name,person name,0,,1
+OBO:OPMI_0000097,person middle name,person name,0,,1
 OBO:LABO_0000018,prescription de test de laboratoire,prescription de santé,0,,1
-OBO:LABO_0000118,has minimal value,has part,0,,1
-RO:0002351,has member,has part,0,,1
-OBO:LABO_0000119,has maximal value,has part,0,,1
+OBO:LABO_0000160,ratio value specification,value specification,0,,1
+OBI:0001931,scalar value specification,value specification,0,,1

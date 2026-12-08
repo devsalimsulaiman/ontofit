@@ -10,7 +10,7 @@ import re
 import sys
 
 src, dst = sys.argv[1], sys.argv[2]
-m = json.load(open(src))
+m = json.load(open(src, encoding="utf-8"))
 SYN = {"wbc": "WBC|Leukocyte count", "crp": "CRP", "inr": "INR", "pt": "PT", "ptt": "PTT|APTT",
        "gcs": "GCS|Glasgow Coma Scale", "map": "MAP", "spo2": "Oxygen saturation|Pulse oximetry",
        "fio2": "Fraction of inspired oxygen", "peep": "Positive end-expiratory pressure",
@@ -48,7 +48,7 @@ extra = [
 ]
 for label, syn, cat in extra:
     seen.setdefault(label.lower(), {"label": label, "synonyms": syn, "category": cat})
-with open(dst, "w", newline="") as fh:
+with open(dst, "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=["concept_id", "label", "synonyms", "category", "role", "source"])
     w.writeheader()
     for i, r in enumerate(seen.values(), 1):

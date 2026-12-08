@@ -25,24 +25,24 @@ CMO:0001020,mortality/survival measurement,clinical measurement,31,0.645,6
 CMO:0001427,exudate measurement,clinical measurement,19,0.526,6
 CMO:0003954,whole body physiology measurement,clinical measurement,5,0.6,4
 CMO:0000015,body temperature,clinical measurement,4,1.0,2
-CMO:0002134,vocalization measurement,clinical measurement,2,0.5,3
-CMO:0003735,plasma asymmetric dimethylarginine level,blood asymmetric dimethylarginine level,2,0.5,7
 CMO:0004039,CA1 field of hippocampus ribonucleic acid level,hippocampus proper ribonucleic acid level,2,1.0,2
+CMO:0003735,plasma asymmetric dimethylarginine level,blood asymmetric dimethylarginine level,2,0.5,7
 CMO:0004069,striatum ribonucleic acid level,telencephalon ribonucleic acid level,2,1.0,2
+CMO:0002134,vocalization measurement,clinical measurement,2,0.5,3
 CMO:0000715,calculated blood vessel distensibility,blood vessel distensibility,1,1.0,2
-CMO:0001820,duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area,calculated weight of islet beta cells in duodenal region of pancreas,0,,1
-CMO:0001821,splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area,calculated weight of islet beta cells in splenic region of pancreas,0,,1
-CMO:0002136,tameness/aggressiveness composite score,calculated voluntary body movement measurement,0,,3
-CMO:0003318,diencephalon ribonucleic acid level,forebrain ribonucleic acid level,0,,1
-CMO:0003930,hypothalamus ribonucleic acid level,forebrain ribonucleic acid level,0,,1
-CMO:0004142,ventral tegmental area ribonucleic acid level,midbrain ribonucleic acid level,0,,1
-CMO:0003331,substantia nigra ribonucleic acid level,midbrain ribonucleic acid level,0,,1
+CMO:0004140,CA3 field of hippocampus ribonucleic acid level,hippocampus proper ribonucleic acid level,0,,1
 CMO:0004044,central gray substance of midbrain ribonucleic acid level,midbrain ribonucleic acid level,0,,1
-CMO:0003668,retinal inner nuclear layer thickness,retinal inner layer thickness,0,,1
+CMO:0004131,dentate gyrus of hippocampal formation ribonucleic acid level,hippocampal formation ribonucleic acid level,0,,1
+CMO:0003318,diencephalon ribonucleic acid level,forebrain ribonucleic acid level,0,,1
+CMO:0001820,duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area,calculated weight of islet beta cells in duodenal region of pancreas,0,,1
+CMO:0003930,hypothalamus ribonucleic acid level,forebrain ribonucleic acid level,0,,1
 CMO:0003669,photoreceptor inner segment layer thickness,retinal outer layer thickness,0,,1
 CMO:0003736,plasma symmetric dimethylarginine level,blood symmetric dimethylarginine level,0,,1
-CMO:0004140,CA3 field of hippocampus ribonucleic acid level,hippocampus proper ribonucleic acid level,0,,1
 CMO:0004133,prefrontal cortex ribonucleic acid level,frontal cortex ribonucleic acid level,0,,1
 CMO:0004113,primary motor cortex ribonucleic acid level,frontal cortex ribonucleic acid level,0,,1
-CMO:0004131,dentate gyrus of hippocampal formation ribonucleic acid level,hippocampal formation ribonucleic acid level,0,,1
+CMO:0003668,retinal inner nuclear layer thickness,retinal inner layer thickness,0,,1
+CMO:0001821,splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area,calculated weight of islet beta cells in splenic region of pancreas,0,,1
+CMO:0003331,substantia nigra ribonucleic acid level,midbrain ribonucleic acid level,0,,1
+CMO:0002136,tameness/aggressiveness composite score,calculated voluntary body movement measurement,0,,3
 CMO:0004160,ventral cochlear nucleus ribonucleic acid level,medulla oblongata ribonucleic acid level,0,,1
+CMO:0004142,ventral tegmental area ribonucleic acid level,midbrain ribonucleic acid level,0,,1

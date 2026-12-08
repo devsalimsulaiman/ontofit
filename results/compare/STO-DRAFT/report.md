@@ -155,21 +155,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 5/38 (13.2%) before manual adjudication. Tiers: {'exact': 5, 'core': 0, 'fuzzy': 0, 'related': 1, 'none': 32}.
-Of the covered concepts, 5 map to leaf classes and 5 take part in a class relation.
+Candidate coverage 7/55 (12.7%) before manual adjudication. Tiers: {'exact': 7, 'core': 0, 'fuzzy': 0, 'related': 2, 'none': 46}.
+Of the covered concepts, 7 map to leaf classes and 7 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 1 | 7 | 14.3% |
+| cardiovascular | 1 | 10 | 10.0% |
 | coagulation | 1 | 1 | 100.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 1 | 1 | 100.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 1 | 2 | 50.0% |
+| metabolic | 0 | 3 | 0.0% |
+| neurological | 2 | 3 | 66.7% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 0 | 2 | 0.0% |
-| respiratory | 0 | 4 | 0.0% |
+| renal | 0 | 6 | 0.0% |
+| respiratory | 1 | 11 | 9.1% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -186,27 +186,44 @@ Of the covered concepts, 5 map to leaf classes and 5 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | exact | Glasgow Coma Scale | yes |
+| Delirium | exact | Delirium | yes |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | none |  |  |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | exact | Oxygen saturation | yes |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | none |  |  |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | exact | Platelet count | yes |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | exact | Serum bilirubin | yes |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | none |  |  |
-| Dopamine | none |  |  |
-| Dobutamine | none |  |  |
-| Epinephrine | none |  |  |
 | Norepinephrine | none |  |  |
+| Epinephrine | none |  |  |
+| Dopamine | none |  |  |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | exact | Glasgow Coma Scale | yes |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | exact | Serum bilirubin | yes |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | none |  |  |
 | Urine output | none |  |  |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | related | High potassium intake | yes |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | none |  |  |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | exact | Platelet count | yes |
 | qSOFA score | none |  |  |
 | Respiratory rate | exact | Respiratory rate | yes |
 | Altered mentation | none |  |  |

@@ -20,11 +20,12 @@ import streamlit as st
 from ontofit import __version__
 from ontofit.cli import run_audit
 from ontofit.coverage import COVERED, TIER_ORDER
+from ontofit.loaders import UnknownOntology
 from ontofit.upload import OWL_SUFFIXES, UploadError, materialise, zip_folder
 
 # Display names for the reference lists shipped in refs/.
 REF_NAMES = {
-    "sepsis3_definition": "Sepsis-3 definition (Singer et al. 2016)",
+    "sepsis3_definition": "Sepsis-3 with SOFA-2 (Singer 2016; Ranzani 2025)",
     "mimic_sepsis_variables": "MIMIC-Sepsis variables (Huang et al. 2025)",
     "ssc2026_concepts": "Surviving Sepsis Campaign 2026 (Prescott et al.)",
 }
@@ -37,6 +38,7 @@ CSS = """
 <style>
 [data-testid="stSidebar"] { background-color: #E6F0FA; border-right: 1px solid #C9DCF0; }
 [data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color: #17456E; }
+div[role="dialog"] [data-testid="stAlert"] p { font-size: 1.05rem; }
 </style>
 """
 
@@ -106,7 +108,7 @@ def sidebar() -> None:
         edges = st.sidebar.file_uploader("Edges file (NAME_edges.tsv)", type=["tsv"], key="kgx_edges")
         uploads = [f for f in (nodes, edges) if f]
     else:
-        acronym = st.sidebar.text_input("Acronym", placeholder="e.g. SEPON",
+        acronym = st.sidebar.text_input("Acronym", placeholder="e.g. SEPON", key="acronym",
                                         help="Downloads the KG-BioPortal KGX build (needs internet).").strip()
 
     st.sidebar.header("2. Reference lists")
@@ -125,7 +127,8 @@ def sidebar() -> None:
     if not st.sidebar.button("Run audit", type="primary", width="stretch"):
         return
     if not uploads and not acronym:
-        st.sidebar.warning("Upload an ontology or enter an acronym first.")
+        notify("warning", "Nothing to audit yet",
+               "Upload an OWL file or a KGX build, or type a BioPortal acronym, then press **Run audit**.")
         return
     workdir = Path(tempfile.mkdtemp(prefix="ontofit-"))
     ref_paths = [shipped[s] for s in chosen]
@@ -143,9 +146,60 @@ def sidebar() -> None:
                 source, cache = acronym, Path.home() / ".cache" / "ontofit"
             _run(str(source), ref_paths, (meta.name, meta.getvalue()) if meta else None, workdir, cache)
     except UploadError as e:
-        st.sidebar.warning(str(e))
+        notify("warning", "Check the upload", str(e))
+    except UnknownOntology as e:
+        notify("error", "Acronym not found",
+               f"**{e.acronym}** is not an ontology acronym that KG-BioPortal provides.",
+               suggestions=e.suggestions)
     except Exception as e:  # loader or network failure: show it, keep the app alive
-        st.sidebar.error(f"Audit failed: {type(e).__name__}: {e}")
+        st.session_state.pop("result", None)
+        notify("error", "Audit failed", f"{type(e).__name__}: {e}")
+    else:
+        summary = st.session_state["result"]["summary"]
+        lines = [f"**{summary['ontology']}** was audited: {summary['structure']['classes']:,} classes."]
+        for stem, c in summary["coverage"].items():
+            pct = "n/a" if c["coverage"] is None else f"{c['coverage'] * 100:.1f}%"
+            lines.append(f"- {ref_title(stem)}: **{pct}** ({c['covered']} of {c['concepts']} concepts)")
+        notify("success", "Audit finished", "\n".join(lines))
+
+
+def notify(kind: str, title: str, body: str, suggestions: list[tuple[str, str]] | None = None) -> None:
+    """Queue a pop-up message; it opens at the end of this run, in the middle of the screen."""
+    st.session_state["notice"] = {"kind": kind, "title": title, "body": body,
+                                  "suggestions": suggestions or []}
+
+
+def _use_acronym(acronym: str) -> None:
+    st.session_state["acronym"] = acronym
+
+
+def show_notice() -> None:
+    notice = st.session_state.pop("notice", None)
+    if not notice:
+        return
+
+    @st.dialog(notice["title"], width="medium")
+    def popup() -> None:
+        box = {"success": st.success, "warning": st.warning}.get(notice["kind"], st.error)
+        icon = {"success": ":material/check_circle:", "warning": ":material/warning:"}.get(
+            notice["kind"], ":material/error:")
+        box(notice["body"], icon=icon)
+        if notice["suggestions"]:
+            st.markdown("**Did you mean:**")
+            for acr, name in notice["suggestions"]:
+                # The callback fills the Acronym box; the full rerun closes the pop-up
+                # (a click inside a dialog otherwise reruns only the dialog).
+                if st.button(f"{acr}: {name}" if name else acr, key=f"use_{acr}", width="stretch",
+                             on_click=_use_acronym, args=(acr,)):
+                    st.rerun()
+            st.caption("Pick one to put it in the Acronym box, then press Run audit again. "
+                       "For the sepsis ontology the acronym is SEPON.")
+        if notice["kind"] == "success":
+            st.caption("Browse the tabs, or download everything with **Download all results**.")
+        if st.button("OK", type="primary", width="stretch"):
+            st.rerun()
+
+    popup()
 
 
 def show_coverage(summary: dict, out: Path) -> None:
@@ -234,7 +288,7 @@ def results() -> None:
     with tabs[2]:
         st.dataframe(pd.DataFrame(summary["fair"]), hide_index=True, width="stretch")
     with tabs[3]:
-        report = (out / "report.md").read_text()
+        report = (out / "report.md").read_text(encoding="utf-8")
         st.download_button("Download report.md", report, file_name="report.md", mime="text/markdown")
         st.download_button("Download summary.json", json.dumps(summary, indent=2, default=str),
                            file_name="summary.json", mime="application/json")
@@ -247,6 +301,7 @@ def main() -> None:
     st.markdown(CSS, unsafe_allow_html=True)
     sidebar()
     results()
+    show_notice()
 
 
 main()

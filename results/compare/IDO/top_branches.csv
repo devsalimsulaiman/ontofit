@@ -2,20 +2,20 @@ id,label,root,descendants,leaf_share,max_depth
 BFO:0000002,continuant,entity,210,0.69,8
 BFO:0000003,occurrent,entity,87,0.678,7
 IDO:0000446,resistance to pathogen,protective resistance,6,0.833,3
+IDO:0000588,collective resistance disposition,collective disposition,1,1.0,2
 IDO:0000427,exotoxin disposition,toxin disposition,1,1.0,2
 IDO:0000445,resistance to drug,protective resistance,1,1.0,2
-IDO:0000588,collective resistance disposition,collective disposition,1,1.0,2
 OBO:APOLLO_SV_00000230,case isolation control strategy,infectious disease control strategy,0,,1
-OBO:APOLLO_SV_00000308,vector control strategy,infectious disease control strategy,0,,1
+IDO:0000585,collective pathogenic disposition,collective disposition,0,,1
+OBO:APOLLO_SV_00000550,contact tracing,infectious disease control strategy,0,,1
+IDO:0001163,cytotoxin disposition,toxin disposition,0,,1
+IDO:0000412,dead-end host role,symbiont host role,0,,1
+IDO:0000409,definitive host role,symbiont host role,0,,1
+IDO:0001165,endotoxin disposition,toxin disposition,0,,1
+RO:0002351,has member,has part,0,,1
+IDO:0000410,intermediate host role,symbiont host role,0,,1
+IDO:0001164,neurotoxin disposition,toxin disposition,0,,1
 OBO:APOLLO_SV_00000229,place closure control strategy,infectious disease control strategy,0,,1
 OBO:APOLLO_SV_00000327,quarantine control strategy,infectious disease control strategy,0,,1
-OBO:APOLLO_SV_00000550,contact tracing,infectious disease control strategy,0,,1
-IDO:0000412,dead-end host role,symbiont host role,0,,1
-IDO:0000410,intermediate host role,symbiont host role,0,,1
-IDO:0000409,definitive host role,symbiont host role,0,,1
-IDO:0001164,neurotoxin disposition,toxin disposition,0,,1
-IDO:0001165,endotoxin disposition,toxin disposition,0,,1
-IDO:0001163,cytotoxin disposition,toxin disposition,0,,1
-IDO:0000585,collective pathogenic disposition,collective disposition,0,,1
-RO:0002351,has member,has part,0,,1
 RO:0002297,results in formation of,results in,0,,1
+OBO:APOLLO_SV_00000308,vector control strategy,infectious disease control strategy,0,,1

@@ -1,6 +1,6 @@
 {
   "ontology": "PNADO",
-  "source": "KGX:/tmp/kgcache/kgx/PNADO",
+  "source": "KGX:.cache/kgx/PNADO",
   "structure": {
     "classes": 1485,
     "deprecated": 0,
@@ -333,19 +333,19 @@
         "max_depth": 3
       },
       {
-        "id": "OBO:SYMP_0000488",
-        "label": "skin and integumentary tissue symptom",
-        "root": "OGMS:0000020",
-        "descendants": 24,
-        "leaf_share": 0.792,
-        "max_depth": 4
-      },
-      {
         "id": "OBO:PNADO_0000008",
         "label": "Procedure",
         "root": "OGMS:0000108",
         "descendants": 24,
         "leaf_share": 0.75,
+        "max_depth": 4
+      },
+      {
+        "id": "OBO:SYMP_0000488",
+        "label": "skin and integumentary tissue symptom",
+        "root": "OGMS:0000020",
+        "descendants": 24,
+        "leaf_share": 0.792,
         "max_depth": 4
       },
       {
@@ -389,6 +389,14 @@
         "max_depth": 4
       },
       {
+        "id": "OBO:PNADO_0000830",
+        "label": "General clinical finding",
+        "root": "OGMS:0000014",
+        "descendants": 11,
+        "leaf_share": 0.909,
+        "max_depth": 3
+      },
+      {
         "id": "http://radlex.org/RID/RID28530",
         "label": "opacity",
         "root": "OGMS:0000017",
@@ -397,11 +405,11 @@
         "max_depth": 3
       },
       {
-        "id": "OBO:PNADO_0000830",
-        "label": "General clinical finding",
-        "root": "OGMS:0000014",
-        "descendants": 11,
-        "leaf_share": 0.909,
+        "id": "HP:0012824",
+        "label": "Severity",
+        "root": "OGMS:0000093",
+        "descendants": 9,
+        "leaf_share": 0.889,
         "max_depth": 3
       },
       {
@@ -413,28 +421,12 @@
         "max_depth": 4
       },
       {
-        "id": "HP:0012824",
-        "label": "Severity",
-        "root": "OGMS:0000093",
-        "descendants": 9,
-        "leaf_share": 0.889,
-        "max_depth": 3
-      },
-      {
         "id": "OBO:SYMP_0000473",
         "label": "nutrition, metabolism, and development symptom",
         "root": "OGMS:0000020",
         "descendants": 7,
         "leaf_share": 0.714,
         "max_depth": 4
-      },
-      {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/167944006",
-        "label": "Pleural fluid examination",
-        "root": "OGMS:0000056",
-        "descendants": 6,
-        "leaf_share": 0.667,
-        "max_depth": 3
       },
       {
         "id": "http://purl.bioontology.org/ontology/SNOMEDCT/73452002",
@@ -445,19 +437,19 @@
         "max_depth": 2
       },
       {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/167944006",
+        "label": "Pleural fluid examination",
+        "root": "OGMS:0000056",
+        "descendants": 6,
+        "leaf_share": 0.667,
+        "max_depth": 3
+      },
+      {
         "id": "IDO:0000450",
         "label": "pathogenic disposition",
         "root": "BFO:0000016",
         "descendants": 6,
         "leaf_share": 0.667,
-        "max_depth": 4
-      },
-      {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/191816009",
-        "label": "Drug dependence",
-        "root": "OGMS:0000031",
-        "descendants": 5,
-        "leaf_share": 0.4,
         "max_depth": 4
       },
       {
@@ -469,18 +461,18 @@
         "max_depth": 4
       },
       {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/191816009",
+        "label": "Drug dependence",
+        "root": "OGMS:0000031",
+        "descendants": 5,
+        "leaf_share": 0.4,
+        "max_depth": 4
+      },
+      {
         "id": "http://radlex.org/RID/RID3711",
         "label": "abscess",
         "root": "OGMS:0000017",
         "descendants": 5,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "OBO:PNADO_0000231",
-        "label": "Tracheal aspiration finding",
-        "root": "OGMS:0000018",
-        "descendants": 4,
         "leaf_share": 1.0,
         "max_depth": 2
       },
@@ -501,10 +493,10 @@
         "max_depth": 2
       },
       {
-        "id": "OBO:PNADO_0000825",
-        "label": "Respiratory lab test finding",
+        "id": "OBO:PNADO_0000231",
+        "label": "Tracheal aspiration finding",
         "root": "OGMS:0000018",
-        "descendants": 3,
+        "descendants": 4,
         "leaf_share": 1.0,
         "max_depth": 2
       },
@@ -517,9 +509,9 @@
         "max_depth": 4
       },
       {
-        "id": "DOID:18",
-        "label": "urinary system disease",
-        "root": "OGMS:0000031",
+        "id": "OBO:PNADO_0000825",
+        "label": "Respiratory lab test finding",
+        "root": "OGMS:0000018",
         "descendants": 3,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -533,9 +525,33 @@
         "max_depth": 3
       },
       {
+        "id": "DOID:18",
+        "label": "urinary system disease",
+        "root": "OGMS:0000031",
+        "descendants": 3,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
         "id": "http://purl.bioontology.org/ontology/LNC/MTHU001929",
         "label": "Albumin",
         "root": "OGMS:0000018",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/111590001",
+        "label": "Disorder of lymphoid system",
+        "root": "OGMS:0000031",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
+      },
+      {
+        "id": "OBO:PNADO_0000833",
+        "label": "History of recent travel",
+        "root": "Patient infection exposure",
         "descendants": 2,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -557,24 +573,16 @@
         "max_depth": 2
       },
       {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/111590001",
-        "label": "Disorder of lymphoid system",
-        "root": "OGMS:0000031",
-        "descendants": 2,
-        "leaf_share": 0.5,
-        "max_depth": 3
-      },
-      {
-        "id": "http://radlex.org/RID/RID4872",
-        "label": "effusion",
+        "id": "http://radlex.org/RID/RID28493",
+        "label": "atelectasis",
         "root": "OGMS:0000017",
         "descendants": 2,
         "leaf_share": 1.0,
         "max_depth": 2
       },
       {
-        "id": "http://radlex.org/RID/RID28493",
-        "label": "atelectasis",
+        "id": "http://radlex.org/RID/RID4872",
+        "label": "effusion",
         "root": "OGMS:0000017",
         "descendants": 2,
         "leaf_share": 1.0,
@@ -597,10 +605,18 @@
         "max_depth": 2
       },
       {
-        "id": "OBO:PNADO_0000833",
-        "label": "History of recent travel",
-        "root": "Patient infection exposure",
-        "descendants": 2,
+        "id": "http://purl.bioontology.org/ontology/LNC/LP29701-7",
+        "label": "Body temperature",
+        "root": "OGMS:0000029",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/128139000",
+        "label": "Inflammatory disorder",
+        "root": "OGMS:0000031",
+        "descendants": 1,
         "leaf_share": 1.0,
         "max_depth": 2
       },
@@ -608,6 +624,38 @@
         "id": "HP:0001882",
         "label": "Leukopenia",
         "root": "OGMS:0000018",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/40196000",
+        "label": "Mild pain",
+        "root": "OGMS:0000085",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "HP:0003326",
+        "label": "Myalgia",
+        "root": "OGMS:0000085",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:PNADO_0000874",
+        "label": "Pathogen",
+        "root": "BFO:0000040",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/76948002",
+        "label": "Severe pain",
+        "root": "OGMS:0000085",
         "descendants": 1,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -621,17 +669,25 @@
         "max_depth": 2
       },
       {
-        "id": "http://purl.bioontology.org/ontology/LNC/LP14752-7",
-        "label": "pH",
-        "root": "OGMS:0000018",
+        "id": "DOID:3342",
+        "label": "bone inflammation disease",
+        "root": "OGMS:0000031",
         "descendants": 1,
         "leaf_share": 1.0,
         "max_depth": 2
       },
       {
-        "id": "http://purl.bioontology.org/ontology/LNC/LP29701-7",
-        "label": "Body temperature",
-        "root": "OGMS:0000029",
+        "id": "OBO:SYMP_0000528",
+        "label": "cardiovascular system symptom",
+        "root": "OGMS:0000020",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "RO:0003302",
+        "label": "causes or contributes to condition",
+        "root": "causally related to",
         "descendants": 1,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -639,22 +695,6 @@
       {
         "id": "DOID:14566",
         "label": "disease of cellular proliferation",
-        "root": "OGMS:0000031",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "DOID:526",
-        "label": "human immunodeficiency virus infectious disease",
-        "root": "OGMS:0000031",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "DOID:3342",
-        "label": "bone inflammation disease",
         "root": "OGMS:0000031",
         "descendants": 1,
         "leaf_share": 1.0,
@@ -669,65 +709,9 @@
         "max_depth": 2
       },
       {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/128139000",
-        "label": "Inflammatory disorder",
+        "id": "DOID:526",
+        "label": "human immunodeficiency virus infectious disease",
         "root": "OGMS:0000031",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "HP:0003326",
-        "label": "Myalgia",
-        "root": "OGMS:0000085",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/40196000",
-        "label": "Mild pain",
-        "root": "OGMS:0000085",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/76948002",
-        "label": "Severe pain",
-        "root": "OGMS:0000085",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "IDO:0000405",
-        "label": "pathogen role",
-        "root": "BFO:0000023",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "OBO:SYMP_0000528",
-        "label": "cardiovascular system symptom",
-        "root": "OGMS:0000020",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "OBO:PNADO_0000874",
-        "label": "Pathogen",
-        "root": "BFO:0000040",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "RO:0003302",
-        "label": "causes or contributes to condition",
-        "root": "causally related to",
         "descendants": 1,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -741,49 +725,25 @@
         "max_depth": 2
       },
       {
-        "id": "HP:0001873",
-        "label": "Thrombocytopenia",
+        "id": "http://purl.bioontology.org/ontology/LNC/LP14752-7",
+        "label": "pH",
         "root": "OGMS:0000018",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
       },
       {
-        "id": "http://purl.bioontology.org/ontology/LNC/LA24772-8",
-        "label": "Lactic acidosis in blood",
-        "root": "OGMS:0000018",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "HP:0001974",
-        "label": "Leukocytosis",
-        "root": "OGMS:0000018",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
+        "id": "IDO:0000405",
+        "label": "pathogen role",
+        "root": "BFO:0000023",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
       },
       {
         "id": "http://purl.bioontology.org/ontology/SNOMEDCT/190905008",
         "label": "Cystic fibrosis",
         "root": "OGMS:0000034",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/50415004",
-        "label": "Moderate pain",
-        "root": "OGMS:0000085",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:PNADO_0000021",
-        "label": "Elevation of hemidiaphragm",
-        "root": "OGMS:0000017",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -797,9 +757,9 @@
         "max_depth": 1
       },
       {
-        "id": "http://purl.org/cpr/patient-role",
-        "label": "patient role",
-        "root": "BFO:0000023",
+        "id": "OBO:PNADO_0000021",
+        "label": "Elevation of hemidiaphragm",
+        "root": "OGMS:0000017",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -813,8 +773,8 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:PNADO_0000831",
-        "label": "Infectious contact",
+        "id": "OBO:PNADO_0001173",
+        "label": "History of exposure to birds",
         "root": "Patient infection exposure",
         "descendants": 0,
         "leaf_share": null,
@@ -837,8 +797,16 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:PNADO_0001173",
-        "label": "History of exposure to birds",
+        "id": "OBO:PNADO_0000038",
+        "label": "Household contact",
+        "root": "Patient infection exposure",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000831",
+        "label": "Infectious contact",
         "root": "Patient infection exposure",
         "descendants": 0,
         "leaf_share": null,
@@ -853,16 +821,40 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:PNADO_0000039",
-        "label": "Workplace contact",
-        "root": "Patient infection exposure",
+        "id": "http://purl.bioontology.org/ontology/LNC/LA24772-8",
+        "label": "Lactic acidosis in blood",
+        "root": "OGMS:0000018",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
       },
       {
-        "id": "OBO:PNADO_0000038",
-        "label": "Household contact",
+        "id": "HP:0001974",
+        "label": "Leukocytosis",
+        "root": "OGMS:0000018",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/SNOMEDCT/50415004",
+        "label": "Moderate pain",
+        "root": "OGMS:0000085",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "HP:0001873",
+        "label": "Thrombocytopenia",
+        "root": "OGMS:0000018",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:PNADO_0000039",
+        "label": "Workplace contact",
         "root": "Patient infection exposure",
         "descendants": 0,
         "leaf_share": null,
@@ -880,6 +872,14 @@
         "id": "RO:0002314",
         "label": "inheres in part of",
         "root": "depends on",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://purl.org/cpr/patient-role",
+        "label": "patient role",
+        "root": "BFO:0000023",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -2599,22 +2599,22 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
-        "exact": 6,
+        "exact": 8,
         "core": 0,
         "fuzzy": 0,
         "related": 5,
-        "none": 27
+        "none": 42
       },
-      "covered": 6,
-      "coverage": 0.158,
-      "covered_but_leaf": 3,
+      "covered": 8,
+      "coverage": 0.145,
+      "covered_but_leaf": 4,
       "covered_in_relations": 0,
       "by_category": {
         "cardiovascular": {
           "covered": 0,
-          "total": 7,
+          "total": 10,
           "coverage": 0.0
         },
         "coagulation": {
@@ -2638,14 +2638,14 @@
           "coverage": 0.0
         },
         "metabolic": {
-          "covered": 0,
-          "total": 1,
-          "coverage": 0.0
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
         },
         "neurological": {
-          "covered": 0,
-          "total": 2,
-          "coverage": 0.0
+          "covered": 1,
+          "total": 3,
+          "coverage": 0.333
         },
         "organ dysfunction": {
           "covered": 0,
@@ -2654,13 +2654,13 @@
         },
         "renal": {
           "covered": 0,
-          "total": 2,
+          "total": 6,
           "coverage": 0.0
         },
         "respiratory": {
           "covered": 1,
-          "total": 4,
-          "coverage": 0.25
+          "total": 11,
+          "coverage": 0.091
         },
         "score": {
           "covered": 0,

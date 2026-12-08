@@ -1,6 +1,6 @@
 {
   "ontology": "CVDO",
-  "source": "KGX:/tmp/kgcache/kgx/CVDO",
+  "source": "KGX:.cache/kgx/CVDO",
   "structure": {
     "classes": 914,
     "deprecated": 0,
@@ -369,14 +369,6 @@
         "max_depth": 11
       },
       {
-        "id": "BFO:0000070",
-        "label": "specifically depends on at all times",
-        "root": "specifically depends on at some time",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
         "id": "BFO:0000172",
         "label": "has member part at all times",
         "root": "has proper continuant part at all times",
@@ -388,6 +380,14 @@
         "id": "BFO:0000173",
         "label": "member part of at all times",
         "root": "proper part of continuant at all times",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "BFO:0000070",
+        "label": "specifically depends on at all times",
+        "root": "specifically depends on at some time",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -525,13 +525,13 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
         "exact": 0,
         "core": 0,
         "fuzzy": 0,
         "related": 0,
-        "none": 38
+        "none": 55
       },
       "covered": 0,
       "coverage": 0.0,
@@ -540,7 +540,7 @@
       "by_category": {
         "cardiovascular": {
           "covered": 0,
-          "total": 7,
+          "total": 10,
           "coverage": 0.0
         },
         "coagulation": {
@@ -565,12 +565,12 @@
         },
         "metabolic": {
           "covered": 0,
-          "total": 1,
+          "total": 3,
           "coverage": 0.0
         },
         "neurological": {
           "covered": 0,
-          "total": 2,
+          "total": 3,
           "coverage": 0.0
         },
         "organ dysfunction": {
@@ -580,12 +580,12 @@
         },
         "renal": {
           "covered": 0,
-          "total": 2,
+          "total": 6,
           "coverage": 0.0
         },
         "respiratory": {
           "covered": 0,
-          "total": 4,
+          "total": 11,
           "coverage": 0.0
         },
         "score": {

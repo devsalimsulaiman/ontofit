@@ -63,75 +63,75 @@ Namespaces of classes:
 | Blood pressure | OGMS:0000029 | 28 | 78.6% | 5 |
 | Medical imaging | OGMS:0000108 | 26 | 80.8% | 5 |
 | Blood pressure finding | OGMS:0000083 | 24 | 95.8% | 3 |
-| skin and integumentary tissue symptom | OGMS:0000020 | 24 | 79.2% | 4 |
 | Procedure | OGMS:0000108 | 24 | 75.0% | 4 |
+| skin and integumentary tissue symptom | OGMS:0000020 | 24 | 79.2% | 4 |
 | Heart rate | OGMS:0000029 | 21 | 95.2% | 3 |
 | Cardiovascular disease | OGMS:0000031 | 17 | 76.5% | 4 |
 | fistula | OGMS:0000017 | 16 | 93.8% | 3 |
 | consolidation | OGMS:0000017 | 14 | 85.7% | 3 |
 | Blood examination | OGMS:0000056 | 11 | 63.6% | 4 |
-| opacity | OGMS:0000017 | 11 | 90.9% | 3 |
 | General clinical finding | OGMS:0000014 | 11 | 90.9% | 3 |
-| infectious disease | OGMS:0000031 | 9 | 55.6% | 4 |
+| opacity | OGMS:0000017 | 11 | 90.9% | 3 |
 | Severity | OGMS:0000093 | 9 | 88.9% | 3 |
+| infectious disease | OGMS:0000031 | 9 | 55.6% | 4 |
 | nutrition, metabolism, and development symptom | OGMS:0000020 | 7 | 71.4% | 4 |
-| Pleural fluid examination | OGMS:0000056 | 6 | 66.7% | 3 |
 | Abscess of lung | OGMS:0000017 | 6 | 100.0% | 2 |
+| Pleural fluid examination | OGMS:0000056 | 6 | 66.7% | 3 |
 | pathogenic disposition | BFO:0000016 | 6 | 66.7% | 4 |
-| Drug dependence | OGMS:0000031 | 5 | 40.0% | 4 |
 | Antigen test | OGMS:0000056 | 5 | 60.0% | 4 |
+| Drug dependence | OGMS:0000031 | 5 | 40.0% | 4 |
 | abscess | OGMS:0000017 | 5 | 100.0% | 2 |
-| Tracheal aspiration finding | OGMS:0000018 | 4 | 100.0% | 2 |
 | Respiratory tract specimen examination | OGMS:0000056 | 4 | 50.0% | 4 |
 | Seasons | Patient infection exposure | 4 | 100.0% | 2 |
-| Respiratory lab test finding | OGMS:0000018 | 3 | 100.0% | 2 |
+| Tracheal aspiration finding | OGMS:0000018 | 4 | 100.0% | 2 |
 | Metabolic disease | OGMS:0000031 | 3 | 33.3% | 4 |
-| urinary system disease | OGMS:0000031 | 3 | 100.0% | 2 |
+| Respiratory lab test finding | OGMS:0000018 | 3 | 100.0% | 2 |
 | overlaps | mereotopologically related to | 3 | 66.7% | 3 |
+| urinary system disease | OGMS:0000031 | 3 | 100.0% | 2 |
 | Albumin | OGMS:0000018 | 2 | 100.0% | 2 |
+| Disorder of lymphoid system | OGMS:0000031 | 2 | 50.0% | 3 |
+| History of recent travel | Patient infection exposure | 2 | 100.0% | 2 |
 | Pulmonary artery pressure | OGMS:0000029 | 2 | 100.0% | 2 |
 | Respiratory rate | OGMS:0000029 | 2 | 100.0% | 2 |
-| Disorder of lymphoid system | OGMS:0000031 | 2 | 50.0% | 3 |
-| effusion | OGMS:0000017 | 2 | 100.0% | 2 |
 | atelectasis | OGMS:0000017 | 2 | 100.0% | 2 |
+| effusion | OGMS:0000017 | 2 | 100.0% | 2 |
 | healthcare professional role | BFO:0000023 | 2 | 50.0% | 3 |
 | urinary system symptom | OGMS:0000020 | 2 | 100.0% | 2 |
-| History of recent travel | Patient infection exposure | 2 | 100.0% | 2 |
-| Leukopenia | OGMS:0000018 | 1 | 100.0% | 2 |
-| Urea nitrogen | OGMS:0000018 | 1 | 100.0% | 2 |
-| pH | OGMS:0000018 | 1 | 100.0% | 2 |
 | Body temperature | OGMS:0000029 | 1 | 100.0% | 2 |
-| disease of cellular proliferation | OGMS:0000031 | 1 | 100.0% | 2 |
-| human immunodeficiency virus infectious disease | OGMS:0000031 | 1 | 100.0% | 2 |
-| bone inflammation disease | OGMS:0000031 | 1 | 100.0% | 2 |
-| gastrointestinal system disease | OGMS:0000031 | 1 | 100.0% | 2 |
 | Inflammatory disorder | OGMS:0000031 | 1 | 100.0% | 2 |
-| Myalgia | OGMS:0000085 | 1 | 100.0% | 2 |
+| Leukopenia | OGMS:0000018 | 1 | 100.0% | 2 |
 | Mild pain | OGMS:0000085 | 1 | 100.0% | 2 |
-| Severe pain | OGMS:0000085 | 1 | 100.0% | 2 |
-| pathogen role | BFO:0000023 | 1 | 100.0% | 2 |
-| cardiovascular system symptom | OGMS:0000020 | 1 | 100.0% | 2 |
+| Myalgia | OGMS:0000085 | 1 | 100.0% | 2 |
 | Pathogen | BFO:0000040 | 1 | 100.0% | 2 |
+| Severe pain | OGMS:0000085 | 1 | 100.0% | 2 |
+| Urea nitrogen | OGMS:0000018 | 1 | 100.0% | 2 |
+| bone inflammation disease | OGMS:0000031 | 1 | 100.0% | 2 |
+| cardiovascular system symptom | OGMS:0000020 | 1 | 100.0% | 2 |
 | causes or contributes to condition | causally related to | 1 | 100.0% | 2 |
+| disease of cellular proliferation | OGMS:0000031 | 1 | 100.0% | 2 |
+| gastrointestinal system disease | OGMS:0000031 | 1 | 100.0% | 2 |
+| human immunodeficiency virus infectious disease | OGMS:0000031 | 1 | 100.0% | 2 |
 | is a defining property chain axiom | RO:0002580 | 1 | 100.0% | 2 |
-| Thrombocytopenia | OGMS:0000018 | 0 | n/a | 1 |
-| Lactic acidosis in blood | OGMS:0000018 | 0 | n/a | 1 |
-| Leukocytosis | OGMS:0000018 | 0 | n/a | 1 |
+| pH | OGMS:0000018 | 1 | 100.0% | 2 |
+| pathogen role | BFO:0000023 | 1 | 100.0% | 2 |
 | Cystic fibrosis | OGMS:0000034 | 0 | n/a | 1 |
-| Moderate pain | OGMS:0000085 | 0 | n/a | 1 |
-| Elevation of hemidiaphragm | OGMS:0000017 | 0 | n/a | 1 |
 | Edema | OGMS:0000037 | 0 | n/a | 1 |
-| patient role | BFO:0000023 | 0 | n/a | 1 |
+| Elevation of hemidiaphragm | OGMS:0000017 | 0 | n/a | 1 |
 | History of exposure to bat or bird dropping | Patient infection exposure | 0 | n/a | 1 |
-| Infectious contact | Patient infection exposure | 0 | n/a | 1 |
+| History of exposure to birds | Patient infection exposure | 0 | n/a | 1 |
 | History of exposure to rabbits | Patient infection exposure | 0 | n/a | 1 |
 | History of hotel stay | Patient infection exposure | 0 | n/a | 1 |
-| History of exposure to birds | Patient infection exposure | 0 | n/a | 1 |
-| Invasive mechanical ventilation | Patient infection exposure | 0 | n/a | 1 |
-| Workplace contact | Patient infection exposure | 0 | n/a | 1 |
 | Household contact | Patient infection exposure | 0 | n/a | 1 |
+| Infectious contact | Patient infection exposure | 0 | n/a | 1 |
+| Invasive mechanical ventilation | Patient infection exposure | 0 | n/a | 1 |
+| Lactic acidosis in blood | OGMS:0000018 | 0 | n/a | 1 |
+| Leukocytosis | OGMS:0000018 | 0 | n/a | 1 |
+| Moderate pain | OGMS:0000085 | 0 | n/a | 1 |
+| Thrombocytopenia | OGMS:0000018 | 0 | n/a | 1 |
+| Workplace contact | Patient infection exposure | 0 | n/a | 1 |
 | happens during | ends during | 0 | n/a | 1 |
 | inheres in part of | depends on | 0 | n/a | 1 |
+| patient role | BFO:0000023 | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 270
 
@@ -418,21 +418,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 6/38 (15.8%) before manual adjudication. Tiers: {'exact': 6, 'core': 0, 'fuzzy': 0, 'related': 5, 'none': 27}.
-Of the covered concepts, 3 map to leaf classes and 0 take part in a class relation.
+Candidate coverage 8/55 (14.5%) before manual adjudication. Tiers: {'exact': 8, 'core': 0, 'fuzzy': 0, 'related': 5, 'none': 42}.
+Of the covered concepts, 4 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 0 | 7 | 0.0% |
+| cardiovascular | 0 | 10 | 0.0% |
 | coagulation | 0 | 1 | 0.0% |
 | condition | 2 | 2 | 100.0% |
 | infection | 1 | 3 | 33.3% |
 | liver | 0 | 1 | 0.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 0 | 2 | 0.0% |
+| metabolic | 1 | 3 | 33.3% |
+| neurological | 1 | 3 | 33.3% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 0 | 2 | 0.0% |
-| respiratory | 1 | 4 | 25.0% |
+| renal | 0 | 6 | 0.0% |
+| respiratory | 1 | 11 | 9.1% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -449,27 +449,44 @@ Of the covered concepts, 3 map to leaf classes and 0 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | none |  |  |
+| Delirium | exact | delirium | yes |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | related | PaO2/FiO2 | yes |
 | Fraction of inspired oxygen | related | PaO2/FiO2 | yes |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | none |  |  |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | exact | Invasive mechanical ventilation | yes |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | none |  |  |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | none |  |  |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | related | Increased mean arterial pressure | yes |
-| Dopamine | none |  |  |
-| Dobutamine | none |  |  |
-| Epinephrine | none |  |  |
 | Norepinephrine | none |  |  |
+| Epinephrine | none |  |  |
+| Dopamine | none |  |  |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | none |  |  |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | none |  |  |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | none |  |  |
 | Urine output | related | No urine output (e.g., renal failure) | yes |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | none |  |  |
+| Arterial pH | exact | pH | no |
+| Serum bicarbonate | none |  |  |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | none |  |  |
 | qSOFA score | none |  |  |
 | Respiratory rate | exact | Respiratory rate | no |
 | Altered mentation | none |  |  |

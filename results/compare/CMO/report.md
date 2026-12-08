@@ -61,27 +61,27 @@ Namespaces of classes:
 | exudate measurement | clinical measurement | 19 | 52.6% | 6 |
 | whole body physiology measurement | clinical measurement | 5 | 60.0% | 4 |
 | body temperature | clinical measurement | 4 | 100.0% | 2 |
-| vocalization measurement | clinical measurement | 2 | 50.0% | 3 |
-| plasma asymmetric dimethylarginine level | blood asymmetric dimethylarginine level | 2 | 50.0% | 7 |
 | CA1 field of hippocampus ribonucleic acid level | hippocampus proper ribonucleic acid level | 2 | 100.0% | 2 |
+| plasma asymmetric dimethylarginine level | blood asymmetric dimethylarginine level | 2 | 50.0% | 7 |
 | striatum ribonucleic acid level | telencephalon ribonucleic acid level | 2 | 100.0% | 2 |
+| vocalization measurement | clinical measurement | 2 | 50.0% | 3 |
 | calculated blood vessel distensibility | blood vessel distensibility | 1 | 100.0% | 2 |
-| duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area | calculated weight of islet beta cells in duodenal region of pancreas | 0 | n/a | 1 |
-| splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area | calculated weight of islet beta cells in splenic region of pancreas | 0 | n/a | 1 |
-| tameness/aggressiveness composite score | calculated voluntary body movement measurement | 0 | n/a | 3 |
-| diencephalon ribonucleic acid level | forebrain ribonucleic acid level | 0 | n/a | 1 |
-| hypothalamus ribonucleic acid level | forebrain ribonucleic acid level | 0 | n/a | 1 |
-| ventral tegmental area ribonucleic acid level | midbrain ribonucleic acid level | 0 | n/a | 1 |
-| substantia nigra ribonucleic acid level | midbrain ribonucleic acid level | 0 | n/a | 1 |
+| CA3 field of hippocampus ribonucleic acid level | hippocampus proper ribonucleic acid level | 0 | n/a | 1 |
 | central gray substance of midbrain ribonucleic acid level | midbrain ribonucleic acid level | 0 | n/a | 1 |
-| retinal inner nuclear layer thickness | retinal inner layer thickness | 0 | n/a | 1 |
+| dentate gyrus of hippocampal formation ribonucleic acid level | hippocampal formation ribonucleic acid level | 0 | n/a | 1 |
+| diencephalon ribonucleic acid level | forebrain ribonucleic acid level | 0 | n/a | 1 |
+| duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area | calculated weight of islet beta cells in duodenal region of pancreas | 0 | n/a | 1 |
+| hypothalamus ribonucleic acid level | forebrain ribonucleic acid level | 0 | n/a | 1 |
 | photoreceptor inner segment layer thickness | retinal outer layer thickness | 0 | n/a | 1 |
 | plasma symmetric dimethylarginine level | blood symmetric dimethylarginine level | 0 | n/a | 1 |
-| CA3 field of hippocampus ribonucleic acid level | hippocampus proper ribonucleic acid level | 0 | n/a | 1 |
 | prefrontal cortex ribonucleic acid level | frontal cortex ribonucleic acid level | 0 | n/a | 1 |
 | primary motor cortex ribonucleic acid level | frontal cortex ribonucleic acid level | 0 | n/a | 1 |
-| dentate gyrus of hippocampal formation ribonucleic acid level | hippocampal formation ribonucleic acid level | 0 | n/a | 1 |
+| retinal inner nuclear layer thickness | retinal inner layer thickness | 0 | n/a | 1 |
+| splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area | calculated weight of islet beta cells in splenic region of pancreas | 0 | n/a | 1 |
+| substantia nigra ribonucleic acid level | midbrain ribonucleic acid level | 0 | n/a | 1 |
+| tameness/aggressiveness composite score | calculated voluntary body movement measurement | 0 | n/a | 3 |
 | ventral cochlear nucleus ribonucleic acid level | medulla oblongata ribonucleic acid level | 0 | n/a | 1 |
+| ventral tegmental area ribonucleic acid level | midbrain ribonucleic acid level | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 93
 
@@ -193,21 +193,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 12/38 (31.6%) before manual adjudication. Tiers: {'exact': 4, 'core': 8, 'fuzzy': 0, 'related': 0, 'none': 26}.
-Of the covered concepts, 2 map to leaf classes and 0 take part in a class relation.
+Candidate coverage 16/55 (29.1%) before manual adjudication. Tiers: {'exact': 6, 'core': 10, 'fuzzy': 0, 'related': 0, 'none': 39}.
+Of the covered concepts, 4 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 4 | 7 | 57.1% |
+| cardiovascular | 4 | 10 | 40.0% |
 | coagulation | 1 | 1 | 100.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 1 | 1 | 100.0% |
-| metabolic | 1 | 1 | 100.0% |
-| neurological | 0 | 2 | 0.0% |
+| metabolic | 3 | 3 | 100.0% |
+| neurological | 0 | 3 | 0.0% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 2 | 2 | 100.0% |
-| respiratory | 1 | 4 | 25.0% |
+| renal | 3 | 6 | 50.0% |
+| respiratory | 2 | 11 | 18.2% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -224,27 +224,44 @@ Of the covered concepts, 2 map to leaf classes and 0 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | none |  |  |
+| Delirium | none |  |  |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | core | partial pressure of blood oxygen | yes |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | exact | oxygen saturation | yes |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | none |  |  |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | exact | platelet count | no |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | core | blood bilirubin level | no |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | core | mean arterial blood pressure | no |
-| Dopamine | core | blood dopamine level | no |
-| Dobutamine | none |  |  |
-| Epinephrine | core | blood epinephrine level | no |
 | Norepinephrine | core | blood norepinephrine level | no |
+| Epinephrine | core | blood epinephrine level | no |
+| Dopamine | core | blood dopamine level | no |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | none |  |  |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | core | blood bilirubin level | no |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | core | serum creatinine level | yes |
 | Urine output | exact | urine volume | no |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | core | plasma potassium level | yes |
+| Arterial pH | exact | blood pH | no |
+| Serum bicarbonate | core | blood bicarbonate level | no |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | exact | platelet count | no |
 | qSOFA score | none |  |  |
 | Respiratory rate | exact | respiration rate | no |
 | Altered mentation | none |  |  |

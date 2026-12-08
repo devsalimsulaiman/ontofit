@@ -206,9 +206,9 @@ Namespaces of classes:
 |---|---|---|---|---|
 | continuant | entity | 497 | 65.6% | 16 |
 | occurrent | entity | 220 | 73.6% | 11 |
-| specifically depends on at all times | specifically depends on at some time | 0 | n/a | 1 |
 | has member part at all times | has proper continuant part at all times | 0 | n/a | 1 |
 | member part of at all times | proper part of continuant at all times | 0 | n/a | 1 |
+| specifically depends on at all times | specifically depends on at some time | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 6
 
@@ -231,21 +231,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 0/38 (0.0%) before manual adjudication. Tiers: {'exact': 0, 'core': 0, 'fuzzy': 0, 'related': 0, 'none': 38}.
+Candidate coverage 0/55 (0.0%) before manual adjudication. Tiers: {'exact': 0, 'core': 0, 'fuzzy': 0, 'related': 0, 'none': 55}.
 Of the covered concepts, 0 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 0 | 7 | 0.0% |
+| cardiovascular | 0 | 10 | 0.0% |
 | coagulation | 0 | 1 | 0.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 0 | 1 | 0.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 0 | 2 | 0.0% |
+| metabolic | 0 | 3 | 0.0% |
+| neurological | 0 | 3 | 0.0% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 0 | 2 | 0.0% |
-| respiratory | 0 | 4 | 0.0% |
+| renal | 0 | 6 | 0.0% |
+| respiratory | 0 | 11 | 0.0% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -262,27 +262,44 @@ Of the covered concepts, 0 map to leaf classes and 0 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | none |  |  |
+| Delirium | none |  |  |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | none |  |  |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | none |  |  |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | none |  |  |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | none |  |  |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | none |  |  |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | none |  |  |
-| Dopamine | none |  |  |
-| Dobutamine | none |  |  |
-| Epinephrine | none |  |  |
 | Norepinephrine | none |  |  |
+| Epinephrine | none |  |  |
+| Dopamine | none |  |  |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | none |  |  |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | none |  |  |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | none |  |  |
 | Urine output | none |  |  |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | none |  |  |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | none |  |  |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | none |  |  |
 | qSOFA score | none |  |  |
 | Respiratory rate | none |  |  |
 | Altered mentation | none |  |  |

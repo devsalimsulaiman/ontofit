@@ -1,6 +1,6 @@
 {
   "ontology": "ACVD_ONTOLOGY",
-  "source": "KGX:/tmp/kgcache/kgx/ACVD_ONTOLOGY",
+  "source": "KGX:.cache/kgx/ACVD_ONTOLOGY",
   "structure": {
     "classes": 1737,
     "deprecated": 0,
@@ -343,19 +343,19 @@
         "max_depth": 6
       },
       {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967243",
-        "label": "共病措施",
-        "root": "合并症",
-        "descendants": 8,
-        "leaf_share": 1.0,
-        "max_depth": 3
-      },
-      {
         "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623295244201984",
         "label": "rehabilitation equipment",
         "root": "Rehabilitation",
         "descendants": 8,
         "leaf_share": 0.75,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967243",
+        "label": "共病措施",
+        "root": "合并症",
+        "descendants": 8,
+        "leaf_share": 1.0,
         "max_depth": 3
       },
       {
@@ -383,22 +383,6 @@
         "max_depth": 2
       },
       {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859271",
-        "label": "心脏骤停",
-        "root": "Complication",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 3
-      },
-      {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495307",
-        "label": "Epileptic seizure",
-        "root": "Complication",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 3
-      },
-      {
         "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670671495196672",
         "label": "Cerebral hernia",
         "root": "Complication",
@@ -407,9 +391,9 @@
         "max_depth": 1
       },
       {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669404068802560",
-        "label": "Hemorrhagic transformation",
-        "root": "Complication",
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593100186683699200",
+        "label": "Chinese Ischemic Stroke Subclassification",
+        "root": "Classification of atherosclerotic cerebrovascular diseases",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -423,32 +407,16 @@
         "max_depth": 1
       },
       {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859192",
-        "label": "消化道出血",
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495307",
+        "label": "Epileptic seizure",
         "root": "Complication",
         "descendants": 0,
         "leaf_share": null,
-        "max_depth": 1
+        "max_depth": 3
       },
       {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859203",
-        "label": "肺炎",
-        "root": "Complication",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859185",
-        "label": "深静脉血栓形成",
-        "root": "Complication",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 9
-      },
-      {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859229",
-        "label": "泌尿系感染",
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669404068802560",
+        "label": "Hemorrhagic transformation",
         "root": "Complication",
         "descendants": 0,
         "leaf_share": null,
@@ -457,22 +425,6 @@
       {
         "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859198",
         "label": "Pulmonary embolism",
-        "root": "Complication",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669600332869632",
-        "label": "出血性卒中",
-        "root": "Complication",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877671658129715200",
-        "label": "心肌梗死",
         "root": "Complication",
         "descendants": 0,
         "leaf_share": null,
@@ -495,6 +447,54 @@
         "max_depth": 3
       },
       {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669600332869632",
+        "label": "出血性卒中",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877671658129715200",
+        "label": "心肌梗死",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859271",
+        "label": "心脏骤停",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859229",
+        "label": "泌尿系感染",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859192",
+        "label": "消化道出血",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859185",
+        "label": "深静脉血栓形成",
+        "root": "Complication",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 9
+      },
+      {
         "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099906101538816",
         "label": "缺血性卒中病因分类系统",
         "root": "Classification of atherosclerotic cerebrovascular diseases",
@@ -503,9 +503,9 @@
         "max_depth": 3
       },
       {
-        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593100186683699200",
-        "label": "Chinese Ischemic Stroke Subclassification",
-        "root": "Classification of atherosclerotic cerebrovascular diseases",
+        "id": "http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859203",
+        "label": "肺炎",
+        "root": "Complication",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -3219,23 +3219,23 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
         "exact": 3,
         "core": 0,
         "fuzzy": 0,
         "related": 1,
-        "none": 34
+        "none": 51
       },
       "covered": 3,
-      "coverage": 0.079,
+      "coverage": 0.055,
       "covered_but_leaf": 2,
       "covered_in_relations": 0,
       "by_category": {
         "cardiovascular": {
           "covered": 1,
-          "total": 7,
-          "coverage": 0.143
+          "total": 10,
+          "coverage": 0.1
         },
         "coagulation": {
           "covered": 0,
@@ -3259,13 +3259,13 @@
         },
         "metabolic": {
           "covered": 0,
-          "total": 1,
+          "total": 3,
           "coverage": 0.0
         },
         "neurological": {
           "covered": 1,
-          "total": 2,
-          "coverage": 0.5
+          "total": 3,
+          "coverage": 0.333
         },
         "organ dysfunction": {
           "covered": 0,
@@ -3274,12 +3274,12 @@
         },
         "renal": {
           "covered": 0,
-          "total": 2,
+          "total": 6,
           "coverage": 0.0
         },
         "respiratory": {
           "covered": 0,
-          "total": 4,
+          "total": 11,
           "coverage": 0.0
         },
         "score": {

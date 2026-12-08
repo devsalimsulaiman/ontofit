@@ -67,9 +67,10 @@ All matches are **candidates**. Each coverage CSV has `suggestions`, `verdict` a
 
 | File | Concepts | Source |
 |---|---|---|
-| `sepsis3_definition.csv` | 38 | Sepsis-3 definition (Singer et al., JAMA 2016), its operationalisation (Seymour et al., JAMA 2016) and SOFA (Vincent et al., 1996) |
+| `sepsis3_definition.csv` | 55 | Sepsis-3 definition (Singer et al., JAMA 2016) and its operationalisation (Seymour et al., JAMA 2016), with organ dysfunction scored by SOFA-2 (Ranzani et al., JAMA 2025, doi:10.1001/jama.2025.20516; table in Moreno et al., JAMA Netw Open 2025;8(10):e2545040): its six systems (brain, respiratory, cardiovascular, liver, kidney, hemostasis) and their inputs, including delirium treatment, SpO2/FiO2, advanced respiratory support, ECMO, mechanical circulatory support and renal replacement therapy |
 | `mimic_sepsis_variables.csv` | 78 | Variable names and categories from MIMIC-Sepsis (Huang et al., IEEE BHI 2025), built with `scripts/build_mimic_sepsis_refs.py`; no MIMIC data or item codes |
 | `ssc2026_concepts.csv` | 112 | Clinical concepts named in the 129 statements of the Surviving Sepsis Campaign 2026 adult guidelines (Prescott et al., Crit Care Med 2026, doi:10.1097/CCM.0000000000007075), grouped by guideline section |
+| `archive/sepsis3_definition_sofa1996.csv` | 38 | Earlier Sepsis-3 list with the original SOFA (Vincent et al., 1996), superseded by SOFA-2; kept for comparison only |
 | `archive/ssc2021_concepts.csv` | 68 | Earlier list built from the superseded SSC 2021 guidelines (Evans et al.); kept for comparison only |
 
 ## Reviewing the matches

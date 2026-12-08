@@ -19,6 +19,18 @@ IGNORED_PREDICATES = {"rdfs:isDefinedBy", "skos:inScheme", "skos:topConceptOf", 
 csv.field_size_limit(2**31 - 1)
 
 
+class UnknownOntology(LookupError):
+    """The acronym is not in KG-BioPortal. ``suggestions`` holds (acronym, name) pairs."""
+
+    def __init__(self, acronym: str, suggestions: list[tuple[str, str]] | None = None):
+        self.acronym = acronym
+        self.suggestions = suggestions or []
+        msg = f"'{acronym}' is not a BioPortal acronym that KG-BioPortal provides."
+        if self.suggestions:
+            msg += " Did you mean: " + "; ".join(f"{a} ({n})" if n else a for a, n in self.suggestions) + "?"
+        super().__init__(msg)
+
+
 def _get(url: str, timeout: int = 120) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "ontofit"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -32,11 +44,10 @@ def kgbioportal_url(acronym: str) -> str:
         cols = line.split("\t")
         if cols and cols[0] == acronym and len(cols) > 1 and cols[1]:
             return cols[1]
-    raise KeyError(f"{acronym} not found in KG-BioPortal graph_urls.tsv")
+    raise UnknownOntology(acronym)
 
 
-def kgbioportal_stats(acronym: str, cache: Path | None = None) -> dict:
-    """Return the onto_stats.yaml entry (version, license, counts) for an ontology."""
+def _stats_entries(cache: Path | None = None) -> list[dict]:
     import yaml
 
     path = cache / "onto_stats.yaml" if cache else None
@@ -48,11 +59,33 @@ def kgbioportal_stats(acronym: str, cache: Path | None = None) -> dict:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(raw)
     data = yaml.safe_load(raw)
-    entries = data.get("ontologies", []) if isinstance(data, dict) else data
-    for entry in entries:
+    return data.get("ontologies", []) if isinstance(data, dict) else data
+
+
+def kgbioportal_stats(acronym: str, cache: Path | None = None) -> dict:
+    """Return the onto_stats.yaml entry (version, license, counts) for an ontology."""
+    for entry in _stats_entries(cache):
         if entry.get("id") == acronym:
             return entry
     raise KeyError(acronym)
+
+
+def suggest_acronyms(query: str, cache: Path | None = None, k: int = 3) -> list[tuple[str, str]]:
+    """Close KG-BioPortal acronyms for a mistyped one, matching acronyms and full names
+    (so "SEPSIS" finds SEPON, the Sepsis Ontology)."""
+    from rapidfuzz import fuzz
+
+    q = query.strip().lower()
+    scored = []
+    for e in _stats_entries(cache):
+        acr, name = str(e.get("id", "")), str(e.get("name") or "")
+        words = name.lower().replace("(", " ").replace(")", " ").split()
+        score = max(fuzz.ratio(q, acr.lower()),
+                    max((fuzz.ratio(q, w) for w in words), default=0) - 5,
+                    fuzz.partial_ratio(q, name.lower()) - 10 if len(q) > 3 else 0)
+        scored.append((score, acr, name))
+    scored.sort(key=lambda t: (-t[0], t[1]))
+    return [(a, n) for sc, a, n in scored[:k] if sc >= 60]
 
 
 def fetch_kgx(acronym: str, dest: Path) -> Path:
@@ -82,9 +115,9 @@ def load_kgx(folder: Path, name: str | None = None) -> Ontology:
     name = name or nodes_f.name.removesuffix("_nodes.tsv")
     onto = Ontology(name=name, source=f"KGX:{folder}")
 
-    with open(nodes_f, newline="") as fh:
+    with open(nodes_f, newline="", encoding="utf-8") as fh:
         nodes = list(csv.DictReader(fh, delimiter="\t"))
-    with open(edges_f, newline="") as fh:
+    with open(edges_f, newline="", encoding="utf-8") as fh:
         edges = list(csv.DictReader(fh, delimiter="\t"))
 
     prop_ids = {e["subject"] for e in edges if e["predicate"] in SCHEMA_PREDICATES}
@@ -282,4 +315,13 @@ def load(source: str | Path, cache: Path = Path(".cache")) -> Ontology:
         if p.suffix.lower() in (".ttl", ".nt", ".n3", ".jsonld"):
             return load_owl(p)
         return load_horned(p)
-    return load_kgx(fetch_kgx(str(source), cache / "kgx"), name=str(source))
+    acronym = str(source).strip()
+    try:
+        folder = fetch_kgx(acronym, cache / "kgx")
+    except UnknownOntology:
+        try:
+            hints = suggest_acronyms(acronym, cache)
+        except Exception:  # offline: no list to suggest from
+            hints = []
+        raise UnknownOntology(acronym, hints) from None
+    return load_kgx(folder, name=acronym)

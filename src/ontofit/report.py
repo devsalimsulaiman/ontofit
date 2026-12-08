@@ -8,7 +8,7 @@ from pathlib import Path
 
 def write_csv(rows: list[dict], path: Path) -> None:
     if not rows:
-        path.write_text("")
+        path.write_text("", encoding="utf-8")
         return
     with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
@@ -17,7 +17,7 @@ def write_csv(rows: list[dict], path: Path) -> None:
 
 
 def write_json(obj, path: Path) -> None:
-    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False, default=str))
+    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 
 
 def _pct(x) -> str:

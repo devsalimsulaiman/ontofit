@@ -61,27 +61,27 @@ Namespaces of classes:
 | Internal carotid artery infarction syndrome | 临床表现 | 18 | 77.8% | 5 |
 | 大脑前动脉梗死综合征 | 临床表现 | 15 | 100.0% | 4 |
 | 脉络膜前动脉梗死综合征 | 临床表现 | 9 | 88.9% | 6 |
-| 共病措施 | 合并症 | 8 | 100.0% | 3 |
 | rehabilitation equipment | Rehabilitation | 8 | 75.0% | 3 |
+| 共病措施 | 合并症 | 8 | 100.0% | 3 |
 | 卒中后合并症 | 合并症 | 7 | 100.0% | 2 |
 | Dysphagia | Complication | 4 | 100.0% | 5 |
 | Watershed infarction syndrome | 临床表现 | 4 | 100.0% | 2 |
-| 心脏骤停 | Complication | 0 | n/a | 3 |
-| Epileptic seizure | Complication | 0 | n/a | 3 |
 | Cerebral hernia | Complication | 0 | n/a | 1 |
-| Hemorrhagic transformation | Complication | 0 | n/a | 1 |
+| Chinese Ischemic Stroke Subclassification | Classification of atherosclerotic cerebrovascular diseases | 0 | n/a | 1 |
 | Decubitus | Complication | 0 | n/a | 1 |
-| 消化道出血 | Complication | 0 | n/a | 1 |
-| 肺炎 | Complication | 0 | n/a | 1 |
-| 深静脉血栓形成 | Complication | 0 | n/a | 9 |
-| 泌尿系感染 | Complication | 0 | n/a | 1 |
+| Epileptic seizure | Complication | 0 | n/a | 3 |
+| Hemorrhagic transformation | Complication | 0 | n/a | 1 |
 | Pulmonary embolism | Complication | 0 | n/a | 1 |
-| 出血性卒中 | Complication | 0 | n/a | 1 |
-| 心肌梗死 | Complication | 0 | n/a | 1 |
 | Subtypes of Ischemic Stroke Classification System | Classification of atherosclerotic cerebrovascular diseases | 0 | n/a | 1 |
 | Trial of ORG 10172 in acute stroke treatment | Classification of atherosclerotic cerebrovascular diseases | 0 | n/a | 3 |
+| 出血性卒中 | Complication | 0 | n/a | 1 |
+| 心肌梗死 | Complication | 0 | n/a | 1 |
+| 心脏骤停 | Complication | 0 | n/a | 3 |
+| 泌尿系感染 | Complication | 0 | n/a | 1 |
+| 消化道出血 | Complication | 0 | n/a | 1 |
+| 深静脉血栓形成 | Complication | 0 | n/a | 9 |
 | 缺血性卒中病因分类系统 | Classification of atherosclerotic cerebrovascular diseases | 0 | n/a | 3 |
-| Chinese Ischemic Stroke Subclassification | Classification of atherosclerotic cerebrovascular diseases | 0 | n/a | 1 |
+| 肺炎 | Complication | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 432
 
@@ -532,21 +532,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 3/38 (7.9%) before manual adjudication. Tiers: {'exact': 3, 'core': 0, 'fuzzy': 0, 'related': 1, 'none': 34}.
+Candidate coverage 3/55 (5.5%) before manual adjudication. Tiers: {'exact': 3, 'core': 0, 'fuzzy': 0, 'related': 1, 'none': 51}.
 Of the covered concepts, 2 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 1 | 7 | 14.3% |
+| cardiovascular | 1 | 10 | 10.0% |
 | coagulation | 0 | 1 | 0.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 1 | 1 | 100.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 1 | 2 | 50.0% |
+| metabolic | 0 | 3 | 0.0% |
+| neurological | 1 | 3 | 33.3% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 0 | 2 | 0.0% |
-| respiratory | 0 | 4 | 0.0% |
+| renal | 0 | 6 | 0.0% |
+| respiratory | 0 | 11 | 0.0% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -563,27 +563,44 @@ Of the covered concepts, 2 map to leaf classes and 0 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | exact | Glasgow Coma Scale | yes |
+| Delirium | none |  |  |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | none |  |  |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | none |  |  |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | none |  |  |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | related | Platelet activating factor | yes |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | exact | Serum bilirubin | yes |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | none |  |  |
-| Dopamine | none |  |  |
-| Dobutamine | none |  |  |
-| Epinephrine | none |  |  |
 | Norepinephrine | none |  |  |
+| Epinephrine | none |  |  |
+| Dopamine | none |  |  |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | exact | Glasgow Coma Scale | yes |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | exact | Serum bilirubin | yes |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | none |  |  |
 | Urine output | none |  |  |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | none |  |  |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | none |  |  |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | related | Platelet activating factor | yes |
 | qSOFA score | none |  |  |
 | Respiratory rate | none |  |  |
 | Altered mentation | none |  |  |

@@ -68,9 +68,9 @@ def test_materialise_rejects(tmp_path, files, msg):
 
 
 def test_zip_folder(tmp_path):
-    (tmp_path / "a.csv").write_text("x")
+    (tmp_path / "a.csv").write_text("x", encoding="utf-8")
     (tmp_path / "sub").mkdir()
-    (tmp_path / "sub" / "b.md").write_text("y")
+    (tmp_path / "sub" / "b.md").write_text("y", encoding="utf-8")
     names = zipfile.ZipFile(io.BytesIO(zip_folder(tmp_path))).namelist()
     assert sorted(names) == ["a.csv", "sub/b.md"]
 
@@ -121,19 +121,57 @@ def test_app_shows_results(monkeypatch, tmp_path):
     assert len(at.expander) == 3  # one per reference list
 
 
+def _dialog_text(at) -> str:
+    """Text of every alert on the page, pop-ups included."""
+    return " ".join(str(e.value) for kind in ("success", "warning", "error") for e in getattr(at, kind))
+
+
 def test_app_reports_missing_input(monkeypatch):
     monkeypatch.setenv("ONTOFIT_REFS", str(ROOT / "refs"))
     at = st_testing.AppTest.from_file(APP, default_timeout=60).run()
     at.sidebar.button[0].click().run()
-    assert any("Upload an ontology" in e.value for e in at.sidebar.warning)
+    assert not at.exception
+    assert "Upload an OWL file" in _dialog_text(at)
 
+
+def test_app_unknown_acronym_suggests(monkeypatch):
+    from ontofit import loaders
+
+    def missing(acronym, dest):
+        raise loaders.UnknownOntology(acronym)
+
+    monkeypatch.setenv("ONTOFIT_REFS", str(ROOT / "refs"))
+    monkeypatch.setattr(loaders, "fetch_kgx", missing)
+    monkeypatch.setattr(loaders, "suggest_acronyms", lambda q, cache=None, k=3: [("SEPON", "Sepsis Ontology")])
+    at = st_testing.AppTest.from_file(APP, default_timeout=60).run()
+    at.sidebar.radio[0].set_value("BioPortal acronym").run()
+    at.sidebar.text_input[0].set_value("SEPSIS").run()
+    at.sidebar.button[0].click().run()
+    assert not at.exception
+    assert "SEPSIS" in _dialog_text(at)
+    use = [b for b in at.button if b.label.startswith("SEPON")]
+    assert use
+    use[0].click().run()
+    assert at.sidebar.text_input[0].value == "SEPON"
+
+
+def test_app_success_popup(monkeypatch):
+    monkeypatch.setenv("ONTOFIT_REFS", str(ROOT / "refs"))
+    from ontofit import loaders
+    monkeypatch.setattr(loaders, "fetch_kgx", lambda acronym, dest: FIX / "toy")
+    at = st_testing.AppTest.from_file(APP, default_timeout=60).run()
+    at.sidebar.radio[0].set_value("BioPortal acronym").run()
+    at.sidebar.text_input[0].set_value("toy").run()
+    at.sidebar.button[0].click().run()
+    assert not at.exception
+    assert "was audited" in _dialog_text(at)
 
 
 def test_theme_matches_config_toml():
     tomllib = pytest.importorskip("tomllib")  # Python 3.11+
     from ontofit.cli import THEME
 
-    cfg = tomllib.loads((ROOT / ".streamlit" / "config.toml").read_text())["theme"]
+    cfg = tomllib.loads((ROOT / ".streamlit" / "config.toml").read_text(encoding="utf-8"))["theme"]
     flat = {k: v for k, v in cfg.items() if k != "sidebar"}
     flat.update({f"sidebar.{k}": v for k, v in cfg["sidebar"].items()})
     assert flat == THEME
@@ -141,5 +179,48 @@ def test_theme_matches_config_toml():
 
 def test_logo_files_exist():
     assets = ROOT / "src" / "ontofit" / "assets"
-    assert (assets / "logo.svg").read_text().startswith("<svg")
-    assert (assets / "icon.svg").read_text().startswith("<svg")
+    assert (assets / "logo.svg").read_text(encoding="utf-8").startswith("<svg")
+    assert (assets / "icon.svg").read_text(encoding="utf-8").startswith("<svg")
+
+
+def test_suggest_acronyms(monkeypatch):
+    from ontofit import loaders
+
+    entries = [{"id": "SEPON", "name": "Sepsis Ontology"}, {"id": "HFO", "name": "Heart Failure Ontology"},
+               {"id": "SEPIO", "name": "Scientific Evidence and Provenance Information Ontology"}]
+    monkeypatch.setattr(loaders, "_stats_entries", lambda cache=None: entries)
+    assert loaders.suggest_acronyms("SEPSIS")[0][0] == "SEPON"
+    assert loaders.suggest_acronyms("HF0")[0][0] == "HFO"
+    assert loaders.suggest_acronyms("zzzz") == []
+
+
+def test_unknown_acronym_message_is_friendly():
+    from ontofit.loaders import UnknownOntology
+
+    e = UnknownOntology("SEPSIS", [("SEPON", "Sepsis Ontology")])
+    assert str(e).startswith("'SEPSIS' is not") and "Did you mean: SEPON (Sepsis Ontology)?" in str(e)
+
+
+def test_every_text_file_access_names_utf8():
+    """Windows defaults to a legacy code page (cp1252), which cannot write characters such
+    as the full-width colon found in some ontologies. Every text read/write must say utf-8."""
+    import re
+
+    bad = []
+    for path in list((ROOT / "src").rglob("*.py")) + list((ROOT / "scripts").glob("*.py")):
+        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if re.search(r"\b(read_text|write_text)\(|(?<![.\w])open\(", line) and "encoding=" not in line:
+                bad.append(f"{path.name}:{n}: {line.strip()}")
+    assert not bad, bad
+
+
+def test_report_with_non_latin_labels_round_trips(tmp_path):
+    from ontofit.cli import run_audit
+
+    kgx = tmp_path / "wide"
+    kgx.mkdir()
+    for f in (FIX / "toy").glob("*.tsv"):
+        text = f.read_text(encoding="utf-8").replace("Septic Shock", "Septic Shock\uff1a severe")
+        (kgx / f.name.replace("toy", "wide")).write_text(text, encoding="utf-8")
+    run_audit(str(kgx), [], tmp_path / "out", cache=tmp_path)
+    assert "\uff1a" in (tmp_path / "out" / "report.md").read_text(encoding="utf-8")

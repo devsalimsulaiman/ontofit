@@ -1,6 +1,6 @@
 id,label,root,descendants,leaf_share,max_depth
 BFO:0000002,continuant,entity,497,0.656,16
 BFO:0000003,occurrent,entity,220,0.736,11
-BFO:0000070,specifically depends on at all times,specifically depends on at some time,0,,1
 BFO:0000172,has member part at all times,has proper continuant part at all times,0,,1
 BFO:0000173,member part of at all times,proper part of continuant at all times,0,,1
+BFO:0000070,specifically depends on at all times,specifically depends on at some time,0,,1

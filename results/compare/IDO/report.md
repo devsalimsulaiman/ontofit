@@ -77,23 +77,23 @@ Namespaces of classes:
 | continuant | entity | 210 | 69.0% | 8 |
 | occurrent | entity | 87 | 67.8% | 7 |
 | resistance to pathogen | protective resistance | 6 | 83.3% | 3 |
+| collective resistance disposition | collective disposition | 1 | 100.0% | 2 |
 | exotoxin disposition | toxin disposition | 1 | 100.0% | 2 |
 | resistance to drug | protective resistance | 1 | 100.0% | 2 |
-| collective resistance disposition | collective disposition | 1 | 100.0% | 2 |
 | case isolation control strategy | infectious disease control strategy | 0 | n/a | 1 |
-| vector control strategy | infectious disease control strategy | 0 | n/a | 1 |
+| collective pathogenic disposition | collective disposition | 0 | n/a | 1 |
+| contact tracing | infectious disease control strategy | 0 | n/a | 1 |
+| cytotoxin disposition | toxin disposition | 0 | n/a | 1 |
+| dead-end host role | symbiont host role | 0 | n/a | 1 |
+| definitive host role | symbiont host role | 0 | n/a | 1 |
+| endotoxin disposition | toxin disposition | 0 | n/a | 1 |
+| has member | has part | 0 | n/a | 1 |
+| intermediate host role | symbiont host role | 0 | n/a | 1 |
+| neurotoxin disposition | toxin disposition | 0 | n/a | 1 |
 | place closure control strategy | infectious disease control strategy | 0 | n/a | 1 |
 | quarantine control strategy | infectious disease control strategy | 0 | n/a | 1 |
-| contact tracing | infectious disease control strategy | 0 | n/a | 1 |
-| dead-end host role | symbiont host role | 0 | n/a | 1 |
-| intermediate host role | symbiont host role | 0 | n/a | 1 |
-| definitive host role | symbiont host role | 0 | n/a | 1 |
-| neurotoxin disposition | toxin disposition | 0 | n/a | 1 |
-| endotoxin disposition | toxin disposition | 0 | n/a | 1 |
-| cytotoxin disposition | toxin disposition | 0 | n/a | 1 |
-| collective pathogenic disposition | collective disposition | 0 | n/a | 1 |
-| has member | has part | 0 | n/a | 1 |
 | results in formation of | results in | 0 | n/a | 1 |
+| vector control strategy | infectious disease control strategy | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 15
 
@@ -124,21 +124,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 0/38 (0.0%) before manual adjudication. Tiers: {'exact': 0, 'core': 0, 'fuzzy': 0, 'related': 1, 'none': 37}.
+Candidate coverage 0/55 (0.0%) before manual adjudication. Tiers: {'exact': 0, 'core': 0, 'fuzzy': 0, 'related': 1, 'none': 54}.
 Of the covered concepts, 0 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 0 | 7 | 0.0% |
+| cardiovascular | 0 | 10 | 0.0% |
 | coagulation | 0 | 1 | 0.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 0 | 1 | 0.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 0 | 2 | 0.0% |
+| metabolic | 0 | 3 | 0.0% |
+| neurological | 0 | 3 | 0.0% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 0 | 2 | 0.0% |
-| respiratory | 0 | 4 | 0.0% |
+| renal | 0 | 6 | 0.0% |
+| respiratory | 0 | 11 | 0.0% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -155,27 +155,44 @@ Of the covered concepts, 0 map to leaf classes and 0 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | none |  |  |
+| Delirium | none |  |  |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | none |  |  |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | none |  |  |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | none |  |  |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | none |  |  |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | none |  |  |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | none |  |  |
-| Dopamine | none |  |  |
-| Dobutamine | none |  |  |
-| Epinephrine | none |  |  |
 | Norepinephrine | none |  |  |
+| Epinephrine | none |  |  |
+| Dopamine | none |  |  |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | none |  |  |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | none |  |  |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | none |  |  |
 | Urine output | none |  |  |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | none |  |  |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | none |  |  |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | none |  |  |
 | qSOFA score | none |  |  |
 | Respiratory rate | none |  |  |
 | Altered mentation | none |  |  |

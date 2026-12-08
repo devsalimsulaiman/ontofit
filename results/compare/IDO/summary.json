@@ -1,6 +1,6 @@
 {
   "ontology": "IDO",
-  "source": "KGX:/tmp/kgcache/kgx/IDO",
+  "source": "KGX:.cache/kgx/IDO",
   "structure": {
     "classes": 420,
     "deprecated": 0,
@@ -222,6 +222,14 @@
         "max_depth": 3
       },
       {
+        "id": "IDO:0000588",
+        "label": "collective resistance disposition",
+        "root": "collective disposition",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
         "id": "IDO:0000427",
         "label": "exotoxin disposition",
         "root": "toxin disposition",
@@ -238,14 +246,6 @@
         "max_depth": 2
       },
       {
-        "id": "IDO:0000588",
-        "label": "collective resistance disposition",
-        "root": "collective disposition",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
         "id": "OBO:APOLLO_SV_00000230",
         "label": "case isolation control strategy",
         "root": "infectious disease control strategy",
@@ -254,9 +254,73 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:APOLLO_SV_00000308",
-        "label": "vector control strategy",
+        "id": "IDO:0000585",
+        "label": "collective pathogenic disposition",
+        "root": "collective disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000550",
+        "label": "contact tracing",
         "root": "infectious disease control strategy",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0001163",
+        "label": "cytotoxin disposition",
+        "root": "toxin disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000412",
+        "label": "dead-end host role",
+        "root": "symbiont host role",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000409",
+        "label": "definitive host role",
+        "root": "symbiont host role",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0001165",
+        "label": "endotoxin disposition",
+        "root": "toxin disposition",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002351",
+        "label": "has member",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0000410",
+        "label": "intermediate host role",
+        "root": "symbiont host role",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "IDO:0001164",
+        "label": "neurotoxin disposition",
+        "root": "toxin disposition",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -278,81 +342,17 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:APOLLO_SV_00000550",
-        "label": "contact tracing",
-        "root": "infectious disease control strategy",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0000412",
-        "label": "dead-end host role",
-        "root": "symbiont host role",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0000410",
-        "label": "intermediate host role",
-        "root": "symbiont host role",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0000409",
-        "label": "definitive host role",
-        "root": "symbiont host role",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0001164",
-        "label": "neurotoxin disposition",
-        "root": "toxin disposition",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0001165",
-        "label": "endotoxin disposition",
-        "root": "toxin disposition",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0001163",
-        "label": "cytotoxin disposition",
-        "root": "toxin disposition",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "IDO:0000585",
-        "label": "collective pathogenic disposition",
-        "root": "collective disposition",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "RO:0002351",
-        "label": "has member",
-        "root": "has part",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
         "id": "RO:0002297",
         "label": "results in formation of",
         "root": "results in",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:APOLLO_SV_00000308",
+        "label": "vector control strategy",
+        "root": "infectious disease control strategy",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -539,13 +539,13 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
         "exact": 0,
         "core": 0,
         "fuzzy": 0,
         "related": 1,
-        "none": 37
+        "none": 54
       },
       "covered": 0,
       "coverage": 0.0,
@@ -554,7 +554,7 @@
       "by_category": {
         "cardiovascular": {
           "covered": 0,
-          "total": 7,
+          "total": 10,
           "coverage": 0.0
         },
         "coagulation": {
@@ -579,12 +579,12 @@
         },
         "metabolic": {
           "covered": 0,
-          "total": 1,
+          "total": 3,
           "coverage": 0.0
         },
         "neurological": {
           "covered": 0,
-          "total": 2,
+          "total": 3,
           "coverage": 0.0
         },
         "organ dysfunction": {
@@ -594,12 +594,12 @@
         },
         "renal": {
           "covered": 0,
-          "total": 2,
+          "total": 6,
           "coverage": 0.0
         },
         "respiratory": {
           "covered": 0,
-          "total": 4,
+          "total": 11,
           "coverage": 0.0
         },
         "score": {

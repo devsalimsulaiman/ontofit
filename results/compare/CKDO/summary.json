@@ -1,6 +1,6 @@
 {
   "ontology": "CKDO",
-  "source": "KGX:/tmp/kgcache/kgx/CKDO",
+  "source": "KGX:.cache/kgx/CKDO",
   "structure": {
     "classes": 280,
     "deprecated": 0,
@@ -145,17 +145,17 @@
         "max_depth": 2
       },
       {
-        "id": "http://clininf.eu/ckdo#Renal_transplant_procedure",
-        "label": "http://clininf.eu/ckdo#Renal_transplant_procedure",
-        "root": "http://clininf.eu/ckdo#Procedures",
+        "id": "http://clininf.eu/ckdo#Phosphate_binders",
+        "label": "http://clininf.eu/ckdo#Phosphate_binders",
+        "root": "http://clininf.eu/ckdo#Medication",
         "descendants": 5,
         "leaf_share": 1.0,
         "max_depth": 2
       },
       {
-        "id": "http://clininf.eu/ckdo#Phosphate_binders",
-        "label": "http://clininf.eu/ckdo#Phosphate_binders",
-        "root": "http://clininf.eu/ckdo#Medication",
+        "id": "http://clininf.eu/ckdo#Renal_transplant_procedure",
+        "label": "http://clininf.eu/ckdo#Renal_transplant_procedure",
+        "root": "http://clininf.eu/ckdo#Procedures",
         "descendants": 5,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -169,17 +169,17 @@
         "max_depth": 2
       },
       {
-        "id": "http://clininf.eu/ckdo#Renal_transplantation",
-        "label": "http://clininf.eu/ckdo#Renal_transplantation",
-        "root": "http://clininf.eu/ckdo#Procedures",
+        "id": "http://clininf.eu/ckdo#Imaging",
+        "label": "http://clininf.eu/ckdo#Imaging",
+        "root": "http://clininf.eu/ckdo#Investigations",
         "descendants": 3,
         "leaf_share": 1.0,
         "max_depth": 2
       },
       {
-        "id": "http://clininf.eu/ckdo#Imaging",
-        "label": "http://clininf.eu/ckdo#Imaging",
-        "root": "http://clininf.eu/ckdo#Investigations",
+        "id": "http://clininf.eu/ckdo#Renal_transplantation",
+        "label": "http://clininf.eu/ckdo#Renal_transplantation",
+        "root": "http://clininf.eu/ckdo#Procedures",
         "descendants": 3,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -193,22 +193,6 @@
         "max_depth": 2
       },
       {
-        "id": "http://clininf.eu/ckdo#Renal_biopsy",
-        "label": "http://clininf.eu/ckdo#Renal_biopsy",
-        "root": "http://clininf.eu/ckdo#Investigations",
-        "descendants": 2,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
-        "id": "http://clininf.eu/ckdo#Urinalysis",
-        "label": "http://clininf.eu/ckdo#Urinalysis",
-        "root": "http://clininf.eu/ckdo#Investigations",
-        "descendants": 2,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
         "id": "http://clininf.eu/ckdo#RRT_preparation",
         "label": "http://clininf.eu/ckdo#RRT_preparation",
         "root": "http://clininf.eu/ckdo#Process_of_care",
@@ -217,9 +201,25 @@
         "max_depth": 2
       },
       {
+        "id": "http://clininf.eu/ckdo#Renal_biopsy",
+        "label": "http://clininf.eu/ckdo#Renal_biopsy",
+        "root": "http://clininf.eu/ckdo#Investigations",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
         "id": "http://clininf.eu/ckdo#Specialist_care",
         "label": "http://clininf.eu/ckdo#Specialist_care",
         "root": "http://clininf.eu/ckdo#Process_of_care",
+        "descendants": 2,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Urinalysis",
+        "label": "http://clininf.eu/ckdo#Urinalysis",
+        "root": "http://clininf.eu/ckdo#Investigations",
         "descendants": 2,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -241,40 +241,16 @@
         "max_depth": 2
       },
       {
-        "id": "http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ",
-        "label": "http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ",
-        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://clininf.eu/ckdo#Renal_transplant_graft_in_situ",
-        "label": "http://clininf.eu/ckdo#Renal_transplant_graft_in_situ",
-        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ",
-        "label": "http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ",
-        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "http://clininf.eu/ckdo#Persistant_proteinuria",
-        "label": "http://clininf.eu/ckdo#Persistant_proteinuria",
-        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
         "id": "http://clininf.eu/ckdo#Dialysis_fistula_or_graft_in_situ",
         "label": "http://clininf.eu/ckdo#Dialysis_fistula_or_graft_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ",
+        "label": "http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ",
         "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
         "descendants": 0,
         "leaf_share": null,
@@ -305,8 +281,32 @@
         "max_depth": 1
       },
       {
-        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
-        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
+        "id": "http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ",
+        "label": "http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Persistant_proteinuria",
+        "label": "http://clininf.eu/ckdo#Persistant_proteinuria",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://clininf.eu/ckdo#Renal_transplant_graft_in_situ",
+        "label": "http://clininf.eu/ckdo#Renal_transplant_graft_in_situ",
+        "root": "http://clininf.eu/ckdo#Clinical_examination_findings",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
         "root": "http://clininf.eu/ckdo#Medication",
         "descendants": 0,
         "leaf_share": null,
@@ -321,8 +321,8 @@
         "max_depth": 1
       },
       {
-        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
-        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol",
+        "id": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
+        "label": "http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate",
         "root": "http://clininf.eu/ckdo#Medication",
         "descendants": 0,
         "leaf_share": null,
@@ -579,13 +579,13 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
         "exact": 0,
         "core": 0,
         "fuzzy": 0,
         "related": 0,
-        "none": 38
+        "none": 55
       },
       "covered": 0,
       "coverage": 0.0,
@@ -594,7 +594,7 @@
       "by_category": {
         "cardiovascular": {
           "covered": 0,
-          "total": 7,
+          "total": 10,
           "coverage": 0.0
         },
         "coagulation": {
@@ -619,12 +619,12 @@
         },
         "metabolic": {
           "covered": 0,
-          "total": 1,
+          "total": 3,
           "coverage": 0.0
         },
         "neurological": {
           "covered": 0,
-          "total": 2,
+          "total": 3,
           "coverage": 0.0
         },
         "organ dysfunction": {
@@ -634,12 +634,12 @@
         },
         "renal": {
           "covered": 0,
-          "total": 2,
+          "total": 6,
           "coverage": 0.0
         },
         "respiratory": {
           "covered": 0,
-          "total": 4,
+          "total": 11,
           "coverage": 0.0
         },
         "score": {

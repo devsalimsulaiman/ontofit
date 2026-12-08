@@ -47,1210 +47,1210 @@ Namespaces of classes:
 | Hypoxemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 16 | 62.5% | 7 |
 | Antineoplastic Agents | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 14 | 78.6% | 4 |
 | Pain | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 12 | 75.0% | 6 |
-| Shock | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 11 | 45.5% | 6 |
 | Heart valve disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 11 | 81.8% | 5 |
+| Shock | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 11 | 45.5% | 6 |
+| Adrenergic beta-Antagonists | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 10 | 70.0% | 5 |
 | Fluid overload | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 10 | 60.0% | 5 |
 | Swelling | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 10 | 50.0% | 5 |
-| hypertension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 10 | 70.0% | 3 |
-| Adrenergic beta-Antagonists | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 10 | 70.0% | 5 |
 | hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 10 | 70.0% | 3 |
+| hypertension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 10 | 70.0% | 3 |
 | hypertension | http://bmi.utah.edu/ontologies/hfontology/Treatment | 10 | 70.0% | 3 |
-| Electrocardiography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 9 | 55.6% | 4 |
-| Blood Tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 9 | 55.6% | 4 |
-| Infectious Diseases | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 9 | 44.4% | 6 |
 | Anticoagulants | http://bmi.utah.edu/ontologies/hfontology/Treatment | 9 | 66.7% | 4 |
-| Echocardiography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 8 | 87.5% | 3 |
+| Blood Tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 9 | 55.6% | 4 |
+| Electrocardiography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 9 | 55.6% | 4 |
+| Infectious Diseases | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 9 | 44.4% | 6 |
 | Dyspnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 8 | 75.0% | 3 |
-| Ventricular Function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 7 | 57.1% | 4 |
-| Cardiac Catheterization Procedures | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 7 | 85.7% | 3 |
-| angiogram | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 7 | 42.9% | 4 |
-| Arteriosclerosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 7 | 71.4% | 7 |
+| Echocardiography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 8 | 87.5% | 3 |
 | Anti-Inflammatory Agents | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 7 | 57.1% | 4 |
+| Arteriosclerosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 7 | 71.4% | 7 |
+| Cardiac Catheterization Procedures | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 7 | 85.7% | 3 |
 | Cardiac Catheterization Procedures | http://bmi.utah.edu/ontologies/hfontology/Treatment | 7 | 85.7% | 3 |
-| tachyarrhythmia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 6 | 66.7% | 6 |
-| Renal Insufficiency | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 6 | 66.7% | 4 |
-| Renal Insufficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 6 | 66.7% | 4 |
+| Ventricular Function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 7 | 57.1% | 4 |
+| angiogram | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 7 | 42.9% | 4 |
 | Calcium Channel Blockers | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 6 | 83.3% | 5 |
+| Renal Insufficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 6 | 66.7% | 4 |
+| Renal Insufficiency | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 6 | 66.7% | 4 |
 | collagen vascular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 6 | 66.7% | 4 |
-| X-Ray Computed Tomography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 60.0% | 3 |
-| Magnetic Resonance Imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 80.0% | 3 |
-| Cardiomegaly | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 60.0% | 6 |
-| Electrolytes abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 100.0% | 2 |
-| Cardiomegaly | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 5 | 60.0% | 6 |
-| Anthracyclines | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 5 | 60.0% | 4 |
-| Chronic myocardial ischemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 5 | 80.0% | 7 |
-| Phosphodiesterase Inhibitors | http://bmi.utah.edu/ontologies/hfontology/Treatment | 5 | 80.0% | 3 |
+| tachyarrhythmia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 6 | 66.7% | 6 |
 | Angiotensin Receptor Antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 5 | 80.0% | 3 |
-| Congenital heart disease | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 75.0% | 4 |
-| Cardiac ventriculography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 75.0% | 4 |
-| Intraventricular conduction defect | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 50.0% | 8 |
-| Kidney Function Tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 100.0% | 2 |
+| Anthracyclines | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 5 | 60.0% | 4 |
+| Cardiomegaly | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 60.0% | 6 |
+| Cardiomegaly | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 5 | 60.0% | 6 |
+| Chronic myocardial ischemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 5 | 80.0% | 7 |
+| Electrolytes abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 100.0% | 2 |
+| Magnetic Resonance Imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 80.0% | 3 |
+| Phosphodiesterase Inhibitors | http://bmi.utah.edu/ontologies/hfontology/Treatment | 5 | 80.0% | 3 |
+| X-Ray Computed Tomography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 5 | 60.0% | 3 |
 | Added heart sounds | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 4 | 50.0% | 4 |
-| Sleep disturbances | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 4 | 75.0% | 3 |
-| Left ventricular failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 4 | 50.0% | 4 |
+| Cardiac ventriculography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 75.0% | 4 |
 | Congenital heart disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 4 | 75.0% | 4 |
-| Thyroid Diseases | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 4 | 50.0% | 4 |
-| Operative Surgical Procedures | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 50.0% | 4 |
-| Mineralocorticoid Receptor Antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 50.0% | 6 |
+| Congenital heart disease | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 75.0% | 4 |
 | Digitalis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 75.0% | 3 |
-| Revascularization - action | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 75.0% | 3 |
+| Intraventricular conduction defect | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 50.0% | 8 |
 | Isosorbide Dinitrate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 75.0% | 6 |
+| Kidney Function Tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 4 | 100.0% | 2 |
+| Left ventricular failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 4 | 50.0% | 4 |
+| Mineralocorticoid Receptor Antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 50.0% | 6 |
+| Operative Surgical Procedures | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 50.0% | 4 |
 | Repair of heart valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 50.0% | 3 |
+| Revascularization - action | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 75.0% | 3 |
+| Sleep disturbances | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 4 | 75.0% | 3 |
+| Thyroid Diseases | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 4 | 50.0% | 4 |
 | heart valve replacement | http://bmi.utah.edu/ontologies/hfontology/Treatment | 4 | 100.0% | 2 |
-| Cardiovascular monitoring | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 100.0% | 2 |
-| Disorder of pericardium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 3 |
-| Pulmonary Edema | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 4 |
-| Biopsy of heart | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 3 |
-| vital signs | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 3 |
-| Liver Function Tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 100.0% | 2 |
-| Hypotension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 4 |
-| vital signs | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 3 | 66.7% | 3 |
-| Pulmonary Edema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 3 | 66.7% | 4 |
-| Lipid Metabolism Disorders | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 33.3% | 4 |
-| Respiratory Infections | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
 | Abnormal renal function | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 100.0% | 3 |
-| Renal vascular disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
-| Ventricular Septal Defects | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 100.0% | 2 |
-| Monoclonal Antibodies | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
-| Steroids | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
-| Sleep Disorders | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
 | Antilipemic agent | http://bmi.utah.edu/ontologies/hfontology/Treatment | 3 | 66.7% | 3 |
+| Biopsy of heart | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 3 |
 | Cardiac implant device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 3 | 66.7% | 3 |
+| Cardiovascular monitoring | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 100.0% | 2 |
 | Dihydropyridine Calcium Channel Blocker | http://bmi.utah.edu/ontologies/hfontology/Treatment | 3 | 100.0% | 5 |
+| Disorder of pericardium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 3 |
+| Hypotension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 4 |
 | Implantation of ventricular assist device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 3 | 100.0% | 2 |
 | Inotropic agent | http://bmi.utah.edu/ontologies/hfontology/Treatment | 3 | 100.0% | 3 |
-| Valvular regurgitation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 50.0% | 4 |
-| Brain natriuretic peptide measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 2 |
-| Stroke Volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 4 |
-| Blood glucose measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 2 |
-| Oxygen saturation measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 2 |
-| Breath Holding | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 50.0% | 3 |
-| New York Heart Classification finding | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 100.0% | 2 |
-| Elevated blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 100.0% | 2 |
-| Oxygen saturation measurement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 100.0% | 2 |
-| Depressive disorder | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 50.0% | 3 |
-| Left Ventricular Hypertrophy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 6 |
-| Pulmonary vascular disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
-| Diabetes Mellitus | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 100.0% | 2 |
-| chronic kidney diseases | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 4 |
-| Tachycardia, Ventricular | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 100.0% | 6 |
-| Iron Overload | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
-| Hypertrophy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
-| Cor pulmonale | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
-| Tumor Necrosis Factor (TNF) Inhibitors | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 100.0% | 3 |
-| Trypanosomiasis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
-| Substance Abuse | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
-| Depressive disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Lipid Metabolism Disorders | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 33.3% | 4 |
+| Liver Function Tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 100.0% | 2 |
+| Monoclonal Antibodies | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
+| Pulmonary Edema | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 4 |
+| Pulmonary Edema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 3 | 66.7% | 4 |
+| Renal vascular disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
+| Respiratory Infections | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
+| Sleep Disorders | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
+| Steroids | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 66.7% | 3 |
+| Ventricular Septal Defects | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 3 | 100.0% | 2 |
+| vital signs | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 3 | 66.7% | 3 |
+| vital signs | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 3 | 66.7% | 3 |
 | Antiplatelet Agents | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 100.0% | 2 |
-| FISH OIL | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 50.0% | 3 |
 | Arginine vasopressin antagonist | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 100.0% | 3 |
-| Polyunsaturated Fatty Acids | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 50.0% | 3 |
-| mTOR Inhibitor | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 100.0% | 2 |
+| Blood glucose measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 2 |
+| Brain natriuretic peptide measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 2 |
+| Breath Holding | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 50.0% | 3 |
+| Cor pulmonale | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Depressive disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Depressive disorder | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 50.0% | 3 |
+| Diabetes Mellitus | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 100.0% | 2 |
+| Elevated blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 100.0% | 2 |
+| FISH OIL | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 50.0% | 3 |
+| Hypertrophy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Iron Overload | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Left Ventricular Hypertrophy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 6 |
+| New York Heart Classification finding | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 100.0% | 2 |
 | Opiates | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 50.0% | 3 |
-| Pulmonary Artery Wedge Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Ventricular Dysfunction, Left | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 4 |
-| Pulmonary Hypertension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 3 |
-| Urinalysis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Glucohemoglobin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 4 |
-| echocardiography: chamber volume of left ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Heart valve stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Acidosis, Respiratory | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Perfusion Imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Body Weight | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Cardiac ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 3 |
-| Low density lipoprotein cholesterol measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Left ventricular pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Uric acid measurement (procedure) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Blood pressure determination | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Monitoring of cardiac output/cardiac index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Pulmonary function tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Proteinuria | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Pulmonary artery pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Glucose measurement, fasting | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Bilirubin Measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Cardiac rhythm type | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 3 |
-| Pleural effusion disorder | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Q wave - finding | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 4 |
-| Anemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Troponin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
-| Blood pressure determination | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Cyanosis | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Oxygen saturation measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 2 |
+| Oxygen saturation measurement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 2 | 100.0% | 2 |
+| Polyunsaturated Fatty Acids | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 50.0% | 3 |
+| Pulmonary vascular disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Stroke Volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 100.0% | 4 |
+| Substance Abuse | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Tachycardia, Ventricular | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 100.0% | 6 |
+| Trypanosomiasis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 3 |
+| Tumor Necrosis Factor (TNF) Inhibitors | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 100.0% | 3 |
+| Valvular regurgitation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 2 | 50.0% | 4 |
+| chronic kidney diseases | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 2 | 50.0% | 4 |
+| mTOR Inhibitor | http://bmi.utah.edu/ontologies/hfontology/Treatment | 2 | 100.0% | 2 |
 | Abdomen distended | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Heart murmur | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Apex beat displaced | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Cachexia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Pleural effusion disorder | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Fatigue | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Body Weight | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Syncope | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 4 |
-| Coughing | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Confusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Systolic Murmurs | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
-| Endocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Antidepressants, Tricyclic | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Chronic Obstructive Airway Disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Ventricular Dysfunction, Left | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 4 |
-| Muscular Dystrophy, Duchenne | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 5 |
-| acute myocardial infarction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 7 |
-| Insulin Resistance | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Carbamazepine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Acromegaly | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Adrenergic beta-Agonists | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Sarcoidosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Acute myocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 6 |
-| Androgens | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Family history | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Anomalous origin of coronary artery | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Blacks | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Storage disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| peripheral vascular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 7 |
-| Thiamine Deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Anemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Anticoagulant prophylaxis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Cyclooxygenase 2 Inhibitors | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 4 |
-| Pulmonary Embolism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Thiazolidinediones | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
-| Vitamins | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Resection of left ventricle of heart | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Heart Transplantation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 4 |
-| Cardiac pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Ultrafiltration | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Arginine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 3 |
-| Renal Replacement Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Defibrillation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Atrioseptoplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| terminal patient care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Adrenal Cortex Hormones | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 3 |
-| Selective factor Xa inhibitor | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Pericardiocentesis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Self-Management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Intubation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Cardiac Resynchronization Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Palliative Care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| metoprolol succinate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 5 |
-| Non-Invasive Ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Epinephrine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 4 |
-| Sirolimus | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Positive End-Expiratory Pressure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Cardiac support procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Natriuretic Peptides | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 3 |
-| Family Planning | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Angioplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Oral hypoglycemic | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Radionuclide Ventriculography | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 4 |
-| Antidepressive Agents | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
 | Ablation of atrioventricular node | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| nutritional supplements | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Acidosis, Respiratory | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Acromegaly | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Acute myocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 6 |
+| Adrenal Cortex Hormones | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 3 |
+| Adrenergic beta-Agonists | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Androgens | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Anemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Anemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Angioplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Anomalous origin of coronary artery | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Anticoagulant prophylaxis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
 | Anticoagulant prophylaxis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
-| Dilation of left atrial chamber | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| increased peak doppler peak e | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| chamber sizes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Heart sounds abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| viable lv myocardium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Contraction alkalosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Coronary artery calcification | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Continuous wave ultrasonic Doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulmonary Vascular Resistance | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Glomerular filtration rate decreased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| e' | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mitral valve inflow pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| elevated plasma natriuretic peptide concentration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| doppler systolic and diastolic indices | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| myocardial mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| e/ea | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| T' wave amplitude.lead V1:Elpot:Pt:Heart:Qn:EKG | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| e/a ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Echocardiography, Stress, Dobutamine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulse oximeter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: diastolic regurgitant velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiovascular stress test using treadmill | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Nuclear Stress Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Potassium:SCnc:Pt:Ser/Plas:Qn | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| st2 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Decreased cardiac ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hemosiderin-laden macrophage | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Myocardial imaging for infarct, planar technique | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Urine volume finding | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular filling pressure increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mitral inflow pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Measurement of gas exchange | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Magnetic resonance imaging of heart for assessment of myocardial viability | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
-| 3-Iodobenzylguanidine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| serum biomarkers | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hemodynamic resistance:Resistance:Point in time:Systemic vasculature:Quantitative | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulse Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| ECG: atrial fibrillation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Electrocardiogram: P-R interval | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| biatrial enlargement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Right ventricular systolic pressure level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Electrocardiogram P wave biphasic | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| abnormal myocardial texture | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| electrocardiogram: axis QRST angle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| adiponectin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pharmacologic and exercise stress test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| QRS complex duration (observable entity) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ammonia N-13 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| orthostatic testing | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pulmonary vein flows | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| valvular gradients | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Body Surface Area | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| valve function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| C-reactive protein | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Fluid intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| technetium tc 99 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| systolic lv function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hemoglobin low | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left atrial pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Electrocardiogram: left ventricle hypertrophy (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| CHEST XRAY PULMONARY VASCULAR REDISTRIBUTION | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Sodium electrolyte | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mitral inflow e/a ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Fasting lipid profile | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Argipressin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
-| Right atrial pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| thyroid-stimulating hormone measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| N-terminal pro-B-type natriuretic peptide | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| sparkling pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Aldosterone measurement, serum | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Continuous Sphygmomanometers | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| valvular structure and function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| HYPONATREMIA EUVOLEMIC | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Valvular function features | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| overnight sleep study | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum cystatin C measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| modified simpson's rule | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ambulatory continuous electrocardiography [ECG] | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Vital capacity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Nonspecific Intraventricular Conduction Delay | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Polysomnography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pulse-wave and tissue doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular wall thickness | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| delayed enhancement from t1-weighted images | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular dyssynchrony | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Arterial Lines | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Galectin 3 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiac biomarkers | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Low QRS voltages | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| fasting lipid panel | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Eicosapentaenoic Acid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
-| left main coronary artery stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| prominent upper lobe vasculature | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Doppler continuous wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| WATER, O-15, | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| noninvasive cardiac imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| early diastolic myocardial velocities (e') | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Genetic screening method | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| flow redistribution | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Total Peripheral Resistance | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Prothrombin time increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Myocardial perfusion stress imaging using technetium 99m metaiodobenzylguanidine tetrofosmin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| nuclear imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Intracardiac pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| alpha-Atrial Natriuretic Peptide | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Triglycerides | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Aspartate Transaminase | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| 99mtc-dpd scan | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| DIGOXIN LEVEL ELEVATED | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: valvular mitral stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| P wave duration (observable entity) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| qrs non-dipolar voltage | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| apical biplane method of discs | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| e/e' ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| cardiac electrophysiology | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiopulmonary Exercise Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| change in diameter on inspiration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| cardiac evaluation of right heart pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Intravascular US scan | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| cardiac chamber size and function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mitral annular velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Proximal Left Anterior Descending Coronary Artery Stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum fasting glucose measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulse rhythm | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Plasma Uric Acid Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| E wave.max/A wave.max:VelRto:Pt:Mitral valve:Qn:US.doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiovascular stress test using bicycle ergometer | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Fatty acids.omega 3:SCnc:Pt:Ser/Plas:Qn | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv diastolic function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mitral inflow during valsalva manoeuvre | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv sphericity index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Carnitine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv wall motion score index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| docosahexaenoic acid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| av plane systolic excursion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Platelet Count measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Transaminase raised | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular dilatation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| midregional fragment of proadrenomedullin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Monitor fluid intake and output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Differential white blood cell count procedure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: internal diameter of inferior vena cava | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| thallium activity score | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| C-reactive protein measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left Atrium Dimension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Sustained ventricular tachycardia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 6 |
-| maximum velocities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| left atrial volume index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Gradient.mean | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| ST segment depression (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Digoxin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Elevated serum creatine kinase | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum total cholesterol measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Oxygen saturation test result | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| velocity of filling with atrial contraction (avel | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Plasma pro-brain natriuretic peptide level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| QRS duration:Time:Point in time:Heart:Quantitative:EKG | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Rubidium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Selenium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| PERIHILAR PULMONARY INFILTRATE | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Increased central venous pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 2 |
-| pet baseline perfusion deficits | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Muscle strain | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiac index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| A wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Oxygen Consumption | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| MCHC - low | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular end-diastolic cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hematocrit level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| transmural extent of scar | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| 6-minute walk test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulsed wave ultrasonic Doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Myocardial fibrosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| cardiac valve area | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| respiratory gaseous exchange | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular filling pressure increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Electrocardiogram poor R-wave progression | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| noninvasive imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Chest X-ray | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular segment | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| midregional pro-atrial natriuretic peptide, human | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Coronary Arteriosclerosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 7 |
-| Dilation of left ventricular chamber | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| preserved ef | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| tapse | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| soluble st2 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pulmonary venous inflow pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| teichholz | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| strain rate | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Systolic Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiac troponin T measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular diastolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| sphericity index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Infarction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Increased albumin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mean gradient | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| memorial symptom assessment scale | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| peak gradient | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Oral Glucose Tolerance Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Presence of Q wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| proximal left anterior descending coronary artery stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Thiamine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| x-ray of chest: mass of heart | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Low Cardiac Output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv regional function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| repolarization changes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Glycosylated hemoglobin A | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Doppler Ultrasound Imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Peak velocity of tricuspid regurgitation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| x-ray of chest: pulmonary veins Kerley's B lines (linear + pleura) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Deceleration time | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pet metabolic deficits | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| interventricular conduction delay | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left atrium cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| biomarkers of myocardial injury or fibrosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Right ventricular systolic pressure increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Contrast neuroradiography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Increased pulmonary arterial wedge pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum magnesium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| ventricular systolic and diastolic function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| serum hemoglobin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| INTERSTITIAL MARKING INCREASED | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| stv5 depression | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| magnetic resonance imaging of heart for morphology | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| ECG: atrial flutter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| stress test resting diastolic BP | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulmonary artery diastolic pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| early (e) and atrial (a) waveforms | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| butterfly pattern of alveolar opacities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Intracardiac mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv end-systolic volume index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| docosapentaenoic acid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Renin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Decreased albumin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Prolonged QRS duration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Myocardial perfusion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| decreased fractional shortening at midwall | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| eye-balling | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| velocity of early diastolic filling (evel | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Velocity-time integral | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pet metabolic/perfusion mismatch | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum creatinine level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Dietary sodium intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulmonary Venous Wedge Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| serum Calcium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ejection fraction (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular enlargement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Measurement of urine output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| intravascular volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Effective regurgitant orifice | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pseudoinfarct pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Norepinephrine measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Alveolar edema | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Right ventricular dilatation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| deformation imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| measurement of the rate during moderate exercise | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| peribronchial cuffing | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Neutrophilia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Dilated left ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular end-systolic dimension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hypokinesia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Nonsustained ventricular tachycardia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 6 |
-| Left ventricular mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Antidepressants, Tricyclic | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Antidepressive Agents | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Apex beat displaced | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Arginine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 3 |
+| Atrioseptoplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Bilirubin Measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Blacks | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Blood pressure determination | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Blood pressure determination | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Body Weight | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Body Weight | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Cachexia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Carbamazepine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Cardiac Resynchronization Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Cardiac ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 3 |
+| Cardiac pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Cardiac rhythm type | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 3 |
+| Cardiac support procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Chronic Obstructive Airway Disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Confusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Coughing | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Cyanosis | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Cyclooxygenase 2 Inhibitors | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 4 |
+| Defibrillation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Endocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Epinephrine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 4 |
+| Family Planning | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Family history | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Fatigue | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Glucohemoglobin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 4 |
+| Glucose measurement, fasting | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Heart Transplantation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 4 |
+| Heart murmur | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Heart valve stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Insulin Resistance | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Intubation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Left ventricular pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Low density lipoprotein cholesterol measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Monitoring of cardiac output/cardiac index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Muscular Dystrophy, Duchenne | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 5 |
+| Natriuretic Peptides | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 3 |
+| Non-Invasive Ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Oral hypoglycemic | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Palliative Care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Perfusion Imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Pericardiocentesis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Pleural effusion disorder | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Pleural effusion disorder | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Positive End-Expiratory Pressure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Proteinuria | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Pulmonary Artery Wedge Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Pulmonary Embolism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Pulmonary Hypertension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 3 |
+| Pulmonary artery pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Pulmonary function tests | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Q wave - finding | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 4 |
+| Radionuclide Ventriculography | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 4 |
+| Rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Renal Replacement Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Resection of left ventricle of heart | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Sarcoidosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Selective factor Xa inhibitor | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Self-Management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Sirolimus | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Storage disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Syncope | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 4 |
+| Systolic Murmurs | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 1 | 100.0% | 2 |
+| Thiamine Deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Thiazolidinediones | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 2 |
+| Troponin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Ultrafiltration | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| Uric acid measurement (procedure) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Urinalysis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| Ventricular Dysfunction, Left | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 4 |
+| Ventricular Dysfunction, Left | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 4 |
+| Vitamins | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| acute myocardial infarction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 7 |
+| echocardiography: chamber volume of left ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 1 | 100.0% | 2 |
+| metoprolol succinate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 5 |
+| nutritional supplements | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
+| peripheral vascular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 1 | 100.0% | 7 |
+| terminal patient care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 1 | 100.0% | 2 |
 | (a pulm-a mitral) duration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ferritin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| end-systolic diameter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular end-diastolic dimension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular isovolumic relaxation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| PULMONARY EDEMA INTERSTITIAL | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| doppler assessment | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| hrv | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| peak mitral inflow e wave velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: systolic deceleration time of mitral valve | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Sinus Tachycardia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Idioventricular rhythm | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| atrial heart rate and rhythm | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Fractional shortening.minor axis:LenFr:Pt:Heart.ventricle.left:Qn:US | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Blood Circulation Time | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Anterior Q wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| engorged hilar pulmonary arteries | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Sodium intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| heart rate variability | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Volume status | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular Heart Rate | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Right atrial enlargement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: thickness of ventricular septum | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| rv size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Valsalva Maneuver | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Right ventricular cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Valvular disease | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv diastolic stiffness | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ejection fraction normal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hyperglycemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 2 |
-| qrs width | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mechanical dyssynchrony | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Thyrotropin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| systolic tissue doppler velocities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiac end-diastolic volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Angiotensin II | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum digoxin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Doppler echocardiography: abnormal diastolic relaxation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| prominence of the right ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| US scan of thoracic aorta | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Color doppler ultrasound | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| myosin light chain kinase i | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| High Density Lipoprotein Cholesterol | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Radionuclide imaging of myocardial perfusion with ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Low ventricular voltage by EKG | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Diastolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Perfusion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Electrolytes measurement, serum | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| end-diastolic regurgitant jet velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| serum BUN/creatinine ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum potassium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular wall motion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Wedge Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| left ventricular filling pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| alveolar fluid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Endothelin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Metabolic acidosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Enzyme-Linked Immunosorbent Assay | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Creatine kinase MB measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Myocardial perfusion stress imaging using Thallium 201 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Urine albumin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: left atrial volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Measurement of cardiac output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Electrolytes measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hypomagnesemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hydrogen Carbonate | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| pulmonary venous inflow velocities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| elevations in bilirubin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Peripheral oxygen saturation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| noninvasive evaluation of lv function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mitral regurgitant blood flow | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Plasma creatinine level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular ejection fraction decreased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| daily sodium intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| ventricular systolic and diastolic function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| HEART SIZE | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Thyroid function tests abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| left ventricular volumes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular wall motion abnormality | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| inspiratory collapse of at least 50% | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| end-diastolic pressure-volume relationship | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Leukocytes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Intracardiac thrombus | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| end-diastolic pressure (edp) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Potassium electrolyte | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cystatin C increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Activity level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv outflow tract velocity time integral | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Hyperuricemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Measurement of central venous pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left atrial hypertrophy | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| International Normalized Ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Entire inferior vena cava | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum sodium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| LDL Cholesterol Lipoproteins | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| increased p wave amplitude in lead ii | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulmonary arterial systolic pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Azotemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
-| ST segment elevation (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
-| Tissue velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Epidermal Growth Factor Receptor | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| electrocardiogram: intraventricular conduction delay (IVCD) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| increased salivary endothelin levels | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| the ratio of early to late diastolic filling (e/a | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Iodine 123 meta-iodobenzylguanidine study | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum albumin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| creatinine concentration (serum or plasma) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| sodium excretion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Isovolumic relaxation Time | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Cardiac blood pool imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Chlorides | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| T wave alternans | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| abnormalities of lv diastolic filling | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| edpvr | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| lv end-systolic diameter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Troponin increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| tissue doppler e' wave velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Serum creatinine raised | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| peripheral eosinophilia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Body mass index procedure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Ventricular volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| atrial size and dimensions | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: fractional shortening of left ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Right ventricular systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Maximum oxygen uptake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| tissue doppler imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| diffuse hypokinesis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pulmonary venous congestion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| intracardiac filling pressures | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Pleural fluid examination | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| echocardiography: enlarged left atrium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| regional cardiac wall motion dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Finding of liver enzyme levels | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| regional myocardial thinning | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Orthostatic blood pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Left ventricular end-systolic cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| viability | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Gradient.systole.max:Pres:Pt:Tricuspid valve.regurgitant jet:Qn:US.doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| proximal left anterior descending stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| left ventricular outflow tract reconstruction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Bicarbonate measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| visual assessment of ef | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
-| Impaired exercise tolerance | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Air hunger | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Peripheral perfusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| diminished airflow | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Pulsus alternans | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| TRICUSPID REGURGITATION MURMUR | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Systolic Pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Vomiting | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Uncontrolled hypertension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Bloated feeling | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Physical activity decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Pain or discomfort caused by edema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hypoxia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Mean Arterial Pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Diaphoresis | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| overall blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hypotension, Orthostatic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 3 |
-| Congestion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| improved exercise duration | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| presacral edema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Low Cardiac Output | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Nocturia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| acute dyspnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Basilar Rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Cardiac asthma | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 3 |
-| Xerostomia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| examination of apical impulse | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Rhonchi | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Exercise Tolerance | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Diaphoretic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hypovolemia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Pulse irregular | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Jugular venous pulse | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Anorexia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Narrow pulse pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Cold extremities | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Diastolic blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| liver edge moderate pulsatile enlargement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Unable to walk | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Dysglycemia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| tricuspid or mitral regurgitant murmur | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Disturbance in mood | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| giant v waves | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| displaced, diffuse heave | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Anxiety | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Pulse Pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| loss of mental acuity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| positive abdominojugular reflux | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Icterus | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| VENOUS STASIS CHRONIC CHANGE | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| dyskinetic area over the precordium | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| cyclic respiration | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Left ventricular ejection fraction decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Jugular venous pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hypotension symptomatic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Dizziness | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Body weight:Cmplx:Enctr^frst:^Patient:Set | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Muscle Weakness | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Resting Dyspnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Irritable Mood | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| symptoms related to hypoxemia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| precordial thrill | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Exertional angina | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 6 |
-| Pallor | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| terry nails | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hepatojugular reflux | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| cha2ds2-vasc | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| cool, mottled extremities | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Ventricular enlargement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| diminished mental acuity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hepatomegaly | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Decreased systolic arterial pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| adequacy of perfusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| diffusely distended veins of neck | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| systolic hypotension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Decreased breath sounds | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Body Height | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Chest dull to percussion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| improvement in exercise capacity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Cardiomyopathy, Familial Idiopathic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 6 |
-| Blood pressure systolic and diastolic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Apex beat sustained | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Livedo Reticularis | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Increased venous pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Waist Circumference | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| pulmonary rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Flash pulmonary oedema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Beau's lines | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| jugular venous pulsations | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Ascites | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Early satiety | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Raised jugular venous pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Extremity skin temperature | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Jugular venous engorgement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| tissue wasting | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| blood pressure response to valsalva maneuver | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Weight Gain | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Wheezing | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| PULMONARY EDEMA INTERSTITIAL | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| mitral and tricuspid insufficiency murmurs | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| mobility requires assistance | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Nocturnal awakening | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Increased abdominal girth | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Jugular vein distension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Exercise capacity decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| signs of peripheral hypoperfusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| right upper quadrant discomfort | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Right ventricular heave | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Muscular Atrophy | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| increased time to recover after exercise | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Sinus Tachycardia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 4 |
-| diminished volume or low-amplitude central arterial (i.e., femoral or carotid) pulses | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| height of rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Body mass index procedure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Structure of jugular vein | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Tachypnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| ambulatory | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Ileus | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Pleural Rub | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Mottled skin | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| peripheral coolness | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Feeling hopeless | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hepatic congestion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| palpable filling waves | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Hypothermia, natural | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| has-bled score | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| purple-blue nail bed | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Orthostatic blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Nausea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Body Weight decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Valsalva Maneuver | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Supine hypotension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Ventricular filling pressure increased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| MITRAL REGURGITATION MURMUR | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| PARASTERNAL LIFT | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Bedridden | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| exercise capacity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| elevated neck veins | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| palpable pulmonary artery pulsations | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
-| Arteriovenous fistula | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Thromboembolism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Idiopathic Hypereosinophilic Syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Dissection of aorta | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Liver Dysfunction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Restrictive cardiomyopathy secondary to familial storage disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cancer Diagnosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Congestive heart failure due to valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Glomerular filtration rate decreased | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Uncontrolled hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Environmental Exposure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Pregnancy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Atrial Septal Defects | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Anorexia Nervosa | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| obstructive valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| High dose | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Ephedra | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cardiotoxins | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Itraconazole | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Amphetamine Abuse | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Right sided infective endocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| concomitant anthracycline therapy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Retinopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Diastolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| anagrelide | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Bilateral renal artery stenosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| disease (or disorder); valve, valvular (obstructive) (regurgitation) | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Sulfonamides | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Diabetic Cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Adriamycin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
-| Dilated cardiomyopathy secondary to toxic reaction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Blood Transfusion | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Infectious disease of lung | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Epirubicin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
-| Egg intake | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| regurgitant valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| maternal placental syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Multiple intracardiac shunts | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Supraventricular tachyarrhythmia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
-| Serum potassium measurement | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Elderly (population group) | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Chemotherapy Regimen | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| mitral valve papillary muscle rupture | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| atrial tachycardia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
-| Metformin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Actual Non Adherence To Dietary Regime | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Giant cell myocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
-| H/O: heart failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Hyperkalemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 2 |
-| Congenital muscular dystrophy (disorder) | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Beam Radiation of Chest using Electrons | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| pickering syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Peripheral arterial embolism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| cumulative anthracycline dose | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| cancer radiation therapy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Carnitine deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Dysglycemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| FH: Muscular dystrophy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| iatrogenic causes | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| H/O: angina pectoris | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Methylphenidate | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cerebrovascular accident | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| hypertensive emergency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| cilostazol | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Sudden unexpected nocturnal death syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
-| Tetanus Vaccine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| FH: Sudden infant death | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Somatotropin deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Aging | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Fenfluramine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Shunt left-right intracardiac | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Hypocalcemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Viral myocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Illicit drug use | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| hemorrhagic stroke | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| High density lipoprotein deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Amphotericin B | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Restrictive cardiomyopathy secondary to infiltrations | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Idiopathic | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| acute | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Environmental Stress | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Fabry Disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Pulmonary arterial hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Transfusion Of Blood Products | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Acute mitral regurgitation | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
-| Ventricular Remodeling | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 2 |
-| Postmyocardial infarction syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
-| Permanent atrial fibrillation | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
-| Catecholamines | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cardiac Output, High | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| idarubicin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Chronic lung disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| H/O: asthma | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Hypertensive heart failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Exposure to cardiotoxins | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Dietary indiscretion | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Fever | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Postcardiotomy syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Medication Nonadherence | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Malnutrition | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Ascending aortic dissection | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Estrogens | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Bland White Garland Syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Phentermine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Infiltrative disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Systemic infection | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Dietary sodium intake | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| MITRAL LEAFLET FLAIL | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| isoniazid | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cocaine Cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Chronic Chagas' disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Muscular Dystrophies, Limb-Girdle | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
-| Tobacco use | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Female | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Coronary Artery Bypass Surgery | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Cardiotoxicity | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Exposure to toxin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Lobar Pneumonia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| Gaucher Disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Placental infarct | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Emotional Stress | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Pericarditis, Constrictive | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Chloroquine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Paroxysmal supraventricular tachycardia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
-| Percutaneous Coronary Intervention | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| worsening hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Obesity cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Exacerbation of asthma | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cardiomyopathy, Familial Idiopathic | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
-| Alcohol consumption | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| mediastinum | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| History of myocardial infarction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cardiac Tamponade | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| severe hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| ST segment elevation myocardial infarction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Methamphetamine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Family history of conduction disorder of the heart | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Pergolide | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| HIV Seropositivity | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
-| Pseudoephedrine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cobalt | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Excessive sodium intake | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cheyne-Stokes Respiration | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
-| acute valvular insufficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Excessive alcohol consumption | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Penicillins | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Tobacco smoking behavior | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| pheochromocytoma | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| 3-Iodobenzylguanidine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| 6-minute walk test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| 99mtc-dpd scan | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| A wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
 | AORTIC REGURGITATION ACUTE | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Emphysema | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| skeletal myopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Taxoids | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Paget's Disease of Bone | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Multiple gated acquisition scanning | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| environmental or medical exposure to cardiotoxic substances | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Licorice | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Streptomycin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Nonischemic congestive cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Multisite ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| H/O: alcoholism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Hypertensive crisis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Tobacco | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Tachycardia, Atrioventricular Nodal Reentry | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Fasting hyperglycaemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Abruptio Placentae | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Ephedrine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| H/O: diabetes mellitus | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Iron deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| COPD exacerbation | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Myopericarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Ventricular pacing at high rates | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Atrial Flutter | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
-| Dilated cardiomyopathy secondary to familial storage disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
-| Polydipsia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Increased body mass index | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Doppler echocardiography: extracardiac shunt | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Ergot Alkaloids | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Mitral chordae rupture | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Methyldopa | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| previous history of smoking | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| MYOCARDIAL INFARCTION RIGHT VENTRICULAR | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Influenza-like illness | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| FH: Cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| H/O: thyroid disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| History of cardiac arrest | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| history of mi or acs | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Ischemic Cerebrovascular Accident | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Loeffler Syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Family history of heart failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Dexfenfluramine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Dietary sodium - high | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Cocaine Abuse | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Atrial natriuretic peptide increased | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| beta Thalassemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Patent ductus arteriosus | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Deep Vein Thrombosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| Valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| high-fat dairy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
-| muscle transfer | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| intravenous inotropic support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Inhaled bronchodilator therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Intra-aortic balloon pump device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Cardiopulmonary Bypass | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| supplemental oxygen therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| adaptive servo-ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Deferoxamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Home exercise program | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Phenylephrine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| Heart failure education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Left ventricular assist device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| avp antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| cardiac myosin activators | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| esmolol | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| Adenosine A1 Receptor Antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Demeclocycline | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Cessation of smoking | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| PACEMAKER VVI PLACEMENT | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Thoracentesis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Neuromuscular Electrical Stimulation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| pulmonary vasodilators | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| nurse-based case management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| lixivaptan | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dietary sodium - average | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Disease Management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Sheng-Mai San | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| insulin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Coreg | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| progenitor cell-based myocardial repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Lorazepam | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Magnesium supplement | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Intermittent pneumatic compression device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dobutamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| modest exercise | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Argipressin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| Do-Not-Resuscitate Orders | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Surgical reverse remodeling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Mustard procedure for transposition repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| PACEMAKER DDD | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Ventricular muscle ablation for arrhythmia | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dexrazoxane | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| DIRECT RENIN INHIBITOR | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| ventricular reconstruction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Etomidate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Implantation of rechargeable cardiac contractility modulation [CCM], total system | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| vaptans | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| hydralazine-nitrate combination | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| transitional care planning | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Iron supplement therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Echocardiography, Three-Dimensional, | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 2 |
-| dialysis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Low sodium diet | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Intracoronary brachytherapy using fluoroscopic guidance | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| implantable monitors | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Urinary Catheterization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Cardiac rehabilitation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Inspra | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 6 |
-| Bile-acid Binding Resin [EPC] | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Artificial Ventricle | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Nitrates | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| structured telephone support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Azathioprine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Surgical ventricular restoration procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Glucagon-Like Peptide 1 | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Transcatheter mitral valve repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Clenbuterol | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| High dose | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| vasopressin v2 receptor antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Family counseling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| guideline-directed medical therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| multidisciplinary care conference | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Relaxin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Natural immunosuppression | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Iron sucrose | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Intra-Aortic Balloon Pumping | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| coordination of care services | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dor procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Nitroglycerin Transdermal Patch | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 5 |
-| Lipid-lowering therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Metformin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Social support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Atrial Ablation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| pulmonary arterial vasodilator therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Family education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| mycophenolate mofetil | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Cyclosporine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Mechanical ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| left atrial appendage closure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Sitting position | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Therapeutic immunosuppression | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Maze procedure for atrial arrhythmia | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| aortic valve replacement transcatheter | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| continuous inotropic infusions | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Exercise, Aerobic | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Hormone replacement therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Ventricular Remodeling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 2 |
-| Alcohol septal ablation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Positive inotropic drug | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| destination therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| peep | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Reperfusion Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Private home-based care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| bridge to candidacy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Magnetic Resonance Angiography | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Erythropoietin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Pericardiectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Pneumococcal vaccination | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| percutaneous partial pumps | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| wearable defibrillator vest | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Testosterone patch | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Maintaining Intravenous Access | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Weight reduction regimen | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| assisted ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| myoplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| bridge to decision | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| palliative care service | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| growth hormone treatment | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Transvenous insertion of pacing electrode for left ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| percutaneous edge-to-edge repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Rotational Atherectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Provider orders for life-sustaining treatment | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dopamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| neurohumoral antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Somatotropin-Releasing Hormone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Repair of tricuspid valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Fibrates | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Patient Care Team | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Testosterone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Ventriculomyotomy for idiopathic hypertrophic subaortic stenosis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| lv reconstruction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dietary Supplementation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Directional atherectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| creatine analogs | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| disease-modifying neurohumoral antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Exercise education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Adrenergic beta-2 Receptor Agonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 2 |
-| Fluid restriction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Ring annuloplasty (procedure) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Pneumococcal vaccine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Left ventricular aneurysm | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Catheter Ablation, Electric | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| UCN2 protein, human | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| patient monitoring: daily weights | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| managed in an intensive or coronary care unit | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| coronary revascularisation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Prosthetic valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Extracorporeal Membrane Oxygenation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| atrial fibrillation surgery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Administer oxygen at high flow rate (10-15 L/min) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| telephonic case management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Pulmonary Artery Catheterization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| myomectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| holistic management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Fontan Procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| CoQ10 | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Diuresis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| specialized hf clinics | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| infusion of autologous bone marrow-derived cells (bmcs) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Testosterone Transdermal Patch | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Influenza vaccination | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Peripheral Stem Cell Transplantation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Alcohol Abstinence | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Post-discharge follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| maintenance of sinus rhythm | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| right ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Implantation of artificial heart | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Tai Chi | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Chelation Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| managed at tertiary heart failure centres | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| surgical ventricular reconstruction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| bridge to recovery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Transmyocardial revascularization by laser technique | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| Caloric supplementation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| valvuloplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| bridge to transplantation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Psychosocial assessment (procedure) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Implantation of permanent intravenous cardiac pacemaker | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Atrial inversion operation using atrial wall | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Yoga | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| cd-np | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Hospitalization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Nicotinic Acids | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Electrophysiology ablation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Biventricular defibrillator | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| sequential nephron blockade | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| repair of heart valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Invasive mechanical ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Ligation of patent ductus arteriosus | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Prophylactic diuretic therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Venous blood sampling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| ghrelin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Vasopressin Antagonist | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Patient education (procedure) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| ferric carboxymaltose | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Dual pressure spontaneous ventilation support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Limits sodium intake | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Lytic | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
 | Ablation therapy for atrial fibrillation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| rosuvastatin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| Trimetazidine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
-| UCN3 protein, human | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Midazolam | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| omecamtiv mecarbil | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| passive ventricular constraint | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Insertion of dual chamber pacemaker | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| improved access to care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Disease management program (regime/therapy) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Thoracic impedance | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| written discharge instructions | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| aldosterone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Referral to cardiac surgery service | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Resistance Training | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Biventricular Pacemakers | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| remote telemonitoring programs | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Potassium supplement | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| discharge education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| carvedilol-cr | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Pulmonary artery pressure monitoring | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Antiplatelet therapy  EXCEPT Aspirin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Discharge Planning | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Istaroxime | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Implantation of cardiac support device (CSD) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Hawthorn preparation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Placement of stent | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Aneurysmectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Implantation of CRT-D | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Telephone follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| gene therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Cardiac Resynchronization Therapy Pacemaker (CRT-P) Systems | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| replacement; valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Taurine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Percutaneous Coronary Intervention | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Heart failure follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| catheterization with infusion of dobutamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Bypass Surgery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Right ventricular assist device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| aortic valve surgery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Catheters, Cardiac, Laser Percutaneous Myocardial Revascularization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| continuous intravenous infusion of a positive inotropic agent | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| chimeric natriuretic peptide | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Aldactone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 5 |
+| Abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Abruptio Placentae | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Activity level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Actual Non Adherence To Dietary Regime | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Acute mitral regurgitation | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
+| Adenosine A1 Receptor Antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Administer oxygen at high flow rate (10-15 L/min) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
 | Admission to intensive care unit | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Diabetic - good control | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Adrenergic beta-2 Receptor Agonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 2 |
+| Adriamycin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
+| Aging | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Air hunger | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Alcohol Abstinence | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Alcohol consumption | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Alcohol septal ablation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Aldactone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 5 |
+| Aldosterone measurement, serum | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Alveolar edema | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ambulatory continuous electrocardiography [ECG] | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ammonia N-13 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Amphetamine Abuse | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Amphotericin B | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Aneurysmectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Angiotensin II | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Anorexia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Anorexia Nervosa | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
 | Anterior | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Nonrebreather oxygen mask | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Isotonic exercise | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| regular physical activity | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| bridge-to-recovery, btr | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Multisite ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Increased protein diet | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| intracoronary autologous bone-marrow cell transfer | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Anterior Q wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Antiplatelet therapy  EXCEPT Aspirin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Anxiety | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Apex beat sustained | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Argipressin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
+| Argipressin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| Arterial Lines | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Arteriovenous fistula | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Artificial Ventricle | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Ascending aortic dissection | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Ascites | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Aspartate Transaminase | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Atrial Ablation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Atrial Flutter | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
+| Atrial Septal Defects | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Atrial inversion operation using atrial wall | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Atrial natriuretic peptide increased | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Azathioprine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Azotemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
+| Basilar Rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Beam Radiation of Chest using Electrons | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Beau's lines | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Bedridden | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Bicarbonate measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Bilateral renal artery stenosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Bile-acid Binding Resin [EPC] | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Biventricular Pacemakers | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Biventricular defibrillator | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Bland White Garland Syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Bloated feeling | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Blood Circulation Time | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Blood Transfusion | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Blood pressure systolic and diastolic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Body Height | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Body Surface Area | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Body Weight decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Body mass index procedure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Body mass index procedure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Body weight:Cmplx:Enctr^frst:^Patient:Set | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Bypass Surgery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| C-reactive protein | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| C-reactive protein measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| CHEST XRAY PULMONARY VASCULAR REDISTRIBUTION | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| COPD exacerbation | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Caloric supplementation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cancer Diagnosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cardiac Output, High | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cardiac Resynchronization Therapy Pacemaker (CRT-P) Systems | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cardiac Tamponade | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cardiac asthma | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 3 |
+| Cardiac biomarkers | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cardiac blood pool imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cardiac end-diastolic volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cardiac index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cardiac rehabilitation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cardiac troponin T measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cardiomyopathy, Familial Idiopathic | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
+| Cardiomyopathy, Familial Idiopathic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 6 |
+| Cardiopulmonary Bypass | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cardiopulmonary Exercise Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cardiotoxicity | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cardiotoxins | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cardiovascular stress test using bicycle ergometer | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| Cardiovascular stress test using treadmill | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
 | Care plan | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| control hypertension | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| Controls alcohol intake | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
-| controlling the ventricular rate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Carnitine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Carnitine deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Catecholamines | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Catheter Ablation, Electric | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| Catheters, Cardiac, Laser Percutaneous Myocardial Revascularization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
 | Cell Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cerebrovascular accident | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cessation of smoking | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Chelation Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Chemotherapy Regimen | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Chest X-ray | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Chest dull to percussion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Cheyne-Stokes Respiration | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Chlorides | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Chloroquine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Chronic Chagas' disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Chronic lung disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Clenbuterol | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| CoQ10 | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cobalt | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cocaine Abuse | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cocaine Cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Cold extremities | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Color doppler ultrasound | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Congenital muscular dystrophy (disorder) | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Congestion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Congestive heart failure due to valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Continuous Sphygmomanometers | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Continuous wave ultrasonic Doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Contraction alkalosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Contrast neuroradiography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Controls alcohol intake | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Coreg | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Coronary Arteriosclerosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 7 |
+| Coronary Artery Bypass Surgery | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Coronary artery calcification | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Creatine kinase MB measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Cyclosporine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Cystatin C increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| DIGOXIN LEVEL ELEVATED | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| DIRECT RENIN INHIBITOR | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Deceleration time | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Decreased albumin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Decreased breath sounds | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Decreased cardiac ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Decreased systolic arterial pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Deep Vein Thrombosis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Deferoxamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Demeclocycline | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dexfenfluramine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dexrazoxane | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Diabetic - good control | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Diabetic Cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Diaphoresis | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Diaphoretic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Diastolic blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Diastolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Diastolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Dietary Supplementation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dietary indiscretion | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dietary sodium - average | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dietary sodium - high | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dietary sodium intake | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dietary sodium intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Differential white blood cell count procedure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Digoxin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Dilated cardiomyopathy secondary to familial storage disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
+| Dilated cardiomyopathy secondary to toxic reaction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dilated left ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Dilation of left atrial chamber | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Dilation of left ventricular chamber | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Directional atherectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Discharge Planning | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Disease Management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Disease management program (regime/therapy) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dissection of aorta | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Disturbance in mood | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Diuresis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dizziness | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Do-Not-Resuscitate Orders | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dobutamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dopamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Doppler Ultrasound Imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Doppler continuous wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Doppler echocardiography: abnormal diastolic relaxation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Doppler echocardiography: extracardiac shunt | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dor procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dual pressure spontaneous ventilation support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Dysglycemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Dysglycemia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| E wave.max/A wave.max:VelRto:Pt:Mitral valve:Qn:US.doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ECG: atrial fibrillation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ECG: atrial flutter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Early satiety | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Echocardiography, Stress, Dobutamine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Echocardiography, Three-Dimensional, | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 2 |
+| Effective regurgitant orifice | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Egg intake | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Eicosapentaenoic Acid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
+| Ejection fraction (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ejection fraction normal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Elderly (population group) | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Electrocardiogram P wave biphasic | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Electrocardiogram poor R-wave progression | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Electrocardiogram: P-R interval | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Electrocardiogram: left ventricle hypertrophy (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Electrolytes measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Electrolytes measurement, serum | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Electrophysiology ablation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Elevated serum creatine kinase | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Emotional Stress | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Emphysema | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Endothelin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Entire inferior vena cava | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Environmental Exposure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Environmental Stress | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Enzyme-Linked Immunosorbent Assay | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ephedra | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Ephedrine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Epidermal Growth Factor Receptor | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Epirubicin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
+| Ergot Alkaloids | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Erythropoietin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Estrogens | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Etomidate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Exacerbation of asthma | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Excessive alcohol consumption | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Excessive sodium intake | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Exercise Tolerance | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Exercise capacity decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Exercise education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Exercise, Aerobic | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Exertional angina | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 6 |
+| Exposure to cardiotoxins | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Exposure to toxin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Extracorporeal Membrane Oxygenation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Extremity skin temperature | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| FH: Cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| FH: Muscular dystrophy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| FH: Sudden infant death | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Fabry Disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Family counseling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Family education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Family history of conduction disorder of the heart | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Family history of heart failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Fasting hyperglycaemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Fasting lipid profile | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Fatty acids.omega 3:SCnc:Pt:Ser/Plas:Qn | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Feeling hopeless | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Female | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Fenfluramine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Ferritin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Fever | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Fibrates | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Finding of liver enzyme levels | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Flash pulmonary oedema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Fluid intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Fluid restriction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Fontan Procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Fractional shortening.minor axis:LenFr:Pt:Heart.ventricle.left:Qn:US | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Galectin 3 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Gaucher Disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Genetic screening method | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Giant cell myocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
+| Glomerular filtration rate decreased | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Glomerular filtration rate decreased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Glucagon-Like Peptide 1 | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Glycosylated hemoglobin A | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Gradient.mean | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Gradient.systole.max:Pres:Pt:Tricuspid valve.regurgitant jet:Qn:US.doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| H/O: alcoholism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| H/O: angina pectoris | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| H/O: asthma | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| H/O: diabetes mellitus | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| H/O: heart failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| H/O: thyroid disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| HEART SIZE | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| HIV Seropositivity | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
+| HYPONATREMIA EUVOLEMIC | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hawthorn preparation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Heart failure education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Heart failure follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Heart sounds abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hematocrit level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hemodynamic resistance:Resistance:Point in time:Systemic vasculature:Quantitative | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hemoglobin low | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hemosiderin-laden macrophage | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hepatic congestion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Hepatojugular reflux | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Hepatomegaly | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| High Density Lipoprotein Cholesterol | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| High density lipoprotein deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| High dose | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| High dose | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| History of cardiac arrest | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| History of myocardial infarction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Home exercise program | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Hormone replacement therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Hospitalization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Hydrogen Carbonate | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hyperglycemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 2 |
+| Hyperkalemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 2 |
+| Hypertensive crisis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Hypertensive heart failure | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Hyperuricemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hypocalcemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Hypokinesia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hypomagnesemia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Hypotension symptomatic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Hypotension, Orthostatic | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 3 |
+| Hypothermia, natural | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Hypovolemia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Hypoxia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| INTERSTITIAL MARKING INCREASED | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Icterus | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Idiopathic | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Idiopathic Hypereosinophilic Syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Idioventricular rhythm | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| Ileus | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Illicit drug use | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Impaired exercise tolerance | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Implantation of CRT-D | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Implantation of artificial heart | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Implantation of cardiac support device (CSD) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Implantation of permanent intravenous cardiac pacemaker | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Implantation of rechargeable cardiac contractility modulation [CCM], total system | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Increased abdominal girth | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Increased albumin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Increased body mass index | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Increased central venous pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 2 |
+| Increased protein diet | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Increased pulmonary arterial wedge pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Increased venous pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Infarction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Infectious disease of lung | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Infiltrative disorder | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Influenza vaccination | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Influenza-like illness | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Inhaled bronchodilator therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Insertion of dual chamber pacemaker | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Inspra | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 6 |
+| Intermittent pneumatic compression device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| International Normalized Ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Intra-Aortic Balloon Pumping | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Intra-aortic balloon pump device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Intracardiac mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Intracardiac pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Intracardiac thrombus | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Intracoronary brachytherapy using fluoroscopic guidance | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Intravascular US scan | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Invasive mechanical ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Iodine 123 meta-iodobenzylguanidine study | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Iron deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Iron sucrose | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Iron supplement therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Irritable Mood | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Ischemic Cerebrovascular Accident | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Isotonic exercise | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Isovolumic relaxation Time | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Istaroxime | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Itraconazole | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Jugular vein distension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Jugular venous engorgement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Jugular venous pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Jugular venous pulse | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| LDL Cholesterol Lipoproteins | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left Atrium Dimension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left atrial hypertrophy | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left atrial pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left atrium cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular aneurysm | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Left ventricular assist device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Left ventricular diastolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular dilatation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular ejection fraction decreased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular ejection fraction decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Left ventricular end-diastolic cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular end-diastolic dimension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular end-systolic cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular end-systolic dimension | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular isovolumic relaxation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular wall motion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular wall motion abnormality | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Left ventricular wall thickness | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Leukocytes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Licorice | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Ligation of patent ductus arteriosus | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Limits sodium intake | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Lipid-lowering therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Livedo Reticularis | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Liver Dysfunction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Lobar Pneumonia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Loeffler Syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Lorazepam | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Low Cardiac Output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Low Cardiac Output | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Low QRS voltages | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Low sodium diet | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Low ventricular voltage by EKG | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| Lytic | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| MCHC - low | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| MITRAL LEAFLET FLAIL | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| MITRAL REGURGITATION MURMUR | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| MYOCARDIAL INFARCTION RIGHT VENTRICULAR | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Magnesium supplement | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Magnetic Resonance Angiography | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Magnetic resonance imaging of heart for assessment of myocardial viability | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 3 |
+| Maintaining Intravenous Access | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Malnutrition | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Maximum oxygen uptake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Maze procedure for atrial arrhythmia | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Mean Arterial Pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Measurement of cardiac output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Measurement of central venous pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Measurement of gas exchange | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Measurement of urine output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Mechanical ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Medication Nonadherence | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Metabolic acidosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Metformin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Metformin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Methamphetamine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Methyldopa | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Methylphenidate | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Midazolam | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Mitral chordae rupture | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Monitor fluid intake and output | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Mottled skin | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Multiple gated acquisition scanning | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Multiple intracardiac shunts | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Multisite ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Multisite ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Muscle Weakness | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Muscle strain | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Muscular Atrophy | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Muscular Dystrophies, Limb-Girdle | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
+| Mustard procedure for transposition repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Myocardial fibrosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Myocardial imaging for infarct, planar technique | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Myocardial perfusion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Myocardial perfusion stress imaging using Thallium 201 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Myocardial perfusion stress imaging using technetium 99m metaiodobenzylguanidine tetrofosmin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Myopericarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| N-terminal pro-B-type natriuretic peptide | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Narrow pulse pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Natural immunosuppression | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Nausea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Neuromuscular Electrical Stimulation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Neutrophilia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Nicotinic Acids | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Nitrates | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Nitroglycerin Transdermal Patch | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 5 |
+| Nocturia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Nocturnal awakening | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Nonischemic congestive cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Nonrebreather oxygen mask | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Nonspecific Intraventricular Conduction Delay | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Nonsustained ventricular tachycardia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 6 |
+| Norepinephrine measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Nuclear Stress Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Obesity cardiomyopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Oral Glucose Tolerance Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Orthostatic blood pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Orthostatic blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Oxygen Consumption | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Oxygen saturation test result | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| P wave duration (observable entity) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| PACEMAKER DDD | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| PACEMAKER VVI PLACEMENT | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| PARASTERNAL LIFT | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| PERIHILAR PULMONARY INFILTRATE | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| PULMONARY EDEMA INTERSTITIAL | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| PULMONARY EDEMA INTERSTITIAL | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Paget's Disease of Bone | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Pain or discomfort caused by edema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Pallor | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Paroxysmal supraventricular tachycardia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
+| Patent ductus arteriosus | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Patient Care Team | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Patient education (procedure) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Peak velocity of tricuspid regurgitation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Penicillins | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Percutaneous Coronary Intervention | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Percutaneous Coronary Intervention | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Perfusion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pergolide | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Pericardiectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Pericarditis, Constrictive | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Peripheral Stem Cell Transplantation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Peripheral arterial embolism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Peripheral oxygen saturation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Peripheral perfusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Permanent atrial fibrillation | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
+| Pharmacologic and exercise stress test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Phentermine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Phenylephrine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| Physical activity decreased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Placement of stent | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Placental infarct | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Plasma Uric Acid Test | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Plasma creatinine level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Plasma pro-brain natriuretic peptide level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Platelet Count measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| Pleural Rub | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Pleural fluid examination | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pneumococcal vaccination | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Pneumococcal vaccine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Polydipsia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Polysomnography | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Positive inotropic drug | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Post-discharge follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Postcardiotomy syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Postmyocardial infarction syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
+| Potassium electrolyte | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Potassium supplement | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Potassium:SCnc:Pt:Ser/Plas:Qn | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pregnancy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Presence of Q wave | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Private home-based care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Prolonged QRS duration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Prophylactic diuretic therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Prosthetic valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Prothrombin time increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Provider orders for life-sustaining treatment | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Proximal Left Anterior Descending Coronary Artery Stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pseudoephedrine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Psychosocial assessment (procedure) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Pulmonary Artery Catheterization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Pulmonary Vascular Resistance | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulmonary Venous Wedge Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulmonary arterial hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| Pulmonary arterial systolic pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulmonary artery diastolic pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulmonary artery pressure monitoring | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Pulmonary venous congestion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulse Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulse Pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Pulse irregular | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Pulse oximeter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulse rhythm | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulsed wave ultrasonic Doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Pulsus alternans | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| QRS complex duration (observable entity) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| QRS duration:Time:Point in time:Heart:Quantitative:EKG | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Radionuclide imaging of myocardial perfusion with ejection fraction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Raised jugular venous pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Referral to cardiac surgery service | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Relaxin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Renin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Repair of tricuspid valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Reperfusion Therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Resistance Training | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Resting Dyspnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Restrictive cardiomyopathy secondary to familial storage disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Restrictive cardiomyopathy secondary to infiltrations | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Retinopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Rhonchi | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Right atrial enlargement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Right atrial pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Right sided infective endocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Right ventricular assist device | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Right ventricular cavity size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Right ventricular dilatation | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Right ventricular heave | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Right ventricular systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Right ventricular systolic pressure increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Right ventricular systolic pressure level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ring annuloplasty (procedure) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Rotational Atherectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Rubidium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ST segment depression (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| ST segment elevation (finding) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| ST segment elevation myocardial infarction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Selenium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum albumin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum creatinine level | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum creatinine raised | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum cystatin C measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum digoxin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum fasting glucose measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum magnesium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum potassium measurement | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Serum potassium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum sodium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Serum total cholesterol measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Sheng-Mai San | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Shunt left-right intracardiac | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Sinus Tachycardia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 4 |
+| Sinus Tachycardia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 4 |
+| Sitting position | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Social support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Sodium electrolyte | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Sodium intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Somatotropin deficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Somatotropin-Releasing Hormone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Streptomycin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Structure of jugular vein | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Sudden unexpected nocturnal death syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 5 |
+| Sulfonamides | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Supine hypotension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Supraventricular tachyarrhythmia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 4 |
+| Surgical reverse remodeling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Surgical ventricular restoration procedure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Sustained ventricular tachycardia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 6 |
+| Systemic infection | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Systolic Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Systolic Pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Systolic dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| T wave alternans | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| T' wave amplitude.lead V1:Elpot:Pt:Heart:Qn:EKG | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| TRICUSPID REGURGITATION MURMUR | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Tachycardia, Atrioventricular Nodal Reentry | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Tachypnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Tai Chi | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Taurine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Taxoids | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Telephone follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Testosterone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Testosterone Transdermal Patch | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Testosterone patch | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Tetanus Vaccine | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Therapeutic immunosuppression | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Thiamine | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Thoracentesis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Thoracic impedance | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Thromboembolism | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Thyroid function tests abnormal | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Thyrotropin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Tissue velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Tobacco | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Tobacco smoking behavior | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Tobacco use | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Total Peripheral Resistance | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Transaminase raised | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Transcatheter mitral valve repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Transfusion Of Blood Products | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Transmyocardial revascularization by laser technique | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| Transvenous insertion of pacing electrode for left ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Triglycerides | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Trimetazidine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| Troponin increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| UCN2 protein, human | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| UCN3 protein, human | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| US scan of thoracic aorta | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Unable to walk | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Uncontrolled hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Uncontrolled hypertension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Urinary Catheterization | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Urine albumin measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Urine volume finding | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| VENOUS STASIS CHRONIC CHANGE | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Valsalva Maneuver | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Valsalva Maneuver | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Valvular disease | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Valvular function features | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Vasopressin Antagonist | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Velocity-time integral | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Venous blood sampling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Ventricular Heart Rate | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventricular Remodeling | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 2 |
+| Ventricular Remodeling | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 2 |
+| Ventricular dyssynchrony | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventricular enlargement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventricular enlargement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Ventricular filling pressure increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventricular filling pressure increased | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventricular filling pressure increased | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Ventricular muscle ablation for arrhythmia | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Ventricular pacing at high rates | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Ventricular segment | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventricular volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Ventriculomyotomy for idiopathic hypertrophic subaortic stenosis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Viral myocarditis | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| Vital capacity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Volume status | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Vomiting | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| WATER, O-15, | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Waist Circumference | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Wedge Pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| Weight Gain | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Weight reduction regimen | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| Wheezing | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Xerostomia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| Yoga | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| abnormal myocardial texture | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| abnormalities of lv diastolic filling | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| acute | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| acute dyspnea | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| acute valvular insufficiency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| adaptive servo-ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| adequacy of perfusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| adiponectin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| aldosterone | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| alpha-Atrial Natriuretic Peptide | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| alveolar fluid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ambulatory | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| anagrelide | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| aortic valve replacement transcatheter | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| aortic valve surgery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| apical biplane method of discs | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| assisted ventilation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| atrial fibrillation surgery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| atrial heart rate and rhythm | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| atrial size and dimensions | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| atrial tachycardia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 6 |
+| av plane systolic excursion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| avp antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| beta Thalassemia | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| biatrial enlargement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| biomarkers of myocardial injury or fibrosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| blood pressure response to valsalva maneuver | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| bridge to candidacy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| bridge to decision | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| bridge to recovery | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| bridge to transplantation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| bridge-to-recovery, btr | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| butterfly pattern of alveolar opacities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| cancer radiation therapy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| cardiac chamber size and function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| cardiac electrophysiology | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| cardiac evaluation of right heart pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| cardiac myosin activators | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| cardiac valve area | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| carvedilol-cr | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| catheterization with infusion of dobutamine | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| cd-np | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| cha2ds2-vasc | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| chamber sizes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| change in diameter on inspiration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| chimeric natriuretic peptide | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| cilostazol | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| concomitant anthracycline therapy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| continuous inotropic infusions | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| continuous intravenous infusion of a positive inotropic agent | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| control hypertension | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| controlling the ventricular rate | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| cool, mottled extremities | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| coordination of care services | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| coronary revascularisation | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| creatine analogs | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| creatinine concentration (serum or plasma) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| cumulative anthracycline dose | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| cyclic respiration | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| daily sodium intake | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| decreased fractional shortening at midwall | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| deformation imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| delayed enhancement from t1-weighted images | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| destination therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| dialysis | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| diffuse hypokinesis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| diffusely distended veins of neck | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| diminished airflow | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| diminished mental acuity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| diminished volume or low-amplitude central arterial (i.e., femoral or carotid) pulses | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| discharge education | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| disease (or disorder); valve, valvular (obstructive) (regurgitation) | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| disease-modifying neurohumoral antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| displaced, diffuse heave | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| docosahexaenoic acid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| docosapentaenoic acid | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| doppler assessment | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| doppler systolic and diastolic indices | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| dyskinetic area over the precordium | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| e' | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| e/a ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| e/e' ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| e/ea | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| early (e) and atrial (a) waveforms | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| early diastolic myocardial velocities (e') | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: diastolic regurgitant velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: enlarged left atrium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: fractional shortening of left ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: internal diameter of inferior vena cava | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: left atrial volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: systolic deceleration time of mitral valve | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: thickness of ventricular septum | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| echocardiography: valvular mitral stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| edpvr | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| electrocardiogram: axis QRST angle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| electrocardiogram: intraventricular conduction delay (IVCD) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| elevated neck veins | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| elevated plasma natriuretic peptide concentration | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| elevations in bilirubin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| end-diastolic pressure (edp) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| end-diastolic pressure-volume relationship | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| end-diastolic regurgitant jet velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| end-systolic diameter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| engorged hilar pulmonary arteries | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| environmental or medical exposure to cardiotoxic substances | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| esmolol | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| examination of apical impulse | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| exercise capacity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| eye-balling | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| fasting lipid panel | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ferric carboxymaltose | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| flow redistribution | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| follow-up | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| gene therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| ghrelin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| giant v waves | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| growth hormone treatment | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| guideline-directed medical therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| has-bled score | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| heart rate variability | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| height of rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| hemorrhagic stroke | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| high-fat dairy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| history of mi or acs | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| holistic management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| hrv | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| hydralazine-nitrate combination | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| hypertensive emergency | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| iatrogenic causes | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| idarubicin | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 3 |
+| implantable monitors | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| improved access to care | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| improved exercise duration | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| improvement in exercise capacity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| increased p wave amplitude in lead ii | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| increased peak doppler peak e | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| increased salivary endothelin levels | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| increased time to recover after exercise | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| infusion of autologous bone marrow-derived cells (bmcs) | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| inspiratory collapse of at least 50% | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| insulin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| interventricular conduction delay | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| intracardiac filling pressures | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| intracoronary autologous bone-marrow cell transfer | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| intravascular volume | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| intravenous inotropic support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| isoniazid | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| jugular venous pulsations | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| left atrial appendage closure | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| left atrial volume index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| left main coronary artery stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| left ventricular filling pressure | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| left ventricular outflow tract reconstruction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| left ventricular volumes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| liver edge moderate pulsatile enlargement | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| lixivaptan | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| loss of mental acuity | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| lv diastolic function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv diastolic stiffness | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv end-systolic diameter | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv end-systolic volume index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv outflow tract velocity time integral | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv reconstruction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| lv regional function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv sphericity index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| lv wall motion score index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| magnetic resonance imaging of heart for morphology | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| maintenance of sinus rhythm | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| managed at tertiary heart failure centres | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| managed in an intensive or coronary care unit | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| maternal placental syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| maximum velocities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mean gradient | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| measurement of the rate during moderate exercise | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mechanical dyssynchrony | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mediastinum | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| memorial symptom assessment scale | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| midregional fragment of proadrenomedullin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| midregional pro-atrial natriuretic peptide, human | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral and tricuspid insufficiency murmurs | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| mitral annular velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral inflow during valsalva manoeuvre | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral inflow e/a ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral inflow pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral regurgitant blood flow | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral valve inflow pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| mitral valve papillary muscle rupture | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| mobility requires assistance | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| modest exercise | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| modified simpson's rule | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| multidisciplinary care conference | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| muscle transfer | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| mycophenolate mofetil | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| myocardial mass | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| myomectomy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| myoplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| myosin light chain kinase i | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| neurohumoral antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| noninvasive cardiac imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| noninvasive evaluation of lv function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| noninvasive imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| nuclear imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| nurse-based case management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| obstructive valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| omecamtiv mecarbil | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| orthostatic testing | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| overall blood pressure | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| overnight sleep study | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| palliative care service | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| palpable filling waves | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| palpable pulmonary artery pulsations | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| passive ventricular constraint | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| patient monitoring: daily weights | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| peak gradient | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| peak mitral inflow e wave velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| peep | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| percutaneous edge-to-edge repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| percutaneous partial pumps | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| peribronchial cuffing | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| peripheral coolness | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| peripheral eosinophilia | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pet baseline perfusion deficits | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pet metabolic deficits | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pet metabolic/perfusion mismatch | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pheochromocytoma | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| pickering syndrome | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| positive abdominojugular reflux | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| precordial thrill | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| presacral edema | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| preserved ef | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| previous history of smoking | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| progenitor cell-based myocardial repair | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| prominence of the right ventricle | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| prominent upper lobe vasculature | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| proximal left anterior descending coronary artery stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| proximal left anterior descending stenosis | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pseudoinfarct pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pulmonary arterial vasodilator therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| pulmonary rales | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| pulmonary vasodilators | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| pulmonary vein flows | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pulmonary venous inflow pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pulmonary venous inflow velocities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| pulse-wave and tissue doppler | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| purple-blue nail bed | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| qrs non-dipolar voltage | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| qrs width | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| regional cardiac wall motion dysfunction | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| regional myocardial thinning | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| regular physical activity | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| regurgitant valvular disease | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| remote telemonitoring programs | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| repair of heart valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| replacement; valve | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| repolarization changes | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| respiratory gaseous exchange | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| right upper quadrant discomfort | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| right ventricular pacing | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| rosuvastatin | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 3 |
+| rv size | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
 | satavaptan | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| sequential nephron blockade | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| serum BUN/creatinine ratio | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| serum Calcium measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| serum biomarkers | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| serum hemoglobin | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| severe hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| signs of peripheral hypoperfusion | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| skeletal myopathy | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| sodium excretion | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| soluble st2 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| sparkling pattern | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| specialized hf clinics | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| sphericity index | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| st2 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| strain rate | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| stress test resting diastolic BP | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| structured telephone support | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| stv5 depression | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| supplemental oxygen therapy | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| surgical ventricular reconstruction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| symptoms related to hypoxemia | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| systolic hypotension | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| systolic lv function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| systolic tissue doppler velocities | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| tapse | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| technetium tc 99 | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| teichholz | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| telephonic case management | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| terry nails | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| thallium activity score | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| the ratio of early to late diastolic filling (e/a | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| thyroid-stimulating hormone measurement | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| tissue doppler e' wave velocity | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| tissue doppler imaging | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| tissue wasting | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| transitional care planning | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| transmural extent of scar | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| tricuspid or mitral regurgitant murmur | http://bmi.utah.edu/ontologies/hfontology/Signs_symptoms | 0 | n/a | 1 |
+| valve function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| valvular gradients | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| valvular structure and function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| valvuloplasty | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| vaptans | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| vasopressin v2 receptor antagonists | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| velocity of early diastolic filling (evel | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| velocity of filling with atrial contraction (avel | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ventricular reconstruction | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| ventricular systolic and diastolic function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| ventricular systolic and diastolic function | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| viability | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| viable lv myocardium | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| visual assessment of ef | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| wearable defibrillator vest | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| worsening hypertension | http://bmi.utah.edu/ontologies/hfontology/Causes_risk_factors | 0 | n/a | 1 |
+| written discharge instructions | http://bmi.utah.edu/ontologies/hfontology/Treatment | 0 | n/a | 1 |
+| x-ray of chest: mass of heart | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
+| x-ray of chest: pulmonary veins Kerley's B lines (linear + pleura) | http://bmi.utah.edu/ontologies/hfontology/Diagnostic_test_results | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 1089
 
@@ -2357,21 +2357,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 14/38 (36.8%) before manual adjudication. Tiers: {'exact': 10, 'core': 4, 'fuzzy': 0, 'related': 0, 'none': 24}.
-Of the covered concepts, 10 map to leaf classes and 0 take part in a class relation.
+Candidate coverage 23/55 (41.8%) before manual adjudication. Tiers: {'exact': 16, 'core': 6, 'fuzzy': 1, 'related': 0, 'none': 32}.
+Of the covered concepts, 16 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 7 | 7 | 100.0% |
+| cardiovascular | 9 | 10 | 90.0% |
 | coagulation | 1 | 1 | 100.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 1 | 1 | 100.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 0 | 2 | 0.0% |
+| metabolic | 1 | 3 | 33.3% |
+| neurological | 0 | 3 | 0.0% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 2 | 2 | 100.0% |
-| respiratory | 1 | 4 | 25.0% |
+| renal | 4 | 6 | 66.7% |
+| respiratory | 5 | 11 | 45.5% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -2388,27 +2388,44 @@ Of the covered concepts, 10 map to leaf classes and 0 take part in a class relat
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | none |  |  |
+| Delirium | none |  |  |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | none |  |  |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | exact | Peripheral oxygen saturation | yes |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | exact | Mechanical ventilation | yes |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | core | Platelet Count measurement | yes |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | core | Bilirubin Measurement | no |
+| Non-invasive ventilation | exact | Non-Invasive Ventilation | no |
+| Continuous positive airway pressure | exact | Continuous Positive Airway Pressure | yes |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | exact | Extracorporeal Membrane Oxygenation | yes |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | exact | Mean Arterial Pressure | yes |
-| Dopamine | exact | Dopamine | yes |
-| Dobutamine | exact | Dobutamine | yes |
-| Epinephrine | exact | Epinephrine | no |
 | Norepinephrine | exact | Norepinephrine | yes |
+| Epinephrine | exact | Epinephrine | no |
+| Dopamine | exact | Dopamine | yes |
 | Vasopressor | exact | vasopressor | no |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | none |  |  |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | exact | Inotropic agent | no |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | fuzzy | Intra-Aortic Balloon Pumping | yes |
+| Left ventricular assist device | exact | Left ventricular assist device | yes |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | core | Bilirubin Measurement | no |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | core | Serum creatinine level | yes |
 | Urine output | exact | Diuresis | yes |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | exact | Renal Replacement Therapy | no |
+| Serum potassium | core | Serum potassium measurement | yes |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | core | Bicarbonate measurement | yes |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | core | Platelet Count measurement | yes |
 | qSOFA score | none |  |  |
 | Respiratory rate | exact | Respiratory rate | yes |
 | Altered mentation | none |  |  |

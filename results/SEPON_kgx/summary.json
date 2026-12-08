@@ -1,6 +1,6 @@
 {
   "ontology": "SEPON",
-  "source": "KGX:/tmp/kgcache/kgx/SEPON",
+  "source": "KGX:.cache/kgx/SEPON",
   "structure": {
     "classes": 1912,
     "deprecated": 0,
@@ -389,23 +389,23 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
-        "exact": 14,
-        "core": 3,
+        "exact": 16,
+        "core": 4,
         "fuzzy": 2,
-        "related": 5,
-        "none": 14
+        "related": 7,
+        "none": 26
       },
-      "covered": 19,
-      "coverage": 0.5,
-      "covered_but_leaf": 16,
+      "covered": 22,
+      "coverage": 0.4,
+      "covered_but_leaf": 19,
       "covered_in_relations": 0,
       "by_category": {
         "cardiovascular": {
-          "covered": 4,
-          "total": 7,
-          "coverage": 0.571
+          "covered": 3,
+          "total": 10,
+          "coverage": 0.3
         },
         "coagulation": {
           "covered": 1,
@@ -428,14 +428,14 @@
           "coverage": 1.0
         },
         "metabolic": {
-          "covered": 1,
-          "total": 1,
-          "coverage": 1.0
+          "covered": 2,
+          "total": 3,
+          "coverage": 0.667
         },
         "neurological": {
           "covered": 1,
-          "total": 2,
-          "coverage": 0.5
+          "total": 3,
+          "coverage": 0.333
         },
         "organ dysfunction": {
           "covered": 0,
@@ -443,14 +443,14 @@
           "coverage": 0.0
         },
         "renal": {
-          "covered": 1,
-          "total": 2,
-          "coverage": 0.5
+          "covered": 2,
+          "total": 6,
+          "coverage": 0.333
         },
         "respiratory": {
-          "covered": 3,
-          "total": 4,
-          "coverage": 0.75
+          "covered": 5,
+          "total": 11,
+          "coverage": 0.455
         },
         "score": {
           "covered": 2,

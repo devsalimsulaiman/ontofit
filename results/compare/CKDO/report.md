@@ -42,29 +42,29 @@ Namespaces of classes:
 | http://clininf.eu/ckdo#Secondary_diagnoses | http://clininf.eu/ckdo#Diagnoses | 9 | 100.0% | 2 |
 | http://clininf.eu/ckdo#Dialysis | http://clininf.eu/ckdo#Procedures | 7 | 85.7% | 3 |
 | http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_haemodialysis | http://clininf.eu/ckdo#Complications_of_care | 7 | 100.0% | 2 |
-| http://clininf.eu/ckdo#Renal_transplant_procedure | http://clininf.eu/ckdo#Procedures | 5 | 100.0% | 2 |
 | http://clininf.eu/ckdo#Phosphate_binders | http://clininf.eu/ckdo#Medication | 5 | 100.0% | 2 |
+| http://clininf.eu/ckdo#Renal_transplant_procedure | http://clininf.eu/ckdo#Procedures | 5 | 100.0% | 2 |
 | http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Complications_associated_with_peritoneal_dialysis | http://clininf.eu/ckdo#Complications_of_care | 4 | 100.0% | 2 |
-| http://clininf.eu/ckdo#Renal_transplantation | http://clininf.eu/ckdo#Procedures | 3 | 100.0% | 2 |
 | http://clininf.eu/ckdo#Imaging | http://clininf.eu/ckdo#Investigations | 3 | 100.0% | 2 |
+| http://clininf.eu/ckdo#Renal_transplantation | http://clininf.eu/ckdo#Procedures | 3 | 100.0% | 2 |
 | http://clininf.eu/ckdo#Other_CKD_procedure | http://clininf.eu/ckdo#Procedures | 2 | 100.0% | 2 |
-| http://clininf.eu/ckdo#Renal_biopsy | http://clininf.eu/ckdo#Investigations | 2 | 100.0% | 2 |
-| http://clininf.eu/ckdo#Urinalysis | http://clininf.eu/ckdo#Investigations | 2 | 100.0% | 2 |
 | http://clininf.eu/ckdo#RRT_preparation | http://clininf.eu/ckdo#Process_of_care | 2 | 100.0% | 2 |
+| http://clininf.eu/ckdo#Renal_biopsy | http://clininf.eu/ckdo#Investigations | 2 | 100.0% | 2 |
 | http://clininf.eu/ckdo#Specialist_care | http://clininf.eu/ckdo#Process_of_care | 2 | 100.0% | 2 |
+| http://clininf.eu/ckdo#Urinalysis | http://clininf.eu/ckdo#Investigations | 2 | 100.0% | 2 |
 | http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Other_CKD_management_complications | http://clininf.eu/ckdo#Complications_of_care | 2 | 100.0% | 2 |
 | http://clininf.eu/ckdo#Management | http://clininf.eu/ckdo#Process_of_care | 1 | 100.0% | 2 |
-| http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
-| http://clininf.eu/ckdo#Renal_transplant_graft_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
-| http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
-| http://clininf.eu/ckdo#Persistant_proteinuria | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
 | http://clininf.eu/ckdo#Dialysis_fistula_or_graft_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
+| http://clininf.eu/ckdo#Dialysis_tunnelled_venous_catheter_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
 | http://clininf.eu/ckdo#History_of_CKD | http://clininf.eu/ckdo#Past_medical_history | 0 | n/a | 1 |
 | http://clininf.eu/ckdo#History_of_renal_transplantation | http://clininf.eu/ckdo#Past_medical_history | 0 | n/a | 1 |
 | http://clininf.eu/ckdo#Monitoring_of_CKD | http://clininf.eu/ckdo#Process_of_care | 0 | n/a | 1 |
-| http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate | http://clininf.eu/ckdo#Medication | 0 | n/a | 1 |
-| http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Erythropoeitin_therapy | http://clininf.eu/ckdo#Medication | 0 | n/a | 1 |
+| http://clininf.eu/ckdo#Peritoneal_dialysis_catheter_(Tenchkoff_catheter)_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
+| http://clininf.eu/ckdo#Persistant_proteinuria | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
+| http://clininf.eu/ckdo#Renal_transplant_graft_in_situ | http://clininf.eu/ckdo#Clinical_examination_findings | 0 | n/a | 1 |
 | http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#1α-Hydroxycholecalciferol | http://clininf.eu/ckdo#Medication | 0 | n/a | 1 |
+| http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Erythropoeitin_therapy | http://clininf.eu/ckdo#Medication | 0 | n/a | 1 |
+| http://www.semanticweb.org/nic/ontologies/2017/0/untitled-ontology-14#Sodium_bicarbonate | http://clininf.eu/ckdo#Medication | 0 | n/a | 1 |
 
 ### Hollow categories (leaf classes near the top whose sibling categories have content): 27
 
@@ -107,21 +107,21 @@ Not assessed: the input format (KGX) does not carry definitions or synonyms reli
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 0/38 (0.0%) before manual adjudication. Tiers: {'exact': 0, 'core': 0, 'fuzzy': 0, 'related': 0, 'none': 38}.
+Candidate coverage 0/55 (0.0%) before manual adjudication. Tiers: {'exact': 0, 'core': 0, 'fuzzy': 0, 'related': 0, 'none': 55}.
 Of the covered concepts, 0 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 0 | 7 | 0.0% |
+| cardiovascular | 0 | 10 | 0.0% |
 | coagulation | 0 | 1 | 0.0% |
 | condition | 0 | 2 | 0.0% |
 | infection | 0 | 3 | 0.0% |
 | liver | 0 | 1 | 0.0% |
-| metabolic | 0 | 1 | 0.0% |
-| neurological | 0 | 2 | 0.0% |
+| metabolic | 0 | 3 | 0.0% |
+| neurological | 0 | 3 | 0.0% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 0 | 2 | 0.0% |
-| respiratory | 0 | 4 | 0.0% |
+| renal | 0 | 6 | 0.0% |
+| respiratory | 0 | 11 | 0.0% |
 | score | 0 | 10 | 0.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -138,27 +138,44 @@ Of the covered concepts, 0 map to leaf classes and 0 take part in a class relati
 | SOFA score | none |  |  |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | none |  |  |
+| Delirium | none |  |  |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | none |  |  |
 | Arterial partial pressure of oxygen | none |  |  |
 | Fraction of inspired oxygen | none |  |  |
-| PaO2/FiO2 ratio | none |  |  |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | none |  |  |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | none |  |  |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | none |  |  |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | none |  |  |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | none |  |  |
+| Extracorporeal membrane oxygenation | none |  |  |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | none |  |  |
-| Dopamine | none |  |  |
-| Dobutamine | none |  |  |
-| Epinephrine | none |  |  |
 | Norepinephrine | none |  |  |
+| Epinephrine | none |  |  |
+| Dopamine | none |  |  |
 | Vasopressor | none |  |  |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | none |  |  |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | none |  |  |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | none |  |  |
 | Urine output | none |  |  |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | none |  |  |
+| Serum potassium | none |  |  |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | none |  |  |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | none |  |  |
 | qSOFA score | none |  |  |
 | Respiratory rate | none |  |  |
 | Altered mentation | none |  |  |

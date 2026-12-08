@@ -1,6 +1,6 @@
 {
   "ontology": "CMO",
-  "source": "KGX:/tmp/kgcache/kgx/CMO",
+  "source": "KGX:.cache/kgx/CMO",
   "structure": {
     "classes": 4206,
     "deprecated": 0,
@@ -363,12 +363,12 @@
         "max_depth": 2
       },
       {
-        "id": "CMO:0002134",
-        "label": "vocalization measurement",
-        "root": "clinical measurement",
+        "id": "CMO:0004039",
+        "label": "CA1 field of hippocampus ribonucleic acid level",
+        "root": "hippocampus proper ribonucleic acid level",
         "descendants": 2,
-        "leaf_share": 0.5,
-        "max_depth": 3
+        "leaf_share": 1.0,
+        "max_depth": 2
       },
       {
         "id": "CMO:0003735",
@@ -379,20 +379,20 @@
         "max_depth": 7
       },
       {
-        "id": "CMO:0004039",
-        "label": "CA1 field of hippocampus ribonucleic acid level",
-        "root": "hippocampus proper ribonucleic acid level",
-        "descendants": 2,
-        "leaf_share": 1.0,
-        "max_depth": 2
-      },
-      {
         "id": "CMO:0004069",
         "label": "striatum ribonucleic acid level",
         "root": "telencephalon ribonucleic acid level",
         "descendants": 2,
         "leaf_share": 1.0,
         "max_depth": 2
+      },
+      {
+        "id": "CMO:0002134",
+        "label": "vocalization measurement",
+        "root": "clinical measurement",
+        "descendants": 2,
+        "leaf_share": 0.5,
+        "max_depth": 3
       },
       {
         "id": "CMO:0000715",
@@ -403,57 +403,9 @@
         "max_depth": 2
       },
       {
-        "id": "CMO:0001820",
-        "label": "duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area",
-        "root": "calculated weight of islet beta cells in duodenal region of pancreas",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "CMO:0001821",
-        "label": "splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area",
-        "root": "calculated weight of islet beta cells in splenic region of pancreas",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "CMO:0002136",
-        "label": "tameness/aggressiveness composite score",
-        "root": "calculated voluntary body movement measurement",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 3
-      },
-      {
-        "id": "CMO:0003318",
-        "label": "diencephalon ribonucleic acid level",
-        "root": "forebrain ribonucleic acid level",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "CMO:0003930",
-        "label": "hypothalamus ribonucleic acid level",
-        "root": "forebrain ribonucleic acid level",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "CMO:0004142",
-        "label": "ventral tegmental area ribonucleic acid level",
-        "root": "midbrain ribonucleic acid level",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "CMO:0003331",
-        "label": "substantia nigra ribonucleic acid level",
-        "root": "midbrain ribonucleic acid level",
+        "id": "CMO:0004140",
+        "label": "CA3 field of hippocampus ribonucleic acid level",
+        "root": "hippocampus proper ribonucleic acid level",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -467,9 +419,33 @@
         "max_depth": 1
       },
       {
-        "id": "CMO:0003668",
-        "label": "retinal inner nuclear layer thickness",
-        "root": "retinal inner layer thickness",
+        "id": "CMO:0004131",
+        "label": "dentate gyrus of hippocampal formation ribonucleic acid level",
+        "root": "hippocampal formation ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003318",
+        "label": "diencephalon ribonucleic acid level",
+        "root": "forebrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0001820",
+        "label": "duodenal region pancreatic beta cell weight calculated as the product of pancreas duodenal region weight and corresponding beta cell fractional area",
+        "root": "calculated weight of islet beta cells in duodenal region of pancreas",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003930",
+        "label": "hypothalamus ribonucleic acid level",
+        "root": "forebrain ribonucleic acid level",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -491,14 +467,6 @@
         "max_depth": 1
       },
       {
-        "id": "CMO:0004140",
-        "label": "CA3 field of hippocampus ribonucleic acid level",
-        "root": "hippocampus proper ribonucleic acid level",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
         "id": "CMO:0004133",
         "label": "prefrontal cortex ribonucleic acid level",
         "root": "frontal cortex ribonucleic acid level",
@@ -515,17 +483,49 @@
         "max_depth": 1
       },
       {
-        "id": "CMO:0004131",
-        "label": "dentate gyrus of hippocampal formation ribonucleic acid level",
-        "root": "hippocampal formation ribonucleic acid level",
+        "id": "CMO:0003668",
+        "label": "retinal inner nuclear layer thickness",
+        "root": "retinal inner layer thickness",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
       },
       {
+        "id": "CMO:0001821",
+        "label": "splenic region pancreatic beta cell weight calculated as the product of pancreas splenic region weight and corresponding beta cell fractional area",
+        "root": "calculated weight of islet beta cells in splenic region of pancreas",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0003331",
+        "label": "substantia nigra ribonucleic acid level",
+        "root": "midbrain ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0002136",
+        "label": "tameness/aggressiveness composite score",
+        "root": "calculated voluntary body movement measurement",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 3
+      },
+      {
         "id": "CMO:0004160",
         "label": "ventral cochlear nucleus ribonucleic acid level",
         "root": "medulla oblongata ribonucleic acid level",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "CMO:0004142",
+        "label": "ventral tegmental area ribonucleic acid level",
+        "root": "midbrain ribonucleic acid level",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -1197,23 +1197,23 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
-        "exact": 4,
-        "core": 8,
+        "exact": 6,
+        "core": 10,
         "fuzzy": 0,
         "related": 0,
-        "none": 26
+        "none": 39
       },
-      "covered": 12,
-      "coverage": 0.316,
-      "covered_but_leaf": 2,
+      "covered": 16,
+      "coverage": 0.291,
+      "covered_but_leaf": 4,
       "covered_in_relations": 0,
       "by_category": {
         "cardiovascular": {
           "covered": 4,
-          "total": 7,
-          "coverage": 0.571
+          "total": 10,
+          "coverage": 0.4
         },
         "coagulation": {
           "covered": 1,
@@ -1236,13 +1236,13 @@
           "coverage": 1.0
         },
         "metabolic": {
-          "covered": 1,
-          "total": 1,
+          "covered": 3,
+          "total": 3,
           "coverage": 1.0
         },
         "neurological": {
           "covered": 0,
-          "total": 2,
+          "total": 3,
           "coverage": 0.0
         },
         "organ dysfunction": {
@@ -1251,14 +1251,14 @@
           "coverage": 0.0
         },
         "renal": {
-          "covered": 2,
-          "total": 2,
-          "coverage": 1.0
+          "covered": 3,
+          "total": 6,
+          "coverage": 0.5
         },
         "respiratory": {
-          "covered": 1,
-          "total": 4,
-          "coverage": 0.25
+          "covered": 2,
+          "total": 11,
+          "coverage": 0.182
         },
         "score": {
           "covered": 0,

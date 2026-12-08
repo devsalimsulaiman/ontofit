@@ -150,12 +150,12 @@ In the sidebar on the left:
 1. **Ontology.** The app audits one ontology at a time. Pick one of:
    - **OWL file**: upload a single OWL file (`.owl`, `.owx`, `.ofn`, `.rdf`, `.ttl`), for example the SEPON file from BioPortal. The box takes one file; to audit another, click the **x** next to the first file and upload the next one (or use `ontofit compare` from Part C).
    - **KGX build**: upload `NAME_nodes.tsv` in the **Nodes file** box and `NAME_edges.tsv` in the **Edges file** box.
-   - **BioPortal acronym**: type e.g. `SEPON` (needs internet).
+   - **BioPortal acronym**: type the ontology's BioPortal acronym, e.g. `SEPON` for the Sepsis Ontology (needs internet).
 
-   If something does not fit (a missing edges file, a nodes file in the edges box, a file that is not an ontology), a yellow note under **Run audit** says what to change.
+   If something does not fit (a missing edges file, a nodes file in the edges box, a file that is not an ontology), a pop-up in the middle of the screen says what to change. Click **OK** to close it.
 2. **Reference lists.** Sepsis-3, MIMIC-Sepsis and SSC 2026 are already selected. Click the **x** on a list to leave it out. You can also upload your own CSV lists (columns `concept_id,label,synonyms,category,role,source`; separate synonyms with `|`).
 3. **Metadata (optional).** Upload a YAML file such as `meta\SEPON.yaml` to fill in the FAIR checks (status, release date, publication...).
-4. Click **Run audit**. A spinner shows while it works (a few seconds for SEPON).
+4. Click **Run audit**. A spinner shows while it works (a few seconds for SEPON). When it finishes, a green pop-up shows the class count and the coverage of each list; an error shows in a red pop-up instead.
 
 ### D3. Read and download the results
 
@@ -180,4 +180,5 @@ Uploaded files stay on your computer. Running a new audit replaces the results o
 | The app's reference list box is empty | Start `ontofit gui` from inside the ontofit folder, or run `ontofit gui --refs-dir "C:\path\to\ontofit\refs"`. |
 | `Port 8501 is already in use` | Another app window is still running. Close it with Ctrl + C, or run `ontofit gui --port 8502`. |
 | `error: argument --refs: ... refs\*.csv` or no coverage files | In CMD, list each reference CSV by name instead of using `*`. |
+| "Acronym not found" | The pop-up lists the closest BioPortal acronyms; click one to fill it in, then **Run audit** again. The sepsis ontology is `SEPON`, not `SEPSIS`. |
 | Acronym audit fails with a network error | Check your internet connection, or download the files and upload them instead. |

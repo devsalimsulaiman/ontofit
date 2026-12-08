@@ -27,7 +27,7 @@ def _meta(source: str, meta_file: Path | None, cache: Path) -> dict:
         except Exception as e:  # network or not listed
             print(f"warning: no KG-BioPortal stats for {source}: {e}")
     if meta_file:
-        meta.update(yaml.safe_load(meta_file.read_text()) or {})
+        meta.update(yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {})
     return meta
 
 
@@ -51,7 +51,7 @@ def run_audit(source: str, refs: list[Path], out: Path, meta_file: Path | None =
     write_json(summary, out / "summary.json")
     write_csv(s["hollow_categories"], out / "hollow_categories.csv")
     write_csv(s["top_branches"], out / "top_branches.csv")
-    (out / "report.md").write_text(markdown(onto.name, s, hyg, ann, fair, covs))
+    (out / "report.md").write_text(markdown(onto.name, s, hyg, ann, fair, covs), encoding="utf-8")
     return summary
 
 

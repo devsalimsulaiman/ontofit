@@ -1,6 +1,6 @@
 {
   "ontology": "LABO",
-  "source": "KGX:/tmp/kgcache/kgx/LABO",
+  "source": "KGX:.cache/kgx/LABO",
   "structure": {
     "classes": 205,
     "deprecated": 0,
@@ -243,12 +243,12 @@
         "max_depth": 2
       },
       {
-        "id": "OBO:LABO_0000141",
-        "label": "upper bound inclusion specification",
-        "root": "range inclusion specification",
+        "id": "OBO:LABO_0000170",
+        "label": "range calculated data item",
+        "root": "calculated data item",
         "descendants": 2,
-        "leaf_share": 1.0,
-        "max_depth": 2
+        "leaf_share": 0.5,
+        "max_depth": 3
       },
       {
         "id": "OBO:LABO_0000154",
@@ -259,17 +259,33 @@
         "max_depth": 3
       },
       {
-        "id": "OBO:LABO_0000170",
-        "label": "range calculated data item",
-        "root": "calculated data item",
+        "id": "OBO:LABO_0000141",
+        "label": "upper bound inclusion specification",
+        "root": "range inclusion specification",
         "descendants": 2,
-        "leaf_share": 0.5,
-        "max_depth": 3
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:LABO_0000111",
+        "label": "laboratory test objective specification",
+        "root": "health care objective specification",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
       },
       {
         "id": "OBO:LABO_0000100",
         "label": "laboratory test reporting item",
         "root": "laboratory test reporting information",
+        "descendants": 1,
+        "leaf_share": 1.0,
+        "max_depth": 2
+      },
+      {
+        "id": "OBO:OPMI_0000096",
+        "label": "person last name",
+        "root": "person name",
         "descendants": 1,
         "leaf_share": 1.0,
         "max_depth": 2
@@ -291,20 +307,36 @@
         "max_depth": 2
       },
       {
-        "id": "OBO:OPMI_0000096",
-        "label": "person last name",
+        "id": "OBO:OPMI_0000100",
+        "label": "birth name",
         "root": "person name",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
       },
       {
-        "id": "OBO:LABO_0000111",
-        "label": "laboratory test objective specification",
-        "root": "health care objective specification",
-        "descendants": 1,
-        "leaf_share": 1.0,
-        "max_depth": 2
+        "id": "OBO:LABO_0000119",
+        "label": "has maximal value",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "RO:0002351",
+        "label": "has member",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000118",
+        "label": "has minimal value",
+        "root": "has part",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
       },
       {
         "id": "OBO:HADO_0000004",
@@ -315,41 +347,17 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:LABO_0000021",
-        "label": "laboratory test reporting group",
-        "root": "laboratory test reporting information",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:LABO_0000181",
-        "label": "laboratory test reporting item identifier",
-        "root": "laboratory test reporting information",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:LABO_0000101",
-        "label": "laboratory test status specification",
-        "root": "laboratory test reporting information",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:LABO_0000110",
-        "label": "laboratory test reporting item time specification",
-        "root": "laboratory test reporting information",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
         "id": "OBO:LABO_0000137",
         "label": "interval-notation range inclusion specification",
         "root": "range inclusion specification",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000161",
+        "label": "laboratory result-based calculated data item",
+        "root": "calculated data item",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -371,25 +379,41 @@
         "max_depth": 1
       },
       {
-        "id": "OBI:0001931",
-        "label": "scalar value specification",
-        "root": "value specification",
+        "id": "OBO:LABO_0000021",
+        "label": "laboratory test reporting group",
+        "root": "laboratory test reporting information",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
       },
       {
-        "id": "OBO:LABO_0000160",
-        "label": "ratio value specification",
-        "root": "value specification",
+        "id": "OBO:LABO_0000181",
+        "label": "laboratory test reporting item identifier",
+        "root": "laboratory test reporting information",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
       },
       {
-        "id": "OBO:LABO_0000161",
-        "label": "laboratory result-based calculated data item",
-        "root": "calculated data item",
+        "id": "OBO:LABO_0000110",
+        "label": "laboratory test reporting item time specification",
+        "root": "laboratory test reporting information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:LABO_0000101",
+        "label": "laboratory test status specification",
+        "root": "laboratory test reporting information",
+        "descendants": 0,
+        "leaf_share": null,
+        "max_depth": 1
+      },
+      {
+        "id": "OBO:OPMI_0000324",
+        "label": "person first and last name",
+        "root": "person name",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -397,22 +421,6 @@
       {
         "id": "OBO:OPMI_0000095",
         "label": "person first name",
-        "root": "person name",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:OPMI_0000100",
-        "label": "birth name",
-        "root": "person name",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:OPMI_0000097",
-        "label": "person middle name",
         "root": "person name",
         "descendants": 0,
         "leaf_share": null,
@@ -427,8 +435,8 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:OPMI_0000324",
-        "label": "person first and last name",
+        "id": "OBO:OPMI_0000097",
+        "label": "person middle name",
         "root": "person name",
         "descendants": 0,
         "leaf_share": null,
@@ -443,25 +451,17 @@
         "max_depth": 1
       },
       {
-        "id": "OBO:LABO_0000118",
-        "label": "has minimal value",
-        "root": "has part",
+        "id": "OBO:LABO_0000160",
+        "label": "ratio value specification",
+        "root": "value specification",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
       },
       {
-        "id": "RO:0002351",
-        "label": "has member",
-        "root": "has part",
-        "descendants": 0,
-        "leaf_share": null,
-        "max_depth": 1
-      },
-      {
-        "id": "OBO:LABO_0000119",
-        "label": "has maximal value",
-        "root": "has part",
+        "id": "OBI:0001931",
+        "label": "scalar value specification",
+        "root": "value specification",
         "descendants": 0,
         "leaf_share": null,
         "max_depth": 1
@@ -676,13 +676,13 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
         "exact": 0,
         "core": 0,
         "fuzzy": 0,
         "related": 1,
-        "none": 37
+        "none": 54
       },
       "covered": 0,
       "coverage": 0.0,
@@ -691,7 +691,7 @@
       "by_category": {
         "cardiovascular": {
           "covered": 0,
-          "total": 7,
+          "total": 10,
           "coverage": 0.0
         },
         "coagulation": {
@@ -716,12 +716,12 @@
         },
         "metabolic": {
           "covered": 0,
-          "total": 1,
+          "total": 3,
           "coverage": 0.0
         },
         "neurological": {
           "covered": 0,
-          "total": 2,
+          "total": 3,
           "coverage": 0.0
         },
         "organ dysfunction": {
@@ -731,12 +731,12 @@
         },
         "renal": {
           "covered": 0,
-          "total": 2,
+          "total": 6,
           "coverage": 0.0
         },
         "respiratory": {
           "covered": 0,
-          "total": 4,
+          "total": 11,
           "coverage": 0.0
         },
         "score": {

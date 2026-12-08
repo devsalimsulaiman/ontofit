@@ -97,7 +97,7 @@ def structure_metrics(onto: Ontology, placeholder_max_depth: int = 3) -> dict:
                 "leaf_share": round(len(lv) / len(desc), 3) if desc else None,
                 "max_depth": max((depth[x] for x in desc), default=depth[b]),
             })
-    branches.sort(key=lambda x: -x["descendants"])
+    branches.sort(key=lambda x: (-x["descendants"], x["label"], x["root"], x["id"]))  # stable across runs
 
     # Hollow categories: a leaf near the top whose siblings are themselves
     # categories (have children). It looks declared but never filled. Leaves
@@ -112,7 +112,7 @@ def structure_metrics(onto: Ontology, placeholder_max_depth: int = 3) -> dict:
         ({"id": c, "label": onto.label(c), "depth": depth[c],
           "parent": ", ".join(sorted(onto.label(p) for p in onto.parents.get(c, ())))}
          for c in leaves if hollow(c)),
-        key=lambda x: (x["depth"], x["parent"], x["label"]))
+        key=lambda x: (x["depth"], x["parent"], x["label"], x["id"]))
 
     ns = Counter(namespace(c) for c in classes)
     rel_preds = Counter(p for _, p, _ in onto.relations if p not in ("rdfs:domain", "rdfs:range"))

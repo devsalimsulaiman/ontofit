@@ -401,23 +401,23 @@
   ],
   "coverage": {
     "sepsis3_definition": {
-      "concepts": 38,
+      "concepts": 55,
       "tiers": {
-        "exact": 18,
+        "exact": 21,
         "core": 1,
         "fuzzy": 2,
-        "related": 4,
-        "none": 13
+        "related": 7,
+        "none": 24
       },
-      "covered": 21,
-      "coverage": 0.553,
-      "covered_but_leaf": 18,
+      "covered": 24,
+      "coverage": 0.436,
+      "covered_but_leaf": 21,
       "covered_in_relations": 0,
       "by_category": {
         "cardiovascular": {
-          "covered": 6,
-          "total": 7,
-          "coverage": 0.857
+          "covered": 5,
+          "total": 10,
+          "coverage": 0.5
         },
         "coagulation": {
           "covered": 1,
@@ -440,14 +440,14 @@
           "coverage": 1.0
         },
         "metabolic": {
-          "covered": 1,
-          "total": 1,
-          "coverage": 1.0
+          "covered": 2,
+          "total": 3,
+          "coverage": 0.667
         },
         "neurological": {
           "covered": 1,
-          "total": 2,
-          "coverage": 0.5
+          "total": 3,
+          "coverage": 0.333
         },
         "organ dysfunction": {
           "covered": 0,
@@ -455,14 +455,14 @@
           "coverage": 0.0
         },
         "renal": {
-          "covered": 1,
-          "total": 2,
-          "coverage": 0.5
+          "covered": 2,
+          "total": 6,
+          "coverage": 0.333
         },
         "respiratory": {
-          "covered": 3,
-          "total": 4,
-          "coverage": 0.75
+          "covered": 5,
+          "total": 11,
+          "coverage": 0.455
         },
         "score": {
           "covered": 2,

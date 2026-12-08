@@ -89,21 +89,21 @@ Namespaces of classes:
 
 ## Coverage: sepsis3_definition
 
-Candidate coverage 21/38 (55.3%) before manual adjudication. Tiers: {'exact': 18, 'core': 1, 'fuzzy': 2, 'related': 4, 'none': 13}.
-Of the covered concepts, 18 map to leaf classes and 0 take part in a class relation.
+Candidate coverage 24/55 (43.6%) before manual adjudication. Tiers: {'exact': 21, 'core': 1, 'fuzzy': 2, 'related': 7, 'none': 24}.
+Of the covered concepts, 21 map to leaf classes and 0 take part in a class relation.
 
 | Category | Covered | Total | Coverage |
 |---|---|---|---|
-| cardiovascular | 6 | 7 | 85.7% |
+| cardiovascular | 5 | 10 | 50.0% |
 | coagulation | 1 | 1 | 100.0% |
 | condition | 2 | 2 | 100.0% |
 | infection | 1 | 3 | 33.3% |
 | liver | 1 | 1 | 100.0% |
-| metabolic | 1 | 1 | 100.0% |
-| neurological | 1 | 2 | 50.0% |
+| metabolic | 2 | 3 | 66.7% |
+| neurological | 1 | 3 | 33.3% |
 | organ dysfunction | 0 | 1 | 0.0% |
-| renal | 1 | 2 | 50.0% |
-| respiratory | 3 | 4 | 75.0% |
+| renal | 2 | 6 | 33.3% |
+| respiratory | 5 | 11 | 45.5% |
 | score | 2 | 10 | 20.0% |
 | temporal | 0 | 1 | 0.0% |
 | treatment | 0 | 1 | 0.0% |
@@ -120,27 +120,44 @@ Of the covered concepts, 18 map to leaf classes and 0 take part in a class relat
 | SOFA score | exact | Sequential Organ Failure Assessment | yes |
 | Baseline SOFA score | none |  |  |
 | Increase in SOFA score of 2 points or more | none |  |  |
+| Brain SOFA subscore | none |  |  |
+| Glasgow Coma Scale | exact | Glasgow Coma Scale | yes |
+| Delirium | related | Delirium Assessment | no |
 | Respiratory SOFA subscore | none |  |  |
+| PaO2/FiO2 ratio | fuzzy | Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement | yes |
 | Arterial partial pressure of oxygen | exact | Partial Pressure of Oxygen Measurement | yes |
 | Fraction of inspired oxygen | related | Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement | yes |
-| PaO2/FiO2 ratio | fuzzy | Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement | yes |
+| SpO2/FiO2 ratio | none |  |  |
+| Peripheral oxygen saturation | exact | Oxygen Saturation | yes |
+| Advanced respiratory support | none |  |  |
 | Mechanical ventilation | fuzzy | Invasive Mechanical Ventilator | yes |
-| Coagulation SOFA subscore | none |  |  |
-| Platelet count | exact | Platelet Count | yes |
-| Liver SOFA subscore | none |  |  |
-| Total bilirubin | exact | Total Bilirubin Measurement | yes |
+| Non-invasive ventilation | none |  |  |
+| Continuous positive airway pressure | none |  |  |
+| High-flow nasal cannula | related | High Flow Oxygen Nnasal Cannula | yes |
+| Extracorporeal membrane oxygenation | exact | Extracorporeal Membrane Oxygenation | yes |
 | Cardiovascular SOFA subscore | none |  |  |
 | Mean arterial pressure | exact | Mean Arterial Pressure | yes |
-| Dopamine | exact | Dopamin, DL- | yes |
-| Dobutamine | exact | Dobutamine | yes |
-| Epinephrine | exact | Therapeutic Epinephrine | yes |
 | Norepinephrine | exact | Norepinephrine, DL- | yes |
+| Epinephrine | exact | Therapeutic Epinephrine | yes |
+| Dopamine | exact | Dopamin, DL- | yes |
 | Vasopressor | exact | Vasopressor | no |
-| Central nervous system SOFA subscore | none |  |  |
-| Glasgow Coma Scale | exact | Glasgow Coma Scale | yes |
-| Renal SOFA subscore | none |  |  |
+| Inotrope | none |  |  |
+| Mechanical circulatory support | none |  |  |
+| Intra-aortic balloon pump | none |  |  |
+| Left ventricular assist device | none |  |  |
+| Liver SOFA subscore | none |  |  |
+| Total bilirubin | exact | Total Bilirubin Measurement | yes |
+| Kidney SOFA subscore | none |  |  |
 | Serum creatinine | core | Serum Creatinine Measurement | yes |
 | Urine output | none |  |  |
+| Oliguria | none |  |  |
+| Anuria | none |  |  |
+| Renal replacement therapy | related | Hemodialysis Clearance | yes |
+| Serum potassium | exact | Potassium Measurement | yes |
+| Arterial pH | none |  |  |
+| Serum bicarbonate | exact | Serum Bicarbonate | yes |
+| Hemostasis SOFA subscore | none |  |  |
+| Platelet count | exact | Platelet Count | yes |
 | qSOFA score | exact | Quick Sequential Organ Failure Assessment | yes |
 | Respiratory rate | exact | Respiratory Rate | yes |
 | Altered mentation | none |  |  |

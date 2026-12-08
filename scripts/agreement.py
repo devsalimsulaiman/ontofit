@@ -58,7 +58,7 @@ def main(pa, pb, out=None):
     if k is not None:
         print(f"Overall kappa {k:.2f} on {len(allA)} rows; {len(disagree)} disagreements")
     if out:
-        with open(out, "w", newline="") as fh:
+        with open(out, "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=["sheet", "id", "concept", "A", "B"])
             w.writeheader()
             w.writerows(disagree)
