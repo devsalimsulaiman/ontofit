@@ -53,11 +53,14 @@ def test_materialise_tar_gz(tmp_path):
 
 
 @pytest.mark.parametrize("files, msg", [
-    ([], "no file"),
-    ([("notes.docx", b"x")], "not an OWL"),
-    ([("toy_nodes.tsv", b"id\n")], "exactly one"),
-    ([("a.owl", b""), ("b.owl", b"")], "one OWL file"),
-    ([("empty.zip", b"PK\x05\x06" + b"\0" * 18)], "holds no"),
+    ([], "upload an ontology"),
+    ([("notes.docx", b"x")], "not an ontology file"),
+    ([("toy_nodes.tsv", b"id\n")], "add the matching \\*_edges.tsv"),
+    ([("a.owl", b""), ("b.owl", b"")], "one OWL file at a time. You uploaded 2: a.owl, b.owl"),
+    ([("a.owl", b""), ("x_nodes.tsv", b""), ("x_edges.tsv", b"")], "not both"),
+    ([("a_nodes.tsv", b""), ("a_edges.tsv", b""), ("b_nodes.tsv", b""), ("b_edges.tsv", b"")],
+     "one KGX build at a time"),
+    ([("empty.zip", b"PK\x05\x06" + b"\0" * 18)], "does not contain"),
 ])
 def test_materialise_rejects(tmp_path, files, msg):
     with pytest.raises(UploadError, match=msg):
@@ -99,7 +102,7 @@ def test_app_starts_with_bundled_lists(monkeypatch):
     assert not at.exception
     picked = at.sidebar.multiselect[0].value
     assert set(picked) == {"sepsis3_definition", "mimic_sepsis_variables", "ssc2026_concepts"}
-    assert at.title[0].value == "ontofit"
+    assert at.sidebar.radio[0].options == ["OWL file", "KGX build", "BioPortal acronym"]
 
 
 def test_app_shows_results(monkeypatch, tmp_path):
@@ -122,5 +125,21 @@ def test_app_reports_missing_input(monkeypatch):
     monkeypatch.setenv("ONTOFIT_REFS", str(ROOT / "refs"))
     at = st_testing.AppTest.from_file(APP, default_timeout=60).run()
     at.sidebar.button[0].click().run()
-    assert any("Upload an ontology" in e.value for e in at.sidebar.error)
+    assert any("Upload an ontology" in e.value for e in at.sidebar.warning)
 
+
+
+def test_theme_matches_config_toml():
+    tomllib = pytest.importorskip("tomllib")  # Python 3.11+
+    from ontofit.cli import THEME
+
+    cfg = tomllib.loads((ROOT / ".streamlit" / "config.toml").read_text())["theme"]
+    flat = {k: v for k, v in cfg.items() if k != "sidebar"}
+    flat.update({f"sidebar.{k}": v for k, v in cfg["sidebar"].items()})
+    assert flat == THEME
+
+
+def test_logo_files_exist():
+    assets = ROOT / "src" / "ontofit" / "assets"
+    assert (assets / "logo.svg").read_text().startswith("<svg")
+    assert (assets / "icon.svg").read_text().startswith("<svg")

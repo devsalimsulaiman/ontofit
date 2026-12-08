@@ -79,6 +79,14 @@ def run_compare(sources: list[str], refs: list[Path], out: Path, cache: Path = P
     return rows
 
 
+# Medical blue theme for the app; kept in step with .streamlit/config.toml.
+THEME = {
+    "base": "light", "primaryColor": "#1F6FB2", "backgroundColor": "#FFFFFF",
+    "secondaryBackgroundColor": "#EEF4FA", "textColor": "#17324D", "linkColor": "#1F6FB2",
+    "sidebar.backgroundColor": "#E6F0FA", "sidebar.secondaryBackgroundColor": "#FFFFFF",
+}
+
+
 def run_gui(refs_dir: Path | None = None, port: int | None = None) -> int:
     """Start the Streamlit app (needs the ``gui`` extra)."""
     try:
@@ -92,6 +100,8 @@ def run_gui(refs_dir: Path | None = None, port: int | None = None) -> int:
         env["ONTOFIT_REFS"] = str(Path(refs_dir).resolve())
     cmd = [sys.executable, "-m", "streamlit", "run", str(Path(__file__).with_name("gui.py")),
            "--client.toolbarMode", "minimal", "--browser.gatherUsageStats", "false"]
+    for key, value in THEME.items():
+        cmd += [f"--theme.{key}", value]
     if port:
         cmd += ["--server.port", str(port)]
     return subprocess.call(cmd, env=env)

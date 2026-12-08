@@ -42,7 +42,7 @@ def _unpack(name: str, data: bytes) -> list[tuple[str, bytes]]:
                 if m.isfile() and _is_wanted(base) and not base.startswith("."):
                     out.append((base, tf.extractfile(m).read()))
     if not out:
-        raise UploadError(f"{name} holds no KGX *_nodes.tsv/*_edges.tsv or OWL file")
+        raise UploadError(f"{name} does not contain an OWL file or a KGX *_nodes.tsv/*_edges.tsv pair.")
     return out
 
 
@@ -50,7 +50,7 @@ def materialise(files: list[tuple[str, bytes]], workdir: Path) -> Path:
     """Write uploaded ``(file name, bytes)`` pairs under ``workdir`` and return
     the path to pass to ``load``: an OWL file, or a folder with a KGX pair."""
     if not files:
-        raise UploadError("no file uploaded")
+        raise UploadError("Please upload an ontology file first.")
     flat: list[tuple[str, bytes]] = []
     for name, data in files:
         name = Path(name).name
@@ -59,24 +59,33 @@ def materialise(files: list[tuple[str, bytes]], workdir: Path) -> Path:
         elif _is_wanted(name):
             flat.append((name, data))
         else:
-            raise UploadError(f"{name}: not an OWL/RDF file, a KGX TSV or an archive of them")
+            raise UploadError(f"{name} is not an ontology file. Upload an OWL file "
+                              f"({', '.join(sorted(OWL_SUFFIXES))}), a KGX *_nodes.tsv/*_edges.tsv pair, or a .zip of either.")
 
     nodes = [f for f in flat if f[0].lower().endswith("_nodes.tsv")]
     edges = [f for f in flat if f[0].lower().endswith("_edges.tsv")]
     owl = [f for f in flat if Path(f[0]).suffix.lower() in OWL_SUFFIXES]
+    if (nodes or edges) and owl:
+        raise UploadError("Please upload either one OWL file or one KGX build, not both. "
+                          "Remove the extra files and run again.")
     if nodes or edges:
-        if len(nodes) != 1 or len(edges) != 1:
-            raise UploadError("a KGX build needs exactly one *_nodes.tsv and one *_edges.tsv")
-        if owl:
-            raise UploadError("upload either a KGX pair or one OWL file, not both")
+        if len(nodes) > 1 or len(edges) > 1:
+            raise UploadError("Please upload one KGX build at a time: one *_nodes.tsv and one *_edges.tsv. "
+                              f"You uploaded: {', '.join(n for n, _ in nodes + edges)}.")
+        if not nodes or not edges:
+            have, need = ("nodes", "*_edges.tsv") if nodes else ("edges", "*_nodes.tsv")
+            raise UploadError(f"A KGX build has two files. Only the {have} file arrived; "
+                              f"please add the matching {need} as well.")
         stem = nodes[0][0][: -len("_nodes.tsv")]
         folder = Path(workdir) / (stem or "ontology")
         folder.mkdir(parents=True, exist_ok=True)
         for name, data in (nodes[0], edges[0]):
             (folder / name).write_bytes(data)
         return folder
-    if len(owl) != 1:
-        raise UploadError(f"expected one OWL file, got {len(owl)}")
+    if len(owl) > 1:
+        raise UploadError(f"Please upload one OWL file at a time. You uploaded {len(owl)}: "
+                          f"{', '.join(n for n, _ in owl)}. Audit them one after another, "
+                          "or use `ontofit compare` on the command line.")
     path = Path(workdir) / owl[0][0]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(owl[0][1])

@@ -1,0 +1,19 @@
+# Theme for the ontofit app. `ontofit gui` applies the same values from
+# THEME in src/ontofit/cli.py, so the app looks the same wherever it is started.
+[theme]
+base = "light"
+primaryColor = "#1F6FB2"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF4FA"
+textColor = "#17324D"
+linkColor = "#1F6FB2"
+
+[theme.sidebar]
+backgroundColor = "#E6F0FA"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

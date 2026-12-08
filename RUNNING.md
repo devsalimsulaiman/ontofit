@@ -137,7 +137,7 @@ cd /d "%USERPROFILE%\Documents\ontofit"
 ontofit gui
 ```
 
-Your browser opens http://localhost:8501 by itself. If it does not, open that address yourself. The first start may ask for an email address in CMD; just press **Enter** to skip. If Windows Firewall asks, you can click **Cancel**: the app only needs your own computer.
+Your browser opens http://localhost:8501 by itself, showing the ontofit logo and a light blue sidebar. If it does not, open that address yourself. The first start may ask for an email address in CMD; just press **Enter** to skip. If Windows Firewall asks, you can click **Cancel**: the app only needs your own computer.
 
 Keep the CMD window open while you use the app. To stop the app, click in the CMD window and press **Ctrl + C**.
 
@@ -147,12 +147,12 @@ Keep the CMD window open while you use the app. To stop the app, click in the CM
 
 In the sidebar on the left:
 
-1. **Ontology.** Leave **Upload a file** selected and drag in one of:
-   - an OWL file (`.owl`, `.owx`, `.ofn`, `.rdf`, `.ttl`), for example the SEPON file from BioPortal; or
-   - a KGX pair: both `NAME_nodes.tsv` and `NAME_edges.tsv` (select both at once); or
-   - a `.zip` or `.tar.gz` containing either of the above.
+1. **Ontology.** The app audits one ontology at a time. Pick one of:
+   - **OWL file**: upload a single OWL file (`.owl`, `.owx`, `.ofn`, `.rdf`, `.ttl`), for example the SEPON file from BioPortal. The box takes one file; to audit another, click the **x** next to the first file and upload the next one (or use `ontofit compare` from Part C).
+   - **KGX build**: upload `NAME_nodes.tsv` in the **Nodes file** box and `NAME_edges.tsv` in the **Edges file** box.
+   - **BioPortal acronym**: type e.g. `SEPON` (needs internet).
 
-   Or choose **BioPortal acronym** and type e.g. `SEPON` (needs internet).
+   If something does not fit (a missing edges file, a nodes file in the edges box, a file that is not an ontology), a yellow note under **Run audit** says what to change.
 2. **Reference lists.** Sepsis-3, MIMIC-Sepsis and SSC 2026 are already selected. Click the **x** on a list to leave it out. You can also upload your own CSV lists (columns `concept_id,label,synonyms,category,role,source`; separate synonyms with `|`).
 3. **Metadata (optional).** Upload a YAML file such as `meta\SEPON.yaml` to fill in the FAIR checks (status, release date, publication...).
 4. Click **Run audit**. A spinner shows while it works (a few seconds for SEPON).

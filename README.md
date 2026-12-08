@@ -1,5 +1,7 @@
 # ontofit
 
+<img src="src/ontofit/assets/logo.svg" alt="ontofit" width="220">
+
 Fitness-for-use audit of biomedical ontologies. Built for the SEPON (Sepsis Ontology) audit paper, but it works on any ontology in NCBO BioPortal.
 
 It reports four things:
@@ -27,7 +29,7 @@ ontofit gui                 # opens http://localhost:8501 in your browser
 
 ![The ontofit app showing coverage of the three sepsis reference lists](docs/gui.png)
 
-In the sidebar, upload an ontology (an OWL file, a KGX `*_nodes.tsv` + `*_edges.tsv` pair, or a `.zip`/`.tar.gz` of either) or type a BioPortal acronym, pick the reference lists (Sepsis-3, MIMIC-Sepsis and SSC 2026 are preselected; you can add your own CSVs), optionally add a metadata YAML, and press **Run audit**. The tabs show coverage per list with tier counts and the full match table, structure metrics with top branches and hollow categories, the FAIR metadata checks and the Markdown report. **Download all results** gives the same files the command line writes.
+In the sidebar, choose one ontology: upload one OWL file, or the nodes and edges files of one KGX build, or type a BioPortal acronym. Then pick the reference lists (Sepsis-3, MIMIC-Sepsis and SSC 2026 are preselected; you can add your own CSVs), optionally add a metadata YAML, and press **Run audit**. The tabs show coverage per list with tier counts and the full match table, structure metrics with top branches and hollow categories, the FAIR metadata checks and the Markdown report. **Download all results** gives the same files the command line writes.
 
 The app runs on your own computer: uploaded files are not sent anywhere. Only the acronym option goes online, to download the public KG-BioPortal build. Run `ontofit gui` from the ontofit folder so it finds `refs/`, or pass `--refs-dir`.
 

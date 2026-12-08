@@ -20,7 +20,7 @@ import streamlit as st
 from ontofit import __version__
 from ontofit.cli import run_audit
 from ontofit.coverage import COVERED, TIER_ORDER
-from ontofit.upload import ARCHIVE_SUFFIXES, OWL_SUFFIXES, UploadError, materialise, zip_folder
+from ontofit.upload import OWL_SUFFIXES, UploadError, materialise, zip_folder
 
 # Display names for the reference lists shipped in refs/.
 REF_NAMES = {
@@ -28,7 +28,17 @@ REF_NAMES = {
     "mimic_sepsis_variables": "MIMIC-Sepsis variables (Huang et al. 2025)",
     "ssc2026_concepts": "Surviving Sepsis Campaign 2026 (Prescott et al.)",
 }
-UPLOAD_TYPES = sorted({s.lstrip(".") for s in OWL_SUFFIXES} | {"tsv", "zip", "gz", "tgz"})
+OWL_TYPES = sorted(s.lstrip(".") for s in OWL_SUFFIXES)
+ASSETS = Path(__file__).with_name("assets")
+BLUE = "#1F6FB2"
+# The sidebar colour also lives in the theme (.streamlit/config.toml, `ontofit gui`);
+# this CSS keeps it when the app is started some other way.
+CSS = """
+<style>
+[data-testid="stSidebar"] { background-color: #E6F0FA; border-right: 1px solid #C9DCF0; }
+[data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color: #17456E; }
+</style>
+"""
 
 
 def refs_dir() -> Path | None:
@@ -80,17 +90,21 @@ def _run(source: str, ref_paths: list[Path], meta: tuple[str, bytes] | None, wor
 
 
 def sidebar() -> None:
-    st.sidebar.title("ontofit")
     st.sidebar.caption(f"Fitness-for-use audit of biomedical ontologies · v{__version__}")
 
     st.sidebar.header("1. Ontology")
-    mode = st.sidebar.radio("Source", ["Upload a file", "BioPortal acronym"], horizontal=True,
-                            label_visibility="collapsed")
+    mode = st.sidebar.radio("Source", ["OWL file", "KGX build", "BioPortal acronym"],
+                            label_visibility="collapsed",
+                            help="Audit one ontology at a time.")
     uploads, acronym = [], ""
-    if mode == "Upload a file":
-        uploads = st.sidebar.file_uploader(
-            "OWL file, KGX pair (*_nodes.tsv + *_edges.tsv), or a .zip/.tar.gz of either",
-            type=UPLOAD_TYPES, accept_multiple_files=True)
+    if mode == "OWL file":
+        f = st.sidebar.file_uploader("One OWL file (OWL/XML, functional syntax, RDF/XML or Turtle)",
+                                     type=OWL_TYPES, accept_multiple_files=False)
+        uploads = [f] if f else []
+    elif mode == "KGX build":
+        nodes = st.sidebar.file_uploader("Nodes file (NAME_nodes.tsv)", type=["tsv"], key="kgx_nodes")
+        edges = st.sidebar.file_uploader("Edges file (NAME_edges.tsv)", type=["tsv"], key="kgx_edges")
+        uploads = [f for f in (nodes, edges) if f]
     else:
         acronym = st.sidebar.text_input("Acronym", placeholder="e.g. SEPON",
                                         help="Downloads the KG-BioPortal KGX build (needs internet).").strip()
@@ -111,7 +125,7 @@ def sidebar() -> None:
     if not st.sidebar.button("Run audit", type="primary", width="stretch"):
         return
     if not uploads and not acronym:
-        st.sidebar.error("Upload an ontology or enter an acronym first.")
+        st.sidebar.warning("Upload an ontology or enter an acronym first.")
         return
     workdir = Path(tempfile.mkdtemp(prefix="ontofit-"))
     ref_paths = [shipped[s] for s in chosen]
@@ -129,7 +143,7 @@ def sidebar() -> None:
                 source, cache = acronym, Path.home() / ".cache" / "ontofit"
             _run(str(source), ref_paths, (meta.name, meta.getvalue()) if meta else None, workdir, cache)
     except UploadError as e:
-        st.sidebar.error(str(e))
+        st.sidebar.warning(str(e))
     except Exception as e:  # loader or network failure: show it, keep the app alive
         st.sidebar.error(f"Audit failed: {type(e).__name__}: {e}")
 
@@ -148,7 +162,8 @@ def show_coverage(summary: dict, out: Path) -> None:
             m[1].metric("Covered", c["covered"])
             m[2].metric("Coverage", "n/a" if c["coverage"] is None else f"{c['coverage'] * 100:.1f}%")
             m[3].metric("Covered but bare leaf", c["covered_but_leaf"])
-            st.bar_chart(pd.DataFrame({"concepts": [c["tiers"][t] for t in TIER_ORDER]}, index=TIER_ORDER))
+            st.bar_chart(pd.DataFrame({"concepts": [c["tiers"][t] for t in TIER_ORDER]}, index=TIER_ORDER),
+                         color=BLUE)
             cats = pd.DataFrame([{"category": k, **v} for k, v in c["by_category"].items()])
             if not cats.empty:
                 st.markdown("**By category**")
@@ -193,12 +208,13 @@ def show_structure(summary: dict, out: Path) -> None:
 def results() -> None:
     res = st.session_state.get("result")
     if not res:
-        st.title("ontofit")
+        st.image(str(ASSETS / "logo.svg"), width=260)
         st.markdown(
             "Audit how fit a biomedical ontology is for clinical use: structure, labels, FAIR metadata "
             "and coverage of reference concept lists.\n\n"
-            "1. In the sidebar, upload an ontology (OWL/XML, functional syntax, RDF/XML, Turtle, or a "
-            "KGX `*_nodes.tsv` + `*_edges.tsv` pair) or enter a BioPortal acronym.\n"
+            "1. In the sidebar, choose **OWL file** and upload one file (OWL/XML, functional syntax, "
+            "RDF/XML, Turtle), or **KGX build** and upload its `*_nodes.tsv` + `*_edges.tsv` pair, "
+            "or enter a BioPortal acronym. One ontology at a time.\n"
             "2. Pick the reference lists (Sepsis-3, MIMIC-Sepsis, SSC 2026, or your own CSV).\n"
             "3. Press **Run audit**.\n\n"
             "Uploaded files stay on this computer; nothing is sent anywhere unless you use an acronym, "
@@ -226,7 +242,9 @@ def results() -> None:
 
 
 def main() -> None:
-    st.set_page_config(page_title="ontofit", layout="wide")
+    st.set_page_config(page_title="ontofit", page_icon=str(ASSETS / "icon.svg"), layout="wide")
+    st.logo(str(ASSETS / "logo.svg"), icon_image=str(ASSETS / "icon.svg"), size="large")
+    st.markdown(CSS, unsafe_allow_html=True)
     sidebar()
     results()
 
