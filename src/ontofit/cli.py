@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import argparse
+import os
+import subprocess
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -76,6 +79,24 @@ def run_compare(sources: list[str], refs: list[Path], out: Path, cache: Path = P
     return rows
 
 
+def run_gui(refs_dir: Path | None = None, port: int | None = None) -> int:
+    """Start the Streamlit app (needs the ``gui`` extra)."""
+    try:
+        import streamlit  # noqa: F401
+    except ImportError:
+        print('The GUI needs Streamlit. Install it with:  pip install -e ".[gui]"', file=sys.stderr)
+        return 1
+    env = dict(os.environ)
+    refs_dir = refs_dir or (Path.cwd() / "refs" if (Path.cwd() / "refs").is_dir() else None)
+    if refs_dir:
+        env["ONTOFIT_REFS"] = str(Path(refs_dir).resolve())
+    cmd = [sys.executable, "-m", "streamlit", "run", str(Path(__file__).with_name("gui.py")),
+           "--client.toolbarMode", "minimal", "--browser.gatherUsageStats", "false"]
+    if port:
+        cmd += ["--server.port", str(port)]
+    return subprocess.call(cmd, env=env)
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="ontofit", description="Fitness-for-use audit of biomedical ontologies")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -90,7 +111,12 @@ def main(argv=None) -> None:
     c.add_argument("--refs", nargs="*", type=Path, default=[])
     c.add_argument("--out", type=Path, required=True)
     c.add_argument("--cache", type=Path, default=Path(".cache"))
+    g = sub.add_parser("gui", help="open the point-and-click app in your browser (needs the gui extra)")
+    g.add_argument("--refs-dir", type=Path, help="folder of reference CSVs (default: ./refs if present)")
+    g.add_argument("--port", type=int, help="port for the app (default 8501)")
     args = ap.parse_args(argv)
+    if args.cmd == "gui":
+        sys.exit(run_gui(args.refs_dir, args.port))
     if args.cmd == "audit":
         s = run_audit(args.source, args.refs, args.out, args.meta, args.cache)
         print(f"{s['ontology']}: {s['structure']['classes']} classes; report at {args.out / 'report.md'}")

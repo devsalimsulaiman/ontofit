@@ -12,11 +12,26 @@ It reports four things:
 ## Install
 
 ```bash
-pip install -e .            # Python 3.10+
-pip install -e ".[test]" && pytest
+pip install -e .            # Python 3.10+; command line only
+pip install -e ".[gui]"     # adds the point-and-click app (Streamlit)
+pip install -e ".[gui,test]" && pytest
 ```
 
-## Use
+New to Python, or on Windows? [RUNNING.md](RUNNING.md) walks through every step, from installing Python to opening the app.
+
+## Point-and-click app
+
+```bash
+ontofit gui                 # opens http://localhost:8501 in your browser
+```
+
+![The ontofit app showing coverage of the three sepsis reference lists](docs/gui.png)
+
+In the sidebar, upload an ontology (an OWL file, a KGX `*_nodes.tsv` + `*_edges.tsv` pair, or a `.zip`/`.tar.gz` of either) or type a BioPortal acronym, pick the reference lists (Sepsis-3, MIMIC-Sepsis and SSC 2026 are preselected; you can add your own CSVs), optionally add a metadata YAML, and press **Run audit**. The tabs show coverage per list with tier counts and the full match table, structure metrics with top branches and hollow categories, the FAIR metadata checks and the Markdown report. **Download all results** gives the same files the command line writes.
+
+The app runs on your own computer: uploaded files are not sent anywhere. Only the acronym option goes online, to download the public KG-BioPortal build. Run `ontofit gui` from the ontofit folder so it finds `refs/`, or pass `--refs-dir`.
+
+## Command line
 
 ```bash
 # Audit one ontology. SOURCE is a BioPortal acronym (downloads the KG-BioPortal KGX build),
