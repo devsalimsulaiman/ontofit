@@ -1,0 +1,9 @@
+# Fields read from https://bioportal.bioontology.org/ontologies/SEPON on 2026-12-07.
+# Version and license are taken from the ontology itself (OWL header: owl:versionInfo
+# "V1.0.0", no license annotation) or from KG-BioPortal's onto_stats.yaml for KGX input.
+audit_date: 2026-12-07
+status: alpha
+released: 2024-05-14
+contact: Zhang Chi (West China Hospital, Sichuan University)
+homepage: ""
+publication: ""
