@@ -1,0 +1,7 @@
+# Clean-environment test runs, 2026-12-29T16:46Z, Python 3.13.18, Linux x86_64 (local; not CI)
+## 1. Core install (requirements-lock.txt + .[test]); the GUI test module is skipped because Streamlit is not installed
+...............                                                          [100%]
+15 passed, 1 skipped in 0.15s
+## 2. With the optional GUI extra (.[gui,test]); GUI tests included
+............................................                             [100%]
+44 passed in 10.54s

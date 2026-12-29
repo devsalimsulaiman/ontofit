@@ -1,0 +1,271 @@
+id,label,depth,parent
+http://purl.org/cpr/patient-role,patient role,1,BFO:0000023
+OBO:PNADO_0000021,Elevation of hemidiaphragm,1,OGMS:0000017
+http://purl.bioontology.org/ontology/LNC/LA24772-8,Lactic acidosis in blood,1,OGMS:0000018
+HP:0001974,Leukocytosis,1,OGMS:0000018
+HP:0001873,Thrombocytopenia,1,OGMS:0000018
+http://purl.bioontology.org/ontology/SNOMEDCT/50415004,Moderate pain,1,OGMS:0000085
+OBO:PNADO_0001174,History of exposure to bat or bird dropping,1,Patient infection exposure
+OBO:PNADO_0001173,History of exposure to birds,1,Patient infection exposure
+OBO:PNADO_0001170,History of exposure to rabbits,1,Patient infection exposure
+OBO:PNADO_0001176,History of hotel stay,1,Patient infection exposure
+OBO:PNADO_0000038,Household contact,1,Patient infection exposure
+OBO:PNADO_0000831,Infectious contact,1,Patient infection exposure
+OBO:PNADO_0000832,Invasive mechanical ventilation,1,Patient infection exposure
+OBO:PNADO_0000039,Workplace contact,1,Patient infection exposure
+HP:0046507,Bradypnea,2,Abnormal pulmonary examination
+OBO:PNADO_0000230,Increased work of breathing,2,Abnormal pulmonary examination
+OBO:PNADO_0000232,Panting respiration,2,Abnormal pulmonary examination
+http://purl.bioontology.org/ontology/SNOMEDCT/71420008,Central venous pressure,2,Blood pressure
+http://purl.bioontology.org/ontology/SNOMEDCT/129899009,Blood pressure alteration,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/12763006,"Decreased blood pressure, not hypotension",2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/55973006,Decreased pulmonary arterial wedge pressure,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/24184005,Elevated blood pressure,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/392571003,Finding of arterial pulse pressure,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/301141002,Finding of pulmonary arterial pressure,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/301140001,Finding of systemic arterial pressure,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/9027003,Normal pulmonary arterial wedge pressure,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/163020007,O/E - blood pressure reading,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/707304009,Post exercise systolic blood pressure response normal,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/702817009,Prehypertension,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/102584008,Unequal blood pressure in arms,2,Blood pressure finding
+http://purl.bioontology.org/ontology/SNOMEDCT/366161004,Venous pressure - finding,2,Blood pressure finding
+HP:0005110,Atrial fibrillation,2,Cardiovascular disease
+http://purl.bioontology.org/ontology/SNOMEDCT/42343007,Congestive heart failure,2,Cardiovascular disease
+HP:0100584,Endocarditis,2,Cardiovascular disease
+http://purl.bioontology.org/ontology/SNOMEDCT/3238004,Pericarditis,2,Cardiovascular disease
+HP:0100806,Sepsis,2,Cardiovascular disease
+HP:0003095,Septic arthritis,2,Cardiovascular disease
+DOID:3393,coronary artery disease,2,Cardiovascular disease
+OBO:PNADO_0000009,Cardiopulmonary,2,"Cardiovascular disease, lung disease"
+http://purl.bioontology.org/ontology/SNOMEDCT/397669002,Age,2,General clinical finding
+http://purl.bioontology.org/ontology/LNC/LP35925-4,Body mass index,2,General clinical finding
+OBO:PNADO_0000844,Date of birth,2,General clinical finding
+OBO:PNADO_0000846,Gender finding,2,General clinical finding
+OBO:PNADO_0000847,Height finding,2,General clinical finding
+OBO:PNADO_0000845,Race and ethnicity information,2,General clinical finding
+OBO:PNADO_0001139,Vaccination status,2,General clinical finding
+OBO:PNADO_0000849,Weight finding,2,General clinical finding
+OBO:PNADO_0000083,Blue face,2,General symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/162743000,Blue lips,2,General symptom
+HP:0025143,Chills,2,General symptom
+OBO:PNADO_0000035,Feeling cold,2,General symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/399017001,Heart rate on admission,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415755-0,Heart rate | Arterial system | General heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP416415-0,Heart rate | Arterial system | Heart rate taken in specific position,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415780-8,Heart rate | Arterial system | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP408317-8,Heart rate | Blood Postductal | Cardiopulmonary,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP408318-6,Heart rate | Blood Preductal | Cardiopulmonary,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415781-6,Heart rate | Capillary bed | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415782-4,Heart rate | Cardiac apex | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415787-3,Heart rate | Fetus | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415783-2,Heart rate | Heart | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415784-0,Heart rate | Intra arterial line | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415785-7,Heart rate | Peripheral artery | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415756-8,Heart rate | XXX | General heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP416416-8,Heart rate | XXX | Heart rate taken in specific position,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415786-5,Heart rate | XXX | Specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/LNC/LP415805-3,Heart rate | XXX | Timed specific heart rate,2,Heart rate
+http://purl.bioontology.org/ontology/SNOMEDCT/444981005,Resting heart rate,2,Heart rate
+IDO:0000596,Infectious agent,2,"Organism, Pathogen"
+http://purl.bioontology.org/ontology/SNOMEDCT/78603008,Biopsy of lung,2,Procedure
+http://purl.bioontology.org/ontology/SNOMEDCT/708065004,Pulse oximetry,2,Procedure
+http://purl.bioontology.org/ontology/SNOMEDCT/91602002,Thoracentesis,2,Procedure
+http://purl.bioontology.org/ontology/SNOMEDCT/258066000,Polymerase chain reaction,2,Respiratory tract specimen examination
+HP:0012827,Borderline,2,Severity
+HP:0012825,Mild,2,Severity
+HP:0012826,Moderate,2,Severity
+HP:0012829,Profound,2,Severity
+HP:0012828,Severe,2,Severity
+http://purl.bioontology.org/ontology/SNOMEDCT/73681006,Acinar,2,consolidation
+OBO:PNADO_0000797,Air alveologram,2,consolidation
+OBO:PNADO_0000794,Air bronchogram,2,consolidation
+OBO:PNADO_0000800,Airspace nodule,2,consolidation
+OBO:PNADO_0000796,Fluffy opacity,2,consolidation
+OBO:PNADO_0000793,Homogeneous opacity obscuring vessel,2,consolidation
+OBO:PNADO_0000795,Ill-defined,2,consolidation
+OBO:PNADO_0000798,Patchy opacity,2,consolidation
+http://radlex.org/RID/RID4851,arteriovenous fistula,2,fistula
+http://radlex.org/RID/RID4860,bronchoesophageal fistula,2,fistula
+http://radlex.org/RID/RID4845,colovesical fistula,2,fistula
+http://radlex.org/RID/RID4849,enterocutaneous fistula,2,fistula
+http://radlex.org/RID/RID4850,enteroenteric fistula,2,fistula
+http://radlex.org/RID/RID4848,enterovesical fistula,2,fistula
+http://radlex.org/RID/RID4847,perianal fistula,2,fistula
+http://radlex.org/RID/RID4858,perilymphatic fistula,2,fistula
+http://radlex.org/RID/RID4846,rectovaginal fistula,2,fistula
+http://radlex.org/RID/RID4844,rectovesical fistula,2,fistula
+http://radlex.org/RID/RID4859,tracheoesophageal fistula,2,fistula
+http://purl.bioontology.org/ontology/SNOMEDCT/195967001,Asthma,2,lung disease
+http://purl.bioontology.org/ontology/SNOMEDCT/50417007,Lower respiratory tract infection,2,lung disease
+OBO:PNADO_0000860,Multilobar disease,2,lung disease
+HP:0100598,Pulmonary edema,2,lung disease
+http://purl.bioontology.org/ontology/SNOMEDCT/398447004,Severe acute respiratory syndrome,2,lung disease
+OBO:PNADO_0000027,Severe structural lung disease,2,lung disease
+DOID:3770,pulmonary fibrosis,2,lung disease
+http://purl.bioontology.org/ontology/SNOMEDCT/16277007,Collapse,2,neurological and physiological symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/161898004,Falls,2,neurological and physiological symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/44169009,Loss of sense of smell,2,neurological and physiological symptom
+OBO:PNADO_0000541,Unconsciousness state,2,neurological and physiological symptom
+OBO:SYMP_0000021,delirium,2,neurological and physiological symptom
+OBO:PNADO_0000031,difficult to rouse,2,neurological and physiological symptom
+OBO:PNADO_0000682,Failure to thrive,2,"nutrition, metabolism, and development symptom"
+HP:0002902,Hyponatremia,2,"nutrition, metabolism, and development symptom"
+OBO:PNADO_0000679,Inability to drink,2,"nutrition, metabolism, and development symptom"
+OBO:PNADO_0000680,Inability to take oral medication,2,"nutrition, metabolism, and development symptom"
+http://radlex.org/RID/RID28531,ground-glass opacity,2,opacity
+http://radlex.org/RID/RID43413,juxtaphrenic peak,2,opacity
+http://radlex.org/RID/RID28532,parenchymal band,2,opacity
+http://radlex.org/RID/RID28533,parenchymal opacification,2,opacity
+http://radlex.org/RID/RID28534,pseudoplaque,2,opacity
+http://radlex.org/RID/RID46009,semi-consolidation,2,opacity
+http://radlex.org/RID/RID28536,subpleural curvilinear line,2,opacity
+http://purl.bioontology.org/ontology/SNOMEDCT/279084009,Chest discomfort,2,respiratory system and chest symptom
+OBO:PNADO_0000217,Focal chest signs,2,respiratory system and chest symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/62085005,Grunting respiration,2,respiratory system and chest symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/423662002,Respiratory secretion,2,respiratory system and chest symptom
+OBO:SYMP_0000517,hemoptysis,2,respiratory system and chest symptom
+http://purl.bioontology.org/ontology/SNOMEDCT/406128001,Mottling of skin,2,skin and integumentary tissue symptom
+OBO:PNADO_0000036,Pallor of skin,2,skin and integumentary tissue symptom
+OBO:SYMP_0000894,cold clammy skin,2,skin and integumentary tissue symptom
+OBO:PNADO_0000020,Breath sounds diffusely,3,Abnormal breath sound
+http://purl.bioontology.org/ontology/SNOMEDCT/58840004,Decreased breath sounds,3,Abnormal breath sound
+OBO:PNADO_0000013,Rhonchi,3,Abnormal breath sound
+http://purl.bioontology.org/ontology/SNOMEDCT/782971002,Bronchoalveolar lavage,3,Bronchoscopy
+OBO:PNADO_0000778,Bronchoscopic irrigation,3,Bronchoscopy
+http://purl.bioontology.org/ontology/SNOMEDCT/55198006,Bronchoscopy with biopsy,3,Bronchoscopy
+http://purl.bioontology.org/ontology/SNOMEDCT/173141004,Fiberoptic endoscopic aspiration of trachea,3,"Bronchoscopy, Procedure on trachea"
+HP:0100759,Clubbing of fingers,3,Clubbing
+HP:0100760,Clubbing of toes,3,Clubbing
+http://purl.bioontology.org/ontology/SNOMEDCT/300959008,Allergic cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/17986004,Barking cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/62427007,Bovine cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/20670007,Brassy cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/272039006,C/O - cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/68154008,Chronic cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/248589007,Clearing throat - hawking,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/46789001,Cough after eating,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/7142008,Cough at rest,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/19282004,Cough on exercise,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/123819004,Cough reflex absent,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/102580004,Cough suppression,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/248593001,Cough when swallowing,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/276314008,Coughing ineffective,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/289965001,Croupy cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/52673003,Decreased coughing,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/62618004,Early morning cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/301236000,Effective cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/161933007,Evening cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/366124008,Finding related to ability to cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/62731002,Increasing frequency of cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/161932002,Morning cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/769211009,No cough strength,3,Cough
+OBO:PNADO_0000015,Occasional cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/247410004,Painful cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/43025008,Paroxysmal cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/111962006,Postural cough,3,Cough
+OBO:PNADO_0000012,Recurrent cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/417850002,Respiratory tract congestion and cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/46802002,Smokers' cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/63000007,Spasmodic cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/248594007,Tracheal esophageal fistula cough,3,Cough
+http://purl.bioontology.org/ontology/SNOMEDCT/315246003,Unexplained cough,3,Cough
+HP:0002204,Pulmonary embolism,3,"Differential diagnosis for pneumonia, lung disease"
+DOID:1324,lung cancer,3,"Differential diagnosis for pneumonia, lung disease"
+http://purl.bioontology.org/ontology/SNOMEDCT/13791008,Asthenia,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/71674005,Cancer-related fatigue,3,Fatigue
+HP:0012432,Chronic fatigue,3,Fatigue
+HP:0033236,Cognitive fatigue,3,Fatigue
+HP:0012431,Episodic fatigue,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/420900006,Fatigue associated with AIDS,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/784317004,Fatigue due to chemotherapy,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/784318009,Fatigue due to radiation therapy,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/704369007,Fatigue due to treatment,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/161874006,Heavy feeling,3,Fatigue
+HP:0030973,Postexertional fatigue,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/442099003,Psychogenic fatigue,3,Fatigue
+OBO:SYMP_0000280,extreme fatigue,3,Fatigue
+OBO:SYMP_0000075,lethargy,3,Fatigue
+http://purl.bioontology.org/ontology/SNOMEDCT/7269287005,Hypothermia caused by anesthetic,3,Hypothermia
+http://purl.bioontology.org/ontology/SNOMEDCT/7123461000119109,Hypothermia not associated with low environmental temperature,3,Hypothermia
+http://purl.bioontology.org/ontology/SNOMEDCT/7398052002,Induced hypothermia,3,Hypothermia
+HP:0005964,Intermittent hypothermia,3,Hypothermia
+http://purl.bioontology.org/ontology/SNOMEDCT/332856005,Aspiration of trachea with lavage,3,Procedure on trachea
+http://purl.bioontology.org/ontology/SNOMEDCT/52176005,"Aspiration of trachea, percutaneous",3,Procedure on trachea
+http://purl.bioontology.org/ontology/SNOMEDCT/225715000,Endotracheal tube suction,3,Procedure on trachea
+http://purl.bioontology.org/ontology/SNOMEDCT/41360004,Nasotracheal aspiration,3,Procedure on trachea
+http://purl.bioontology.org/ontology/SNOMEDCT/232702005,Orotracheal suction,3,Procedure on trachea
+HP:0004885,Episodic respiratory distress,3,Respiratory distress
+HP:0030864,Intercostal retractions,3,Respiratory distress
+OBO:PNADO_0000032,Mild respiratory distress,3,Respiratory distress
+HP:0030863,Nasal flaring,3,Respiratory distress
+OBO:PNADO_0000238,Progressive respiratory distress,3,Respiratory distress
+OBO:PNADO_0000239,Severe respiratory distress,3,Respiratory distress
+HP:0040325,Bull's eye rash,3,Skin rash
+HP:0007417,Discoid lupus rash,3,Skin rash
+HP:0040186,Maculopapular exanthema,3,Skin rash
+HP:0025300,Malar rash,3,Skin rash
+HP:0012282,Morbilliform rash,3,Skin rash
+http://purl.bioontology.org/ontology/SNOMEDCT/42192008,Purulent sputum,3,Sputum production
+HP:0002876,Episodic tachypnea,3,Tachypnea
+OBO:PNADO_0000818,Streptococcus pneumoniae urinary antigen,3,Urine examination
+http://purl.bioontology.org/ontology/SNOMEDCT/408243000,Urinary pneumococcal antigen test,3,Urine examination
+http://purl.bioontology.org/ontology/SNOMEDCT/23971007,Acute vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/63722008,Chronic vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/38685005,Concealed vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/18773000,Cyclical vomiting syndrome,3,Vomiting
+HP:0002572,Episodic vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/45994004,Erotic vomiting,3,Vomiting
+HP:0025089,Feculent vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/49206006,Habit vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/236083006,Intermittent vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/16932000,Nausea and vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/424580008,Post-tussive vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/72245005,Postoperative vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/8579004,Projectile vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/37224001,Psychogenic vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/34923007,Self-induced vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/332982000,Uncontrollable vomiting,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/765480005,Vomiting co-occurrent and due to infectious disease,3,Vomiting
+OBO:PNADO_0000033,Vomiting everything,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/134021000119105,Vomiting fecal matter,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/225586007,Vomiting food,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/3094009,Vomiting in infants AND/OR children,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/90325002,Vomiting of pregnancy,3,Vomiting
+http://purl.bioontology.org/ontology/SNOMEDCT/14691000119108,Vomiting without nausea,3,Vomiting
+OBO:SYMP_0000887,Pel-Epstein fever,3,fever
+OBO:SYMP_0000207,afebrile,3,fever
+OBO:SYMP_0000888,continuous fever,3,fever
+OBO:SYMP_0000243,cyclic fever,3,fever
+OBO:SYMP_0000880,prolonged fever,3,fever
+OBO:SYMP_0000890,relapsing fever,3,fever
+OBO:SYMP_0000889,remittent fever,3,fever
+OBO:SYMP_0000671,sudden onset of fever,3,fever
+OBO:SYMP_0000878,transient fever,3,fever
+IDO:0000623,communicability,3,infectious disposition
+IDO:0000406,opportunistic infectious disposition,3,infectious disposition
+IDO:0000407,primary infectious disposition,3,infectious disposition
+http://purl.bioontology.org/ontology/SNOMEDCT/249489001,Choking,3,nervous system symptom
+OBO:PNADO_0000023,Severe obstructive lung disease,3,obstructive lung disease
+http://purl.bioontology.org/ontology/SNOMEDCT/50804000,Catarrhal pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/471272001,Cavitary pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/102361000119104,Chronic pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/123591006,Confluent pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/78895009,Congenital pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/123590007,Focal pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/7063008,Gangrenous pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/72656004,Granulomatous pneumonia,3,pneumonia
+OBO:PNADO_0001231,Healthcare associated pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/233617005,Hemorrhagic pneumonia,3,pneumonia
+OBO:PNADO_0000030,Multifocal pneumonia,3,pneumonia
+OBO:PNADO_0000026,Multilobar pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/68409003,Organized pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/55679008,Peribronchial pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/421671002,Pneumonia associated with AIDS,3,pneumonia
+OBO:PNADO_0000029,Polymicrobial pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/371072008,Postobstructive pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/699014000,Recurrent pneumonia,3,pneumonia
+OBO:PNADO_0001230,Slowly resolving pneumonia,3,pneumonia
+http://purl.bioontology.org/ontology/SNOMEDCT/429271009,Ventilator associated pneumonia,3,pneumonia
+DOID:14319,pleuropneumonia,3,pneumonia
+DOID:551,toxic pneumonitis,3,pneumonia

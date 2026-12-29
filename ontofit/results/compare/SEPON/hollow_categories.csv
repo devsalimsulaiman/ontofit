@@ -1,0 +1,29 @@
+id,label,depth,parent
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Prediction_of_Response_to_Therapy,Prediction of Response to Therapy,2,Prognostic Procedure
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Sepsis_Prognosis,Prognostic Prediction,2,Prognostic Procedure
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Contact_Tracing,Contact Tracing,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Disease_Notification,Disease Notification,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Fumigation,Fumigation,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Mandatory_Testing,Mandatory Testing,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Pest_Control,Pest Control,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Physical_Distancing,Physical Distancing,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Quarantine,Quarantine,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Sanitation,Sanitation,2,Public Health Practice
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Uninsured_Medical_Expenses,Medical Costs,2,Therapeutic Procedure
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Adult_Sepsis,Adult Sepsis,3,Age Subtype
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Paediatric_Sepsis,Pediatric Sepsis,3,Age Subtype
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Diagnostic_Factor,Diagnostic Factor,3,Clinical Assessment Indicator
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Global_Burden_of_Disease,Global Burden of Disease,3,Epidemiology
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Trauma,Trauma,3,Exogenous Etiology
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Blood_Safety,Blood Safety,3,Infection Control
+"http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Infection_Control,_Dental","Infection Control, Dental",3,Infection Control
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Patient_Isolation,Patient Isolation,3,Infection Control
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Cell_Culture_Procedure,Cell Culture Procedure,3,Laboratory Test
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Immunology_Test,Immunology Test,3,Laboratory Test
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Microbiology_Test,Microbiology Test,3,Laboratory Test
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Immunophenotype,Immunophenotype,3,Phenotype
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Inflammatory_Phenotype,Inflammatory Phenotype,3,Phenotype
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Leukocyte_Phenotyping,Leukocyte Phenotyping,3,Phenotype
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#First_Aid,First Aid,3,Therapy
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Management_of_Body_Temperature,Management of Body Temperature,3,Therapy
+http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Water-Electrolyte_Balance,Water-Electrolyte Balance,3,Therapy

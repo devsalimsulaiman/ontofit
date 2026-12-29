@@ -1,0 +1,332 @@
+{
+ "agreement": {
+  "Sepsis-3": {
+   "tool_proposed_matches": {
+    "n": 31,
+    "agreement": 0.742,
+    "kappa": 0.21,
+    "kappa_95ci_bootstrap": [
+     0.0,
+     0.49
+    ],
+    "pabak": 0.68,
+    "gwet_ac1": 0.72
+   },
+   "first_pass_overall": {
+    "n": 50,
+    "agreement": 0.5,
+    "kappa": 0.31,
+    "kappa_95ci_bootstrap": [
+     0.21,
+     0.42
+    ],
+    "pabak": 0.38,
+    "gwet_ac1": 0.4
+   }
+  },
+  "MIMIC-Sepsis": {
+   "tool_proposed_matches": {
+    "n": 51,
+    "agreement": 0.686,
+    "kappa": 0.09,
+    "kappa_95ci_bootstrap": [
+     -0.13,
+     0.34
+    ],
+    "pabak": 0.61,
+    "gwet_ac1": 0.66
+   },
+   "first_pass_overall": {
+    "n": 65,
+    "agreement": 0.708,
+    "kappa": 0.48,
+    "kappa_95ci_bootstrap": [
+     0.29,
+     0.65
+    ],
+    "pabak": 0.63,
+    "gwet_ac1": 0.66
+   }
+  },
+  "SSC 2026": {
+   "tool_proposed_matches": {
+    "n": 31,
+    "agreement": 0.742,
+    "kappa": 0.46,
+    "kappa_95ci_bootstrap": [
+     0.16,
+     0.72
+    ],
+    "pabak": 0.68,
+    "gwet_ac1": 0.71
+   },
+   "first_pass_overall": {
+    "n": 55,
+    "agreement": 0.764,
+    "kappa": 0.66,
+    "kappa_95ci_bootstrap": [
+     0.51,
+     0.79
+    ],
+    "pabak": 0.7,
+    "gwet_ac1": 0.71
+   }
+  },
+  "overall": {
+   "tool_proposed_matches": {
+    "n": 113,
+    "agreement": 0.717,
+    "kappa": 0.25,
+    "kappa_95ci_bootstrap": [
+     0.08,
+     0.41
+    ],
+    "pabak": 0.65,
+    "gwet_ac1": 0.69
+   },
+   "first_pass_overall": {
+    "n": 170,
+    "agreement": 0.665,
+    "kappa": 0.5,
+    "kappa_95ci_bootstrap": [
+     0.41,
+     0.59
+    ],
+    "pabak": 0.58,
+    "gwet_ac1": 0.6
+   }
+  },
+  "confusion_tool_proposed": {
+   "rows_reviewer_A_cols_reviewer_B": {
+    "Correct": {
+     "Correct": 73,
+     "Broader or narrower": 1,
+     "Wrong": 3,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 1
+    },
+    "Broader or narrower": {
+     "Correct": 16,
+     "Broader or narrower": 2,
+     "Wrong": 0,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 0
+    },
+    "Wrong": {
+     "Correct": 9,
+     "Broader or narrower": 1,
+     "Wrong": 6,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 0
+    },
+    "No match, correctly": {
+     "Correct": 0,
+     "Broader or narrower": 0,
+     "Wrong": 0,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 0
+    },
+    "Missed: SEPON has it": {
+     "Correct": 1,
+     "Broader or narrower": 0,
+     "Wrong": 0,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 0
+    }
+   }
+  },
+  "confusion_first_pass": {
+   "rows_reviewer_A_cols_reviewer_B": {
+    "Correct": {
+     "Correct": 73,
+     "Broader or narrower": 1,
+     "Wrong": 3,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 1
+    },
+    "Broader or narrower": {
+     "Correct": 16,
+     "Broader or narrower": 2,
+     "Wrong": 0,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 0
+    },
+    "Wrong": {
+     "Correct": 9,
+     "Broader or narrower": 1,
+     "Wrong": 6,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 0
+    },
+    "No match, correctly": {
+     "Correct": 0,
+     "Broader or narrower": 0,
+     "Wrong": 0,
+     "No match, correctly": 29,
+     "Missed: SEPON has it": 25
+    },
+    "Missed: SEPON has it": {
+     "Correct": 1,
+     "Broader or narrower": 0,
+     "Wrong": 0,
+     "No match, correctly": 0,
+     "Missed: SEPON has it": 3
+    }
+   }
+  },
+  "binary_covered_first_pass": {
+   "n": 170,
+   "agreement": 0.682,
+   "kappa": 0.38,
+   "kappa_95ci_bootstrap": [
+    0.26,
+    0.5
+   ],
+   "pabak": 0.36,
+   "gwet_ac1": 0.4
+  }
+ },
+ "coverage": {
+  "Sepsis-3": {
+   "concepts": 55,
+   "lexical": [
+    24,
+    43.6,
+    [
+     31.4,
+     56.7
+    ]
+   ],
+   "adjudicated": [
+    22,
+    40.0,
+    [
+     28.1,
+     53.2
+    ]
+   ],
+   "sensitivity_broader_narrower_counted": [
+    26,
+    47.3,
+    [
+     34.7,
+     60.2
+    ]
+   ]
+  },
+  "MIMIC-Sepsis": {
+   "concepts": 78,
+   "lexical": [
+    45,
+    57.7,
+    [
+     46.6,
+     68.0
+    ]
+   ],
+   "adjudicated": [
+    41,
+    52.6,
+    [
+     41.6,
+     63.3
+    ]
+   ],
+   "sensitivity_broader_narrower_counted": [
+    47,
+    60.3,
+    [
+     49.2,
+     70.4
+    ]
+   ]
+  },
+  "SSC 2026": {
+   "concepts": 112,
+   "lexical": [
+    21,
+    18.8,
+    [
+     12.6,
+     27.0
+    ]
+   ],
+   "adjudicated": [
+    19,
+    17.0,
+    [
+     11.1,
+     25.0
+    ]
+   ],
+   "sensitivity_broader_narrower_counted": [
+    26,
+    23.2,
+    [
+     16.4,
+     31.8
+    ]
+   ]
+  }
+ },
+ "matcher": {
+  "exact": {
+   "n": 80,
+   "correct": 69,
+   "precision": 0.86
+  },
+  "core": {
+   "n": 7,
+   "correct": 5,
+   "precision": 0.71
+  },
+  "fuzzy": {
+   "n": 3,
+   "correct": 1,
+   "precision": 0.33
+  },
+  "related": {
+   "n": 23,
+   "correct": 3,
+   "precision": 0.13
+  },
+  "lexical_tiers": {
+   "proposed": 90,
+   "correct": 75,
+   "precision": 0.83,
+   "covered_after_review": 82,
+   "recall": 0.91,
+   "missed_by_tool_found_by_reviewers": 4
+  }
+ },
+ "editions": {
+  "SSC 2021": {
+   "concepts": 68,
+   "verdicts_reused": 68,
+   "pending": 0,
+   "covered_settled": 17,
+   "adjudicated_range_pct": [
+    25.0,
+    25.0
+   ],
+   "wilson_if_none_pending_covered": [
+    16.2,
+    36.4
+   ]
+  },
+  "Sepsis-3 (SOFA 1996)": {
+   "concepts": 38,
+   "verdicts_reused": 38,
+   "pending": 0,
+   "covered_settled": 19,
+   "adjudicated_range_pct": [
+    50.0,
+    50.0
+   ],
+   "wilson_if_none_pending_covered": [
+    34.8,
+    65.2
+   ]
+  }
+ }
+}

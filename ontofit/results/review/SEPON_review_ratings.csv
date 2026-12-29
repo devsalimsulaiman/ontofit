@@ -1,0 +1,246 @@
+list,concept_id,concept,tool_tier,tool_class,reviewer_a,reviewer_b_first_pass,reviewer_b_protocol,reviewer_b_recheck,consensus,final_verdict,final_sepon_class,covered,notes
+Sepsis-3,S3-01,Sepsis,exact,Sepsis,Correct,Correct,Correct,,,Correct,Sepsis,True,
+Sepsis-3,S3-02,Septic shock,exact,Septic Shock,Correct,Correct,Correct,,,Correct,Septic Shock,True,
+Sepsis-3,S3-03,Suspected infection,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+Sepsis-3,S3-04,Antibiotic,exact,Antibiotic,Correct,Correct,Correct,,,Correct,Antibiotic,True,
+Sepsis-3,S3-05,Blood culture,related,Cell Culture Procedure,Wrong,Wrong,Wrong,,,Wrong,,False,
+Sepsis-3,S3-06,Organ dysfunction,related,Multiple Organ Dysfunction Syndrome,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+Sepsis-3,S3-07,SOFA score,exact,Sequential Organ Failure Assessment,Correct,Correct,Correct,,,Correct,Sequential Organ Failure Assessment,True,
+Sepsis-3,S3-08,Baseline SOFA score,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-09,Increase in SOFA score of 2 points or more,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-26,Brain SOFA subscore,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-27,Glasgow Coma Scale,exact,Glasgow Coma Scale,Correct,Correct,Correct,,,Correct,Glasgow Coma Scale,True,
+Sepsis-3,S3-39,Delirium,related,Delirium Assessment,Wrong,Broader or narrower,Broader or narrower,,Wrong,Wrong,,False,
+Sepsis-3,S3-10,Respiratory SOFA subscore,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-13,PaO2/FiO2 ratio,fuzzy,Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement,Correct,Correct,Correct,,,Correct,Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement,True,
+Sepsis-3,S3-11,Arterial partial pressure of oxygen,exact,Partial Pressure of Oxygen Measurement,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+Sepsis-3,S3-12,Fraction of inspired oxygen,related,Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+Sepsis-3,S3-40,SpO2/FiO2 ratio,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-41,Peripheral oxygen saturation,exact,Oxygen Saturation,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+Sepsis-3,S3-42,Advanced respiratory support,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-14,Mechanical ventilation,fuzzy,Invasive Mechanical Ventilator,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+Sepsis-3,S3-43,Non-invasive ventilation,none,,Missed: SEPON has it,Missed: SEPON has it,Missed: SEPON has it,,,"No match, correctly",,False,"settled jointly after consensus: No match, correctly (device class only)"
+Sepsis-3,S3-44,Continuous positive airway pressure,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-45,High-flow nasal cannula,related,High Flow Oxygen Nnasal Cannula,Correct,Correct,Correct,,,Correct,High Flow Oxygen Nnasal Cannula,True,
+Sepsis-3,S3-46,Extracorporeal membrane oxygenation,exact,Extracorporeal Membrane Oxygenation,Correct,Correct,Correct,,,Correct,Extracorporeal Membrane Oxygenation,True,
+Sepsis-3,S3-19,Cardiovascular SOFA subscore,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-20,Mean arterial pressure,exact,Mean Arterial Pressure,Correct,Correct,Correct,,,Correct,Mean Arterial Pressure,True,
+Sepsis-3,S3-24,Norepinephrine,exact,"Norepinephrine, DL-",Correct,Correct,Correct,,,Correct,"Norepinephrine, DL-",True,
+Sepsis-3,S3-23,Epinephrine,exact,Therapeutic Epinephrine,Correct,Correct,Correct,,,Correct,Therapeutic Epinephrine,True,
+Sepsis-3,S3-21,Dopamine,exact,"Dopamin, DL-",Correct,Correct,Correct,,,Correct,"Dopamin, DL-",True,
+Sepsis-3,S3-25,Vasopressor,exact,Vasopressor,Correct,Correct,Correct,,,Correct,Vasopressor,True,
+Sepsis-3,S3-47,Inotrope,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+Sepsis-3,S3-48,Mechanical circulatory support,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-49,Intra-aortic balloon pump,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-50,Left ventricular assist device,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-17,Liver SOFA subscore,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-18,Total bilirubin,exact,Total Bilirubin Measurement,Correct,Correct,Correct,,,Correct,Total Bilirubin Measurement,True,
+Sepsis-3,S3-28,Kidney SOFA subscore,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+Sepsis-3,S3-29,Serum creatinine,core,Serum Creatinine Measurement,Correct,Correct,Correct,,,Correct,Serum Creatinine Measurement,True,
+Sepsis-3,S3-30,Urine output,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-51,Oliguria,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-52,Anuria,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-53,Renal replacement therapy,related,Hemodialysis Clearance,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+Sepsis-3,S3-54,Serum potassium,exact,Potassium Measurement,Correct,Correct,Correct,,,Correct,Potassium Measurement,True,
+Sepsis-3,S3-55,Arterial pH,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+Sepsis-3,S3-56,Serum bicarbonate,exact,Serum Bicarbonate,Correct,Correct,Correct,,,Correct,Serum Bicarbonate,True,
+Sepsis-3,S3-15,Hemostasis SOFA subscore,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-16,Platelet count,exact,Platelet Count,Correct,Correct,Correct,,,Correct,Platelet Count,True,
+Sepsis-3,S3-31,qSOFA score,exact,Quick Sequential Organ Failure Assessment,Correct,Correct,Correct,,,Correct,Quick Sequential Organ Failure Assessment,True,
+Sepsis-3,S3-32,Respiratory rate,exact,Respiratory Rate,Correct,Correct,Correct,,,Correct,Respiratory Rate,True,
+Sepsis-3,S3-33,Altered mentation,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+Sepsis-3,S3-34,Systolic blood pressure,exact,Systolic Blood Pressure,Correct,Correct,Correct,,,Correct,Systolic Blood Pressure,True,
+Sepsis-3,S3-35,Serum lactate,exact,Lactate,Correct,Correct,Correct,,,Correct,Lactate,True,
+Sepsis-3,S3-36,Hypotension,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+Sepsis-3,S3-37,Fluid resuscitation,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+Sepsis-3,S3-38,Sepsis onset time,related,"Neonatal Sepsis, Late-Onset",Wrong,Correct,Correct,,Wrong,Wrong,,False,
+MIMIC-Sepsis,MS-01,Oxygen Flow Device,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-02,Oxygen Flow,related,High Flow Oxygen Nnasal Cannula,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+MIMIC-Sepsis,MS-03,Oxygen Flow Rate (Additional Cannula),none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+MIMIC-Sepsis,MS-04,Oxygen Flow Rate,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+MIMIC-Sepsis,MS-05,Height,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-06,Weight,exact,Body Weight,Correct,Correct,Correct,,,Correct,Body Weight,True,
+MIMIC-Sepsis,MS-07,Richmond-RAS Scale,exact,Richmond Agitation-Sedation Scale,Correct,Correct,Correct,,,Correct,Richmond Agitation-Sedation Scale,True,
+MIMIC-Sepsis,MS-08,Heart Rate,exact,Heart Rate,Correct,Correct,Correct,,,Correct,Heart Rate,True,
+MIMIC-Sepsis,MS-09,Systolic Blood Pressure,exact,Systolic Blood Pressure,Correct,Correct,Correct,,,Correct,Systolic Blood Pressure,True,
+MIMIC-Sepsis,MS-10,Diastolic Blood Pressure,exact,Diastolic Blood Pressure,Correct,Wrong,Wrong,,,Correct,Diastolic Blood Pressure,True,"Reviewer B first-pass ""Wrong"" was a slip; final verdict Correct"
+MIMIC-Sepsis,MS-11,Mean Arterial Pressure,exact,Mean Arterial Pressure,Correct,Correct,Correct,,,Correct,Mean Arterial Pressure,True,
+MIMIC-Sepsis,MS-12,Respiratory Rate,exact,Respiratory Rate,Correct,Correct,Correct,,,Correct,Respiratory Rate,True,
+MIMIC-Sepsis,MS-13,SpO2,exact,Oxygen Saturation,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+MIMIC-Sepsis,MS-14,Body Temperature,related,Management of Body Temperature,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+MIMIC-Sepsis,MS-15,Central Venous Pressure,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-16,Pulmonary artery systolic pressure,none,,"No match, correctly","No match, correctly","No match, correctly",,,"No match, correctly",,False,
+MIMIC-Sepsis,MS-17,Pulmonary artery diastolic pressure,none,,"No match, correctly","No match, correctly","No match, correctly",,,"No match, correctly",,False,
+MIMIC-Sepsis,MS-18,Mean pulmonary artery pressure,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+MIMIC-Sepsis,MS-19,Cardiac Index,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-20,FiO2,related,Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+MIMIC-Sepsis,MS-21,PEEP,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-22,Tidal Volume,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-23,Minute Volume,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-24,Mean Airway Pressure,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-25,Peak Inspiratory Pressure,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-26,Plateau Pressure,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-27,Potassium,exact,Potassium Measurement,Correct,Correct,Correct,,,Correct,Potassium Measurement,True,
+MIMIC-Sepsis,MS-28,Sodium,exact,Sodium Measurement,Correct,Correct,Correct,,,Correct,Sodium Measurement,True,
+MIMIC-Sepsis,MS-29,Chloride,exact,Chloride Measurement,Correct,Correct,Correct,,,Correct,Chloride Measurement,True,
+MIMIC-Sepsis,MS-30,Glucose,core,Serum Glucose Measurement,Correct,Missed: SEPON has it,Missed: SEPON has it,,Correct,Correct,Serum Glucose Measurement,True,
+MIMIC-Sepsis,MS-31,Creatinine,core,Serum Creatinine Measurement,Correct,Correct,Correct,,,Correct,Serum Creatinine Measurement,True,
+MIMIC-Sepsis,MS-32,Magnesium,exact,Magnesium Measurement,Correct,Correct,Correct,,,Correct,Magnesium Measurement,True,
+MIMIC-Sepsis,MS-33,Calcium Non-Ionized,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-34,Calcium Ionized,exact,Ionized Calcium Measurement,Correct,Correct,Correct,,,Correct,Ionized Calcium Measurement,True,
+MIMIC-Sepsis,MS-35,Calcium Total,core,Serum Calcium Measurement,Correct,Correct,Correct,,,Correct,Serum Calcium Measurement,True,
+MIMIC-Sepsis,MS-36,Total CO2,core,Carbon Dioxide Measurement,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+MIMIC-Sepsis,MS-37,AST,exact,Aspartate Aminotransferase Measurement,Correct,Correct,Correct,,,Correct,Aspartate Aminotransferase Measurement,True,
+MIMIC-Sepsis,MS-38,ALT,exact,Alanine Aminotransferase Measurement,Correct,Correct,Correct,,,Correct,Alanine Aminotransferase Measurement,True,
+MIMIC-Sepsis,MS-39,Total Bilirubin,exact,Total Bilirubin Measurement,Correct,Correct,Correct,,,Correct,Total Bilirubin Measurement,True,
+MIMIC-Sepsis,MS-40,Direct Bilirubin,exact,Direct Bilirubin Measurement,Correct,Correct,Correct,,,Correct,Direct Bilirubin Measurement,True,
+MIMIC-Sepsis,MS-41,Total Protein,core,Protein,Broader or narrower,Broader or narrower,Broader or narrower,,,Missed: SEPON has it,Serum Total Protein Measurement,True,final verdict from blind round-2 re-check by both reviewers (alternative candidate)
+MIMIC-Sepsis,MS-42,Albumin,exact,Albumin Measurement,Correct,Correct,Correct,,,Correct,Albumin Measurement,True,
+MIMIC-Sepsis,MS-43,Troponin,related,Troponin T,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+MIMIC-Sepsis,MS-44,C-Reactive Protein,exact,C-Reactive Protein,Correct,Correct,Correct,,,Correct,C-Reactive Protein,True,
+MIMIC-Sepsis,MS-45,Hemoglobin,exact,Hemoglobin Measurement,Correct,Correct,Correct,,,Correct,Hemoglobin Measurement,True,
+MIMIC-Sepsis,MS-46,Hematocrit,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-47,White Blood Cells,exact,Leukocyte Count,Correct,Wrong,Wrong,,Correct,Correct,Leukocyte Count,True,
+MIMIC-Sepsis,MS-48,Red Blood Cells,exact,Red Blood Cells Product,Missed: SEPON has it,Correct,Correct,,Wrong,Missed: SEPON has it,Erythrocyte Count,True,settled jointly after consensus: Missed: SEPON has it (Erythrocyte Count)
+MIMIC-Sepsis,MS-49,Platelet Count,exact,Platelet Count,Correct,Correct,Correct,,,Correct,Platelet Count,True,
+MIMIC-Sepsis,MS-50,Prothrombin Time,exact,Prothrombin Time,Correct,Correct,Correct,,,Correct,Prothrombin Time,True,
+MIMIC-Sepsis,MS-51,Partial Thromboplastin Time,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-52,Activated Clotting Time,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-53,International Normalized Ratio,exact,International Normalized Ratio,Correct,Correct,Correct,,,Correct,International Normalized Ratio,True,
+MIMIC-Sepsis,MS-54,Arterial O2 Pressure,exact,Partial Pressure of Oxygen Measurement,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+MIMIC-Sepsis,MS-55,Arterial CO2 Pressure,related,PpvCO2 and PaCO2 Difference,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+MIMIC-Sepsis,MS-56,Arterial Base Excess,none,,Missed: SEPON has it,Missed: SEPON has it,Missed: SEPON has it,,,Missed: SEPON has it,Base Excess Measurement,True,
+MIMIC-Sepsis,MS-57,Lactic Acid,exact,Lactate,Correct,Correct,Correct,,,Correct,Lactate,True,
+MIMIC-Sepsis,MS-58,HCO3,core,Serum Bicarbonate Measurement,Correct,Wrong,Wrong,,Correct,Correct,Serum Bicarbonate Measurement,True,
+MIMIC-Sepsis,MS-59,ETCO2,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-60,Central Venous O2 Saturation,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-61,Arterial pH,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-62,Lactate,exact,Lactate,Correct,Correct,Correct,,,Correct,Lactate,True,
+MIMIC-Sepsis,MS-63,Urea Nitrogen,exact,Blood Urea Nitrogen Measurement,Correct,Correct,Correct,,,Correct,Blood Urea Nitrogen Measurement,True,
+MIMIC-Sepsis,MS-64,Glasgow Coma Score,exact,Glasgow Coma Scale,Correct,Correct,Correct,,,Correct,Glasgow Coma Scale,True,
+MIMIC-Sepsis,MS-65,Age,exact,Age,Correct,Correct,Correct,,,Correct,Age,True,
+MIMIC-Sepsis,MS-66,Sex,exact,Gender,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+MIMIC-Sepsis,MS-67,Charlson Comorbidity Index,exact,Charlson Comorbidity Index,Correct,Correct,Correct,,,Correct,Charlson Comorbidity Index,True,
+MIMIC-Sepsis,MS-68,Mechanical ventilation,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-69,Antibiotic,exact,Antibiotic,Correct,Correct,Correct,,,Correct,Antibiotic,True,
+MIMIC-Sepsis,MS-70,Intravenous fluid,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-71,Vasopressor,exact,Vasopressor,Correct,Correct,Correct,,,Correct,Vasopressor,True,
+MIMIC-Sepsis,MS-72,Urine output,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+MIMIC-Sepsis,MS-73,Blood culture,related,Cell Culture Procedure,Wrong,Wrong,Wrong,,,Wrong,,False,
+MIMIC-Sepsis,MS-74,Microbiology test,exact,Microbiology Test,Correct,Broader or narrower,Broader or narrower,,Correct,Correct,Microbiology Test,True,
+MIMIC-Sepsis,MS-75,In-hospital mortality,exact,Mortality Rate,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+MIMIC-Sepsis,MS-76,Length of stay,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+MIMIC-Sepsis,MS-77,Septic shock,exact,Septic Shock,Correct,Correct,Correct,,,Correct,Septic Shock,True,
+MIMIC-Sepsis,MS-78,SOFA score,exact,Sequential Organ Failure Assessment,Correct,Correct,Correct,,,Correct,Sequential Organ Failure Assessment,True,
+SSC 2026,SSC26-001,Sepsis performance improvement program,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-002,Code sepsis,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-003,Sepsis screening,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-004,Prehospital sepsis screening,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-005,National Early Warning Score,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-006,Modified Early Warning Score,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-007,SIRS criteria,exact,Systemic Inflammatory Response Syndrome,Correct,Correct,Correct,,,Correct,Systemic Inflammatory Response Syndrome,True,
+SSC 2026,SSC26-008,qSOFA score,exact,Quick Sequential Organ Failure Assessment,Correct,Correct,Correct,,,Correct,Quick Sequential Organ Failure Assessment,True,
+SSC 2026,SSC26-009,Host response diagnostic test,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-010,Blood culture,related,Cell Culture Procedure,Wrong,Wrong,Wrong,,,Wrong,,False,
+SSC 2026,SSC26-011,Blood lactate,exact,Lactate,Correct,Correct,Correct,,,Correct,Lactate,True,
+SSC 2026,SSC26-012,Serial lactate measurement,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+SSC 2026,SSC26-013,Capillary refill time,related,Delayed Capillary Refill Time,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+SSC 2026,SSC26-014,Crystalloid,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-015,Mean arterial pressure,exact,Mean Arterial Pressure,Correct,Correct,Correct,,,Correct,Mean Arterial Pressure,True,
+SSC 2026,SSC26-016,Intensive care unit admission,related,Intensive Care Unit Admission Status,Correct,Correct,Correct,,,Correct,Intensive Care Unit Admission Status,True,
+SSC 2026,SSC26-017,Antimicrobial therapy,exact,Antibiotic,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+SSC 2026,SSC26-018,Time to antimicrobials,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-019,Prehospital antimicrobial administration,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-020,Procalcitonin,exact,Procalcitonin,Correct,Correct,Correct,,,Correct,Procalcitonin,True,
+SSC 2026,SSC26-021,Source control,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-022,Multidrug-resistant organism,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-023,Methicillin-resistant Staphylococcus aureus,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+SSC 2026,SSC26-024,Empiric antimicrobial coverage,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-025,Combination antimicrobial therapy,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-026,Anaerobic coverage,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-027,Antifungal therapy,none,,Missed: SEPON has it,Missed: SEPON has it,Missed: SEPON has it,,,Missed: SEPON has it,Antifungal Agent,True,
+SSC 2026,SSC26-028,Candida biomarker,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-029,Antiviral therapy,exact,Antiviral Agent,Correct,Correct,Correct,,,Correct,Antiviral Agent,True,
+SSC 2026,SSC26-030,Rapid pathogen diagnostic test,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-031,Upper respiratory tract surveillance,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-032,Prolonged beta-lactam infusion,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-033,Therapeutic drug monitoring,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-034,Pharmacokinetics,exact,Pharmacokinetics,Correct,Correct,Correct,,,Correct,Pharmacokinetics,True,
+SSC 2026,SSC26-035,Antimicrobial de-escalation,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-036,Antimicrobial duration,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-037,Selective digestive decontamination,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-038,Balanced crystalloid,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-039,Normal saline,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-040,Albumin,exact,Albumin Measurement,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+SSC 2026,SSC26-041,Hydroxyethyl starch,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-042,Gelatin,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-043,Fluid responsiveness,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-044,Fluid resuscitation,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-045,Cardiac output monitoring,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-046,Invasive blood pressure monitoring,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-047,Norepinephrine,exact,"Norepinephrine, DL-",Correct,Correct,Correct,,,Correct,"Norepinephrine, DL-",True,
+SSC 2026,SSC26-048,Dopamine,exact,"Dopamin, DL-",Correct,Correct,Correct,,,Correct,"Dopamin, DL-",True,
+SSC 2026,SSC26-049,Vasopressin,exact,Arginine-Vasopressin,Correct,Correct,Correct,,,Correct,Arginine-Vasopressin,True,
+SSC 2026,SSC26-050,Selepressin,none,,"No match, correctly","No match, correctly","No match, correctly",,,"No match, correctly",,False,
+SSC 2026,SSC26-051,Angiotensin II,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-052,Epinephrine,exact,Therapeutic Epinephrine,Correct,Correct,Correct,,,Correct,Therapeutic Epinephrine,True,
+SSC 2026,SSC26-053,Terlipressin,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-054,Methylene blue,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-055,Peripheral vasopressor administration,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-056,Dobutamine,exact,Dobutamine,Correct,Correct,Correct,,,Correct,Dobutamine,True,
+SSC 2026,SSC26-057,Levosimendan,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-058,Midodrine,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-059,Beta-blocker,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-060,Oxygen saturation,exact,Oxygen Saturation,Correct,Correct,Correct,,,Correct,Oxygen Saturation,True,
+SSC 2026,SSC26-061,Arterial blood gas,exact,Arterial Blood Gas Measurement,Correct,Correct,Correct,,,Correct,Arterial Blood Gas Measurement,True,
+SSC 2026,SSC26-062,Fraction of inspired oxygen,related,Partial Pressure Arterial Oxygen to Fraction Inspired Oxygen Ratio Measurement,Wrong,Correct,Correct,,Wrong,Wrong,,False,
+SSC 2026,SSC26-063,High-flow nasal cannula,related,High Flow Oxygen Nnasal Cannula,Correct,Correct,Correct,,,Correct,High Flow Oxygen Nnasal Cannula,True,
+SSC 2026,SSC26-064,Noninvasive ventilation,none,,Missed: SEPON has it,Wrong,,"No match, correctly",,"No match, correctly",,False,"first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck); settled jointly after consensus: No match, correctly (device class only)"
+SSC 2026,SSC26-065,Awake prone positioning,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-066,Acute respiratory distress syndrome,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-067,Low tidal volume ventilation,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-068,Plateau pressure,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-069,Positive end-expiratory pressure,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-070,Recruitment manoeuvre,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-071,Prone ventilation,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-072,Neuromuscular blocking agent,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-073,Venovenous ECMO,exact,Extracorporeal Membrane Oxygenation,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+SSC 2026,SSC26-074,Mechanical ventilation,fuzzy,Invasive Mechanical Ventilator,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+SSC 2026,SSC26-075,Corticosteroid,related,Dexamethasone,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+SSC 2026,SSC26-076,Antipyretic therapy,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-077,Surface cooling,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-078,Vitamin C,related,Vitamin K-Dependent Protein C,Wrong,Wrong,Wrong,,,Wrong,,False,
+SSC 2026,SSC26-079,Vitamin D,related,Vitamin D3 Receptor,Wrong,Wrong,Wrong,,,Wrong,,False,
+SSC 2026,SSC26-080,Thiamine,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-081,Intravenous immunoglobulin,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-082,Blood purification,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-083,Polymyxin B hemoperfusion,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-084,XueBiJing,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-085,Stress ulcer prophylaxis,related,Ceftaroline Fosamil,Wrong,Wrong,Wrong,,,Wrong,,False,
+SSC 2026,SSC26-086,Probiotics,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-087,Red blood cell transfusion,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-088,Erythropoietin,exact,Erythropoietin,Correct,Correct,Correct,,,Correct,Erythropoietin,True,
+SSC 2026,SSC26-089,Enteral nutrition,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+SSC 2026,SSC26-090,Insulin therapy,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+SSC 2026,SSC26-091,Sodium bicarbonate,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-092,Acute kidney injury,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-093,Renal replacement therapy,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-094,Active fluid removal,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-095,Venous thromboembolism prophylaxis,related,Anticoagulant Agent,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
+SSC 2026,SSC26-096,Low molecular weight heparin,exact,Low Molecular Weight Heparin,Correct,Correct,Correct,,,Correct,Low Molecular Weight Heparin,True,
+SSC 2026,SSC26-097,Unfractionated heparin,exact,Heparin,Broader or narrower,Broader or narrower,Broader or narrower,,,Broader or narrower,,False,
+SSC 2026,SSC26-098,Mechanical thromboprophylaxis,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-099,Goals of care discussion,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-100,Advance directive,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-101,Time-limited trial,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-102,Palliative care,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-103,ICU transition program,none,,"No match, correctly",Missed: SEPON has it,Missed: SEPON has it,,"No match, correctly","No match, correctly",,False,
+SSC 2026,SSC26-104,Structured handoff,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-105,Medication reconciliation,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-106,Social needs screening,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-107,Sepsis education,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-108,Post-sepsis follow-up,none,,"No match, correctly",Correct,"No match, correctly",,,"No match, correctly",,False,"free-text ""correct"" on a row with no tool proposal, mapped by a rule Reviewer B confirmed"
+SSC 2026,SSC26-109,Post-intensive care syndrome,none,,"No match, correctly","No match, correctly","No match, correctly",,,"No match, correctly",,False,
+SSC 2026,SSC26-110,Rehabilitation,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-111,Mental health support,none,,"No match, correctly",Wrong,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)
+SSC 2026,SSC26-112,Cognitive therapy,none,,"No match, correctly",Broader or narrower,,"No match, correctly",,"No match, correctly",,False,first-pass verdict does not fit the protocol; row re-rated (see reviewer_b_recheck)

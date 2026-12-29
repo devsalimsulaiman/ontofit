@@ -225,11 +225,11 @@
     ]
    ],
    "adjudicated": [
-    40,
-    51.3,
+    41,
+    52.6,
     [
-     40.4,
-     62.1
+     41.6,
+     63.3
     ]
    ],
    "sensitivity_broader_narrower_counted": [
@@ -294,24 +294,24 @@
    "proposed": 90,
    "correct": 75,
    "precision": 0.83,
-   "covered_after_review": 81,
-   "recall": 0.93,
-   "missed_by_tool_found_by_reviewers": 3
+   "covered_after_review": 82,
+   "recall": 0.91,
+   "missed_by_tool_found_by_reviewers": 4
   }
  },
  "editions": {
   "SSC 2021": {
    "concepts": 68,
-   "verdicts_reused": 60,
-   "pending": 8,
-   "covered_settled": 16,
+   "verdicts_reused": 68,
+   "pending": 0,
+   "covered_settled": 17,
    "adjudicated_range_pct": [
-    23.5,
-    35.3
+    25.0,
+    25.0
    ],
    "wilson_if_none_pending_covered": [
-    15.0,
-    34.9
+    16.2,
+    36.4
    ]
   },
   "Sepsis-3 (SOFA 1996)": {

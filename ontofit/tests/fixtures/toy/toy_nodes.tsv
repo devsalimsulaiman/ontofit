@@ -1,0 +1,10 @@
+id	category	name	description	provided_by	synonym
+ex:Sepsis	biolink:NamedThing	Sepsis			
+ex:Diag	biolink:NamedThing	Diagnosis			
+ex:Shock	biolink:NamedThing	Septic Shock			
+ex:Lab	biolink:NamedThing	Laboratory_Test			
+ex:Creat	biolink:NamedThing	Serum Creatinine Measurement			
+ex:Q	biolink:NamedThing	qSOFA plus PCT			
+ex:Lonely	biolink:NamedThing	Lonely			
+ex:Multi	biolink:NamedThing	Multi			
+ex:has_symptom	biolink:NamedThing	has symptom			

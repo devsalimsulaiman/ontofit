@@ -44,10 +44,10 @@ SSC 2021,SSC-04,National Early Warning Score,verdict reused,SSC26-005,National E
 SSC 2021,SSC-05,Modified Early Warning Score,verdict reused,SSC26-006,Modified Early Warning Score,"No match, correctly",,False,same concept
 SSC 2021,SSC-06,Blood lactate,verdict reused,SSC26-011,Blood lactate,Correct,Lactate,True,same concept
 SSC 2021,SSC-07,Crystalloid,verdict reused,SSC26-014,Crystalloid,"No match, correctly",,False,same concept
-SSC 2021,SSC-08,Passive leg raising,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
-SSC 2021,SSC-09,Stroke volume variation,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
-SSC 2021,SSC-10,Pulse pressure variation,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
-SSC 2021,SSC-11,Echocardiography,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
+SSC 2021,SSC-08,Passive leg raising,rated in round 2,,,"No match, correctly",,False,"blind round-2 rating, both reviewers agreed"
+SSC 2021,SSC-09,Stroke volume variation,rated in round 2,,,"No match, correctly",,False,"blind round-2 rating, both reviewers agreed"
+SSC 2021,SSC-10,Pulse pressure variation,rated in round 2,,,"No match, correctly",,False,"blind round-2 rating, both reviewers agreed"
+SSC 2021,SSC-11,Echocardiography,rated in round 2,,,"No match, correctly",,False,"blind round-2 rating, both reviewers agreed"
 SSC 2021,SSC-12,Capillary refill time,verdict reused,SSC26-013,Capillary refill time,Broader or narrower,,False,same concept
 SSC 2021,SSC-13,Mean arterial pressure,verdict reused,SSC26-015,Mean arterial pressure,Correct,Mean Arterial Pressure,True,same concept
 SSC 2021,SSC-14,ICU admission,verdict reused,SSC26-016,Intensive care unit admission,Correct,Intensive Care Unit Admission Status,True,same concept
@@ -57,11 +57,11 @@ SSC 2021,SSC-17,Methicillin-resistant Staphylococcus aureus,verdict reused,SSC26
 SSC 2021,SSC-18,Multidrug resistance,verdict reused,SSC26-022,Multidrug-resistant organism,"No match, correctly",,False,multidrug resistance / multidrug-resistant organism
 SSC 2021,SSC-19,Antifungal agent,verdict reused,SSC26-027,Antifungal therapy,Missed: SEPON has it,Antifungal Agent,True,agent vs therapy: same SEPON class (Antifungal Agent)
 SSC 2021,SSC-20,Antiviral agent,verdict reused,SSC26-029,Antiviral therapy,Correct,Antiviral Agent,True,agent vs therapy: same SEPON class (Antiviral Agent)
-SSC 2021,SSC-21,Beta-lactam antibiotic,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
+SSC 2021,SSC-21,Beta-lactam antibiotic,rated in round 2,,,Correct,Beta-Lactam Antibiotic,True,"blind round-2 rating, both reviewers agreed"
 SSC 2021,SSC-22,Prolonged infusion,verdict reused,SSC26-032,Prolonged beta-lactam infusion,"No match, correctly",,False,prolonged (beta-lactam) infusion
 SSC 2021,SSC-23,Pharmacokinetics,verdict reused,SSC26-034,Pharmacokinetics,Correct,Pharmacokinetics,True,same concept
 SSC 2021,SSC-24,Source control,verdict reused,SSC26-021,Source control,"No match, correctly",,False,same concept
-SSC 2021,SSC-25,Intravascular device removal,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
+SSC 2021,SSC-25,Intravascular device removal,rated in round 2,,,"No match, correctly",,False,"blind round-2 rating, both reviewers agreed"
 SSC 2021,SSC-26,Antimicrobial de-escalation,verdict reused,SSC26-035,Antimicrobial de-escalation,"No match, correctly",,False,same concept
 SSC 2021,SSC-27,Antimicrobial duration,verdict reused,SSC26-036,Antimicrobial duration,"No match, correctly",,False,same concept
 SSC 2021,SSC-28,Balanced crystalloid,verdict reused,SSC26-038,Balanced crystalloid,"No match, correctly",,False,same concept
@@ -77,7 +77,7 @@ SSC 2021,SSC-37,Dobutamine,verdict reused,SSC26-056,Dobutamine,Correct,Dobutamin
 SSC 2021,SSC-38,Levosimendan,verdict reused,SSC26-057,Levosimendan,"No match, correctly",,False,same concept
 SSC 2021,SSC-39,Invasive arterial blood pressure monitoring,verdict reused,SSC26-046,Invasive blood pressure monitoring,"No match, correctly",,False,same concept
 SSC 2021,SSC-40,Peripheral vasopressor administration,verdict reused,SSC26-055,Peripheral vasopressor administration,"No match, correctly",,False,same concept
-SSC 2021,SSC-41,Oxygen therapy,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
+SSC 2021,SSC-41,Oxygen therapy,rated in round 2,,,"No match, correctly",,False,"round 2: reviewers disagreed (A Missed: Therapy; B No match); settled jointly as No match, correctly (Therapy and Respiratory Therapy are broader)"
 SSC 2021,SSC-42,High-flow nasal oxygen,verdict reused,SSC26-063,High-flow nasal cannula,Correct,High Flow Oxygen Nnasal Cannula,True,same concept
 SSC 2021,SSC-43,Non-invasive ventilation,verdict reused,SSC26-064,Noninvasive ventilation,"No match, correctly",,False,same concept
 SSC 2021,SSC-44,Acute respiratory distress syndrome,verdict reused,SSC26-066,Acute respiratory distress syndrome,"No match, correctly",,False,same concept
@@ -100,7 +100,7 @@ SSC 2021,SSC-60,Acute kidney injury,verdict reused,SSC26-092,Acute kidney injury
 SSC 2021,SSC-61,Insulin therapy,verdict reused,SSC26-090,Insulin therapy,"No match, correctly",,False,same concept
 SSC 2021,SSC-62,Vitamin C,verdict reused,SSC26-078,Vitamin C,Wrong,,False,same concept
 SSC 2021,SSC-63,Sodium bicarbonate,verdict reused,SSC26-091,Sodium bicarbonate,"No match, correctly",,False,same concept
-SSC 2021,SSC-64,Metabolic acidosis,pending: blind rating by both reviewers,,,,,,not in the reviewed lists
+SSC 2021,SSC-64,Metabolic acidosis,rated in round 2,,,"No match, correctly",,False,"blind round-2 rating, both reviewers agreed"
 SSC 2021,SSC-65,Enteral nutrition,verdict reused,SSC26-089,Enteral nutrition,"No match, correctly",,False,same concept
 SSC 2021,SSC-66,Goals of care,verdict reused,SSC26-099,Goals of care discussion,"No match, correctly",,False,same concept
 SSC 2021,SSC-67,Palliative care,verdict reused,SSC26-102,Palliative care,"No match, correctly",,False,same concept

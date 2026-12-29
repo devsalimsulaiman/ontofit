@@ -94,7 +94,7 @@ MIMIC-Sepsis,MS-37,AST,exact,Aspartate Aminotransferase Measurement,Correct,Corr
 MIMIC-Sepsis,MS-38,ALT,exact,Alanine Aminotransferase Measurement,Correct,Correct,Correct,,,Correct,Alanine Aminotransferase Measurement,True,
 MIMIC-Sepsis,MS-39,Total Bilirubin,exact,Total Bilirubin Measurement,Correct,Correct,Correct,,,Correct,Total Bilirubin Measurement,True,
 MIMIC-Sepsis,MS-40,Direct Bilirubin,exact,Direct Bilirubin Measurement,Correct,Correct,Correct,,,Correct,Direct Bilirubin Measurement,True,
-MIMIC-Sepsis,MS-41,Total Protein,core,Protein,Broader or narrower,Broader or narrower,Broader or narrower,,,Broader or narrower,,False,
+MIMIC-Sepsis,MS-41,Total Protein,core,Protein,Broader or narrower,Broader or narrower,Broader or narrower,,,Missed: SEPON has it,Serum Total Protein Measurement,True,final verdict from blind round-2 re-check by both reviewers (alternative candidate)
 MIMIC-Sepsis,MS-42,Albumin,exact,Albumin Measurement,Correct,Correct,Correct,,,Correct,Albumin Measurement,True,
 MIMIC-Sepsis,MS-43,Troponin,related,Troponin T,Broader or narrower,Correct,Correct,,Broader or narrower,Broader or narrower,,False,
 MIMIC-Sepsis,MS-44,C-Reactive Protein,exact,C-Reactive Protein,Correct,Correct,Correct,,,Correct,C-Reactive Protein,True,

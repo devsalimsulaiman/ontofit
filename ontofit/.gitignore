@@ -1,0 +1,9 @@
+.cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.owx
+*.ofn
+*.owl
+!tests/fixtures/*.ofn
+.venv/

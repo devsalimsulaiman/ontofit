@@ -27,3 +27,5 @@ seed 20261228), PABAK and Gwet's AC1, raw agreement, the Reviewer A by Reviewer 
 coverage with Wilson 95% CIs, a sensitivity analysis that counts "broader or narrower" as covered,
 the matcher's precision by tier against the final verdicts, and the earlier-edition (SOFA 1996,
 SSC 2021) coverage, with rows still being rated shown as a range.
+
+`round2_ratings.csv`: the nine rows rated separately by both reviewers in round 2 (eight SSC 2021 concepts with no counterpart in the rated sets, and MIMIC-Sepsis total protein). Eight agreed; SSC-41 oxygen therapy was settled jointly as "No match, correctly" (Reviewer A had first chosen "Missed" with the broader class Therapy; both original ratings are kept). Reviewers' free-text notes are not included.

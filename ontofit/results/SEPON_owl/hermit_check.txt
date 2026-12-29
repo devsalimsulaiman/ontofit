@@ -1,0 +1,5 @@
+HermiT 1.3.8.1099 (OWL 2 DL, direct semantics) bundled with owlready2 0.51; jar /usr/local/lib/python3.13/site-packages/owlready2/hermit/HermiT.jar
+12942 triples
+as_published: INCONSISTENT; unsatisfiable classes: not computable (inconsistent)
+without_Related_Gene_Is_assertions: consistent; unsatisfiable classes: 0
+without_Related_Gene_Is_domain_range: consistent; unsatisfiable classes: 0

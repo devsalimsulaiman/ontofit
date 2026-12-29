@@ -121,7 +121,7 @@ def main(out=None):
     for lst in sorted({m["list"] for m in em}):
         ms = [m for m in em if m["list"] == lst]
         n = len(ms)
-        settled = [m for m in ms if m["status"] == "verdict reused"]
+        settled = [m for m in ms if m["status"] in ("verdict reused", "rated in round 2")]
         cov = sum(m["covered"] == "True" for m in settled)
         pend = n - len(settled)
         res["editions"][lst] = {"concepts": n, "verdicts_reused": len(settled), "pending": pend,

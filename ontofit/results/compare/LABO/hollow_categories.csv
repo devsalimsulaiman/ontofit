@@ -1,0 +1,20 @@
+id,label,depth,parent
+OBO:LABO_0000161,laboratory result-based calculated data item,1,calculated data item
+OBO:LABO_0000021,laboratory test reporting group,1,laboratory test reporting information
+OBO:LABO_0000181,laboratory test reporting item identifier,1,laboratory test reporting information
+OBO:LABO_0000110,laboratory test reporting item time specification,1,laboratory test reporting information
+OBO:LABO_0000101,laboratory test status specification,1,laboratory test reporting information
+OBO:OPMI_0000100,birth name,1,person name
+OBO:OPMI_0000324,person first and last name,1,person name
+OBO:OPMI_0000095,person first name,1,person name
+OBO:OPMI_0000098,person full name,1,person name
+OBO:OPMI_0000097,person middle name,1,person name
+OBO:LABO_0000137,interval-notation range inclusion specification,1,range inclusion specification
+OBO:LABO_0000160,ratio value specification,1,value specification
+OBI:0001931,scalar value specification,1,value specification
+OGMS:0000018,laboratory finding,2,clinical finding
+BFO:0000035,process boundary,2,occurrent
+BFO:0000011,spatiotemporal region,2,occurrent
+OBO:LABO_0000162,ratio laboratory result,3,laboratory result
+BFO:0000182,history,3,process
+BFO:0000144,process profile,3,process

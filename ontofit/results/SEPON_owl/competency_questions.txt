@@ -1,0 +1,23 @@
+CQ1. Which measurements make up each SOFA organ subscore?
+  answer: No
+  evidence: subscore classes: none; SOFA subclasses: 0; SOFA in a restriction or assertion: False; restrictions in ontology: 0
+
+CQ2. Which criteria define septic shock?
+  answer: No
+  evidence: Septic Shock parents: ['Complication', 'Shock']; subclasses: 0; in a restriction or assertion: False
+
+CQ3. Is infection distinguished from organ dysfunction?
+  answer: Partly
+  evidence: Infection: present, ancestors ['Etiology', 'Exogenous Etiology', 'Sepsis']; Organ Dysfunction: absent; Multiple Organ Dysfunction Syndrome parents: ['Complication']
+
+CQ4. Which drugs are vasopressors?
+  answer: Partly
+  evidence: subclasses of Vasopressor: ['Dobutamine', 'Dopamin, DL-', 'Isoproterenol', 'Metaraminol', 'Norepinephrine, DL-', 'Pituitary Hormones, Posterior', 'Therapeutic Epinephrine']
+
+CQ5. Can a measurement carry its value, unit or time?
+  answer: No
+  evidence: data properties: ['drug_name', 'has_age']; classes for units of measure: none
+
+CQ6. Where does a class’s meaning come from?
+  answer: Partly
+  evidence: classes citing a source term (plain-text reference property): 1789/1908 (93.8%); standard cross-references: 3
