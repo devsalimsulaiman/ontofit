@@ -19,14 +19,14 @@ if not exist "pyproject.toml" (
   goto :fail
 )
 
-rem Find Python 3.10 or newer: the "py" launcher first, then "python".
+rem Find Python 3.11 or newer: the "py" launcher first, then "python".
 set "PY="
-py -3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)" >nul 2>&1 && set "PY=py -3"
+py -3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)" >nul 2>&1 && set "PY=py -3"
 if not defined PY (
-  python -c "import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)" >nul 2>&1 && set "PY=python"
+  python -c "import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)" >nul 2>&1 && set "PY=python"
 )
 if not defined PY (
-  echo  Python 3.10 or newer was not found.
+  echo  Python 3.11 or newer was not found.
   echo  1. Install it from https://www.python.org/downloads/
   echo  2. On the installer's first screen, tick "Add python.exe to PATH".
   echo  3. Then double-click 1_install.bat again.

@@ -23,7 +23,7 @@ The rest of this guide does the same thing by typing commands, and also covers t
 
 ### A1. Install Python
 
-1. Go to https://www.python.org/downloads/ and click the yellow **Download Python 3.x** button (any 3.10 or newer works; the newest is fine).
+1. Go to https://www.python.org/downloads/ and click the yellow **Download Python 3.x** button (any 3.11 or newer works; the newest is fine).
 2. Run the installer. On the first screen, **tick "Add python.exe to PATH"** at the bottom, then click **Install Now**.
 3. When it finishes, open the Command Prompt: press the **Windows key**, type `cmd`, press **Enter**.
 4. Check that Python works:
@@ -77,7 +77,7 @@ Optional, to run the test suite: `pip install -e ".[gui,test]"` then `pytest`.
 ## Part B. One-time setup on macOS or Linux
 
 ```bash
-python3 --version                      # needs 3.10 or newer; on macOS install from python.org if missing
+python3 --version                      # needs 3.11 or newer; on macOS install from python.org if missing
 cd ~/Documents/ontofit                 # wherever you unzipped it
 python3 -m venv .venv
 source .venv/bin/activate              # repeat in every new terminal

@@ -17,7 +17,7 @@ It reports five things:
 ## Install
 
 ```bash
-pip install -e .            # Python 3.10+; command line only
+pip install -e .            # Python 3.11+; command line only
 pip install -e ".[gui]"     # adds the point-and-click app (Streamlit)
 pip install -e ".[gui,test]" && pytest
 ```
