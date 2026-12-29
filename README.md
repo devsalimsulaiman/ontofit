@@ -6,7 +6,7 @@ Fitness-for-use audit of biomedical ontologies. Built for the SEPON (Sepsis Onto
 
 Repository: https://github.com/devsalimsulaiman/ontofit
 
-Archived version 0.1.0: [doi:10.5281/zenodo.25766035](https://doi.org/10.5281/zenodo.25766035)
+Archived on Zenodo: all versions [doi:10.5281/zenodo.25766034](https://doi.org/10.5281/zenodo.25766034); version 0.1.0 [doi:10.5281/zenodo.25766035](https://doi.org/10.5281/zenodo.25766035)
 
 It reports five things:
 
@@ -34,7 +34,7 @@ ontofit gui                 # opens http://localhost:8501 in your browser
 
 ![The ontofit app showing coverage of the three sepsis reference lists](docs/gui.png)
 
-In the sidebar, choose one ontology: upload one OWL file, or the nodes and edges files of one KGX build, or type a BioPortal acronym. Then pick the reference lists (Sepsis-3, MIMIC-Sepsis and SSC 2026 are preselected; you can add your own CSVs), optionally add a metadata YAML, and press **Run audit**. The tabs show coverage per list with tier counts and the full match table, structure metrics with top branches and hollow categories, the FAIR metadata checks and the Markdown report. **Download all results** gives the same files the command line writes.
+In the sidebar, choose one ontology: type a BioPortal acronym, upload one OWL file, or (advanced) the nodes and edges files of one KGX build. Then pick the reference lists, grouped as in the paper: primary (Sepsis-3 with SOFA 1996, SSC 2021), MIMIC-Sepsis (used in both) and currency (SOFA-2, SSC 2026); you can add your own CSVs. Optionally add a metadata YAML under **Advanced** (an example file can be downloaded there), and press **Run audit**, which is enabled once an ontology is chosen. The app uses the paper's terms: **Present (tool)** for the tool's lexical matches and, for SEPON V1.0.0 with the bundled lists, **Suitable after review** with the paper's two-reviewer figures beside them. The tabs show coverage per list with tier counts and the full match table, structure metrics with top branches and hollow categories, the FAIR metadata checks and the Markdown report. **Download all results** gives the same files the command line writes.
 
 The app runs on your own computer: uploaded files are not sent anywhere. Only the acronym option goes online, to download the public KG-BioPortal build. Run `ontofit gui` from the ontofit folder so it finds `refs/`, or pass `--refs-dir`.
 
@@ -77,8 +77,8 @@ Runs are deterministic: classes and annotations are sorted after loading, the KG
 | `sepsis3_definition.csv` | 55 | Sepsis-3 definition (Singer et al., JAMA 2016) and its operationalisation (Seymour et al., JAMA 2016), with organ dysfunction scored by SOFA-2 (Ranzani et al., JAMA 2025, doi:10.1001/jama.2025.20516; table in Moreno et al., JAMA Netw Open 2025;8(10):e2545040): its six systems (brain, respiratory, cardiovascular, liver, kidney, hemostasis) and their inputs, including delirium treatment, SpO2/FiO2, advanced respiratory support, ECMO, mechanical circulatory support and renal replacement therapy |
 | `mimic_sepsis_variables.csv` | 78 | Variable names and categories from MIMIC-Sepsis (Huang et al., IEEE BHI 2025), built with `scripts/build_mimic_sepsis_refs.py`; no MIMIC data or item codes |
 | `ssc2026_concepts.csv` | 112 | Clinical concepts named in the 129 statements of the Surviving Sepsis Campaign 2026 adult guidelines (Prescott et al., Crit Care Med 2026, doi:10.1097/CCM.0000000000007075), grouped by guideline section |
-| `archive/sepsis3_definition_sofa1996.csv` | 38 | Earlier Sepsis-3 list with the original SOFA (Vincent et al., 1996), superseded by SOFA-2; kept for comparison only |
-| `archive/ssc2021_concepts.csv` | 68 | Earlier list built from the superseded SSC 2021 guidelines (Evans et al.); kept for comparison only |
+| `archive/sepsis3_definition_sofa1996.csv` | 38 | Sepsis-3 list with the original SOFA (Vincent et al., 1996), the edition current when SEPON was released; the paper's primary test (also offered in the app) |
+| `archive/ssc2021_concepts.csv` | 68 | Concepts from the SSC 2021 guidelines (Evans et al.), the edition current when SEPON was released; the paper's primary test (also offered in the app) |
 
 ## Reviewing the matches
 
@@ -94,10 +94,11 @@ python scripts/agreement.py review/SEPON_review_Reviewer_A.xlsx review/SEPON_rev
 
 ```bash
 pip install -r requirements-lock.txt && pip install -e . --no-deps
+pip install matplotlib                             # optional, for Fig. 2
 python scripts/reproduce.py PATH/TO/SEPON.owx      # V1.0.0 OWL/XML from BioPortal
 ```
 
-The script checks the OWL file's SHA-256, downloads the pinned KGX builds, and regenerates `results/SEPON_owl`, `results/compare` and `results/review/stats.json` (agreement with bootstrap 95% CIs, PABAK, Gwet's AC1, confusion matrices, coverage with Wilson 95% CIs, matcher precision by tier, and the earlier-edition comparison). `results/test_log.txt` is a clean-environment test run.
+The script checks the OWL file's SHA-256, downloads the pinned KGX builds, and regenerates `results/SEPON_owl`, `results/compare`, `results/review/summary.json`, `results/figures/fig2_mimic_by_area.png` (Fig. 2) and `results/review/stats.json` (agreement with bootstrap 95% CIs, PABAK, Gwet's AC1, confusion matrices, coverage with Wilson 95% CIs, matcher precision by tier, and the earlier-edition comparison). `results/test_log.txt` is a clean-environment test run. Checksums of the reference lists and metadata are computed with line endings normalised, so a Windows checkout gives the same values; `.gitattributes` keeps text files LF in every checkout.
 
 Two optional checks need extra tools:
 

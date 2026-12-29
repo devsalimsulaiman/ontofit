@@ -34,7 +34,7 @@ The rest of this guide does the same thing by typing commands, and also covers t
 
 ### A2. Unzip ontofit
 
-1. Right-click `ontofit-0.1.0.zip` > **Extract All...** > choose a folder you can find again, for example `C:\Users\<you>\Documents`. (If you got ontofit from GitHub, click **Code > Download ZIP** and do the same.)
+1. Right-click `ontofit-0.1.1.zip` > **Extract All...** > choose a folder you can find again, for example `C:\Users\<you>\Documents`. (If you got ontofit from GitHub, click **Code > Download ZIP** and do the same.)
 2. You now have a folder such as `C:\Users\<you>\Documents\ontofit`. It contains `README.md`, `pyproject.toml`, `src`, `refs` and so on. If extracting made a folder inside a folder (`ontofit\ontofit`), use the inner one.
 
 ### A3. Open CMD in that folder
@@ -165,14 +165,23 @@ Keep the CMD window open while you use the app. To stop the app, click in the CM
 In the sidebar on the left:
 
 1. **Ontology.** The app audits one ontology at a time. Pick one of:
+   - **BioPortal acronym** (the easiest): type the ontology's acronym, e.g. `SEPON` for the Sepsis Ontology, and press **Enter**. The app downloads its KGX files from KG-BioPortal (needs internet) and keeps a copy in `C:\Users\<you>\.cache\ontofit\kgx\<ACRONYM>`.
    - **OWL file**: upload a single OWL file (`.owl`, `.owx`, `.ofn`, `.rdf`, `.ttl`), for example the SEPON file from BioPortal. The box takes one file; to audit another, click the **x** next to the first file and upload the next one (or use `ontofit compare` from Part C).
-   - **KGX build**: upload `NAME_nodes.tsv` in the **Nodes file** box and `NAME_edges.tsv` in the **Edges file** box.
-   - **BioPortal acronym**: type the ontology's BioPortal acronym, e.g. `SEPON` for the Sepsis Ontology (needs internet).
+   - **KGX files (advanced)**: upload `NAME_nodes.tsv` in the **Nodes file** box and `NAME_edges.tsv` in the **Edges file** box. BioPortal's own pages don't offer these files; they come from KG-BioPortal, and the acronym option saves them in the folder above.
 
-   If something does not fit (a missing edges file, a nodes file in the edges box, a file that is not an ontology), a pop-up in the middle of the screen says what to change. Click **OK** to close it.
-2. **Reference lists.** Sepsis-3, MIMIC-Sepsis and SSC 2026 are already selected. Click the **x** on a list to leave it out. You can also upload your own CSV lists (columns `concept_id,label,synonyms,category,role,source`; separate synonyms with `|`).
-3. **Metadata (optional).** Upload a YAML file such as `meta\SEPON.yaml` to fill in the FAIR checks (status, release date, publication...).
+   **Run audit** stays greyed out until the ontology is chosen, and a line under it says what is still missing. If a file does not fit (a nodes file in the edges box, a file that is not an ontology), a pop-up in the middle of the screen says what to change. Click **OK** to close it.
+2. **Reference lists.** All five bundled lists are ticked, grouped as in the paper. Untick a list to leave it out.
+   - **Primary**: Sepsis-3 with SOFA 1996, and the Surviving Sepsis Campaign 2021 guidelines. These were the current editions when SEPON was released, so they are the paper's main test.
+   - **Primary and currency**: the MIMIC-Sepsis variables (ICU data), which the paper uses in both tests.
+   - **Currency**: Sepsis-3 with SOFA-2 (2025), and the Surviving Sepsis Campaign 2026 guidelines, the newest editions.
+
+   You can also upload your own CSV lists (columns `concept_id,label,synonyms,category,role,source`; separate synonyms with `|`).
+3. **Advanced: metadata file (optional).** Click it to open. **Download an example file** gives a template to fill in (status, release date, contact, homepage, publication), or upload `meta\SEPON.yaml` for SEPON. The FAIR checks use it; anything left out shows as unknown, not as a failure.
 4. Click **Run audit**. A large **Running the audit...** panel covers the middle of the screen while it works (a few seconds for SEPON). When it finishes, a green pop-up shows the class count and the coverage of each list; an error shows in a red pop-up instead.
+
+The app uses the paper's words. **Present (tool)** is what the tool's lexical matching proposes, before anyone reviews it. **Suitable after review** is the share of concepts for which two reviewers found a suitable class: the paper's headline figure. For SEPON V1.0.0 with the five bundled lists, the app shows the paper's reviewed figures beside its own, in an extra column. For any other ontology there are no reviewed figures until you review the matches yourself (the verdict column of each coverage CSV).
+
+Which file you audit changes Present (tool) a little. An **OWL file** has labels and synonyms and gives the paper's Table 4 figures (for SEPON: 21/38, 18/68, 45/78, 24/55, 21/112). The **acronym** and **KGX** options use the KGX build, which has no synonyms, and give the peer-comparison figures of Table 6 (for SEPON: 50%, 22%, 51%, 40%, 13%). The app says which one it used.
 
 ### D3. Read and download the results
 

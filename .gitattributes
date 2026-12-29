@@ -1,1 +1,13 @@
-*.bat text eol=crlf
+# Keep text files LF in every checkout so results and checksums match on all platforms
+*.csv  text eol=lf
+*.tsv  text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.py   text eol=lf
+*.toml text eol=lf
+*.cff  text eol=lf
+*.ofn  text eol=lf
+*.bat  text eol=crlf

@@ -41,8 +41,20 @@ def main():
     run_audit(a.sepon_owl, refs, out / "SEPON_owl", ROOT / "meta" / "SEPON.yaml", cache)
     folders = [str(fetch_kgx(p, cache / "kgx")) for p in PEERS]
     run_compare(folders, refs, out / "compare", cache)
-    subprocess.run([sys.executable, str(ROOT / "scripts" / "review_stats.py"), str(out / "review" / "stats.json")], check=True)
-    print("Done. Paper figures: results/SEPON_owl/summary.json, results/compare/comparison.csv, results/review/stats.json")
+    (out / "review").mkdir(parents=True, exist_ok=True)
+    (out / "figures").mkdir(parents=True, exist_ok=True)
+    ratings = ROOT / "results" / "review" / "SEPON_review_ratings.csv"
+    import importlib.util
+    steps = [("review_stats.py", [out / "review" / "stats.json"]),
+             ("review_summary.py", [ratings, out / "review" / "summary.json"]),
+             ("make_fig2.py", [out / "figures" / "fig2_mimic_by_area.png"])]
+    if importlib.util.find_spec("matplotlib") is None:
+        print("note: matplotlib is not installed, so Fig. 2 is skipped (pip install -e \".[figures]\").")
+        steps = steps[:-1]
+    for script, args in steps:
+        subprocess.run([sys.executable, str(ROOT / "scripts" / script), *map(str, args)], check=True)
+    print(f"Done. Paper tables and Fig. 2: {out}/SEPON_owl/summary.json, {out}/compare/comparison.csv, "
+          f"{out}/review/stats.json, {out}/figures/fig2_mimic_by_area.png")
 
 
 if __name__ == "__main__":

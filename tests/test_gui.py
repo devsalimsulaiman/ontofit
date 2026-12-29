@@ -100,9 +100,14 @@ def test_app_starts_with_bundled_lists(monkeypatch):
     monkeypatch.setenv("ONTOFIT_REFS", str(ROOT / "refs"))
     at = st_testing.AppTest.from_file(APP, default_timeout=60).run()
     assert not at.exception
-    picked = at.sidebar.multiselect[0].value
-    assert set(picked) == {"sepsis3_definition", "mimic_sepsis_variables", "ssc2026_concepts"}
-    assert at.sidebar.radio[0].options == ["OWL file", "KGX build", "BioPortal acronym"]
+    picked = [c.key.removeprefix("ref_") for c in at.sidebar.checkbox if c.value]
+    # The paper's order (Table 4): two primary lists (refs/archive), MIMIC-Sepsis (both), two currency lists.
+    assert picked == ["sepsis3_definition_sofa1996", "ssc2021_concepts", "mimic_sepsis_variables",
+                      "sepsis3_definition", "ssc2026_concepts"]
+    from ontofit.gui import ref_title
+    assert [ref_title(p).split(":")[0] for p in picked] == ["Primary", "Primary", "Primary and currency",
+                                                            "Currency", "Currency"]
+    assert at.sidebar.radio[0].options == ["BioPortal acronym", "OWL file", "KGX files (advanced)"]
 
 
 def test_app_shows_results(monkeypatch, tmp_path):
@@ -118,7 +123,7 @@ def test_app_shows_results(monkeypatch, tmp_path):
     assert not at.exception
     assert at.title[0].value == "Audit: toy"
     assert [t.label for t in at.tabs] == ["Coverage", "Structure", "Metadata (FAIR)", "Report"]
-    assert len(at.expander) == 3  # one per reference list
+    assert len(at.main.expander) == 3  # one per reference list
 
 
 def _dialog_text(at) -> str:
@@ -126,12 +131,29 @@ def _dialog_text(at) -> str:
     return " ".join(str(e.value) for kind in ("success", "warning", "error") for e in getattr(at, kind))
 
 
-def test_app_reports_missing_input(monkeypatch):
+def test_run_button_waits_for_an_ontology(monkeypatch):
     monkeypatch.setenv("ONTOFIT_REFS", str(ROOT / "refs"))
     at = st_testing.AppTest.from_file(APP, default_timeout=60).run()
-    at.sidebar.button[0].click().run()
     assert not at.exception
-    assert "Upload an OWL file" in _dialog_text(at)
+    assert at.sidebar.button[0].disabled
+    assert any("enable Run audit" in c.value for c in at.sidebar.caption)
+    at.sidebar.text_input[0].set_value("SEPON").run()
+    assert not at.sidebar.button[0].disabled
+    at.sidebar.radio[0].set_value("OWL file").run()
+    assert at.sidebar.button[0].disabled
+    at.sidebar.radio[0].set_value("KGX files (advanced)").run()
+    assert at.sidebar.button[0].disabled
+    assert any("KG-BioPortal" in c.value for c in at.sidebar.caption)
+
+
+def test_example_metadata_file_is_valid():
+    import yaml
+    from ontofit.gui import EXAMPLE_META
+    from ontofit.metadata import CHECKS
+
+    data = yaml.safe_load(EXAMPLE_META.read_text(encoding="utf-8"))
+    assert set(data) >= {"status", "released", "contact", "homepage", "publication", "audit_date"}
+    assert set(data) - {"audit_date", "released"} <= {key for key, *_ in CHECKS}
 
 
 def test_app_unknown_acronym_suggests(monkeypatch):

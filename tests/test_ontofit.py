@@ -143,3 +143,14 @@ def test_audit_report_is_deterministic(tmp_path):
     assert a["inputs"]["sha256"] == b["inputs"]["sha256"]
     lic = next(f for f in a["fair"] if f["check"] == "license")
     assert lic["result"] == "fail" and lic["source"] == "ontology file header"
+
+
+def test_input_checksums_ignore_line_endings(tmp_path):
+    """A Windows checkout (CRLF) records the same reference-list checksums as the release (LF)."""
+    from ontofit.cli import _inputs
+    lf = Path(__file__).resolve().parents[1] / "refs" / "sepsis3_definition.csv"
+    crlf = tmp_path / "sepsis3_definition.csv"
+    crlf.write_bytes(lf.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
+    a = _inputs(str(lf), None, [lf], None, tmp_path)["sha256"]["refs/sepsis3_definition.csv"]
+    b = _inputs(str(crlf), None, [crlf], None, tmp_path)["sha256"]["refs/sepsis3_definition.csv"]
+    assert a == b

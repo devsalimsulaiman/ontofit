@@ -1,6 +1,6 @@
 {
   "ontology": "CMO",
-  "source": "KGX:/home/user/work/cache/CMO",
+  "source": "KGX:/home/user/work/ontofit/.cache/kgx/CMO",
   "structure": {
     "classes": 4201,
     "deprecated": 0,
@@ -1216,14 +1216,14 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.0",
+    "ontofit_version": "0.1.1",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "CMO_edges.tsv": "b74d551a22f905a873dcd64d948d903b2136ee5b9be521ae438103adac786bde",
       "CMO_nodes.tsv": "0fe833b4de96bb6689fbb575ae355effd516edda66b9230aa93616fbda63b4ad",
-      "refs/sepsis3_definition.csv": "8e43fbaf9527674f11629070821ed16b9955a32f0b247c05fdf6dedf7fee6116",
-      "refs/mimic_sepsis_variables.csv": "6b819187b86cdc26e61a1e53410b369843175bf0eef36611a52dc40804f5b94f",
-      "refs/ssc2026_concepts.csv": "a39bd70ea061fafea9d3cabf54809593876c06a2d9f5cd1d7a79155a191c95a0",
+      "refs/sepsis3_definition.csv": "d81436f7abe8bf6370718a650459a8a281e52f853630dc561681b1b601b0ba1b",
+      "refs/mimic_sepsis_variables.csv": "c6152536bd237fa33904996bfdf30f0200cd5912583477d13f2fa9863df19123",
+      "refs/ssc2026_concepts.csv": "69016d2425380c3ac6fe3ae11caf337b3a3ac54f2f5a8ec1b74f1e5d17d6e11c",
       "refs/sepsis3_definition_sofa1996.csv": "c061b266e1afe28502ab3ac455fb8c085c352247b98c84d94266c41ff69911e2",
       "refs/ssc2021_concepts.csv": "b2573af0fdff9ff4fc9ed2741fa304bd7da5fa95591bf1a586297e71f9920b86"
     }

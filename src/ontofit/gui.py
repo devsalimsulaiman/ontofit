@@ -22,16 +22,29 @@ from ontofit import __version__
 from ontofit.cli import run_audit
 from ontofit.coverage import COVERED, TIER_ORDER
 from ontofit.loaders import UnknownOntology
+from ontofit.published import SOURCE_NOTE, matched_on, reviewed_for
 from ontofit.upload import OWL_SUFFIXES, UploadError, materialise, zip_folder
 
-# Display names for the reference lists shipped in refs/.
+# Display names for the bundled reference lists, labelled by their role in the paper:
+# primary test (the editions current when SEPON was released), currency test (the newest
+# editions) and ICU data (variables of a MIMIC-IV sepsis cohort). The two primary lists live
+# in refs/archive/, where the paper's scripts and checksums expect them.
 REF_NAMES = {
-    "sepsis3_definition": "Sepsis-3 with SOFA-2 (Singer 2016; Ranzani 2025)",
-    "mimic_sepsis_variables": "MIMIC-Sepsis variables (Huang et al. 2025)",
-    "ssc2026_concepts": "Surviving Sepsis Campaign 2026 (Prescott et al.)",
+    "sepsis3_definition_sofa1996": "Primary: Sepsis-3 with SOFA 1996 (Singer 2016; Vincent 1996)",
+    "ssc2021_concepts": "Primary: Surviving Sepsis Campaign 2021 (Evans et al.)",
+    "mimic_sepsis_variables": "Primary and currency: MIMIC-Sepsis variables (Huang et al. 2025)",
+    "sepsis3_definition": "Currency: Sepsis-3 with SOFA-2 (Ranzani et al. 2025)",
+    "ssc2026_concepts": "Currency: Surviving Sepsis Campaign 2026 (Prescott et al.)",
+}
+ROLE_HELP = {
+    "Primary": "The editions that were current when SEPON was released (May 2024): the paper's main test.",
+    "Currency": "The newest editions, to show how current the ontology is.",
+    "Primary and currency": "ICU data: variables recorded for a sepsis cohort in the MIMIC-IV intensive "
+                            "care database. The paper uses this list in both tests.",
 }
 OWL_TYPES = sorted(s.lstrip(".") for s in OWL_SUFFIXES)
 ASSETS = Path(__file__).with_name("assets")
+EXAMPLE_META = ASSETS / "metadata_example.yaml"
 BLUE = "#1F6FB2"
 # The sidebar colour also lives in the theme (.streamlit/config.toml, `ontofit gui`);
 # this CSS keeps it when the app is started some other way.
@@ -66,24 +79,39 @@ def refs_dir() -> Path | None:
 
 
 def bundled_refs() -> dict[str, Path]:
+    """Lists in refs/ and refs/archive/, in the paper's order (known lists first)."""
     d = refs_dir()
-    return {p.stem: p for p in sorted(d.glob("*.csv"))} if d else {}
+    if not d:
+        return {}
+    found = {p.stem: p for p in sorted(d.glob("*.csv")) + sorted((d / "archive").glob("*.csv"))}
+    order = list(REF_NAMES) + sorted(set(found) - set(REF_NAMES))
+    return {stem: found[stem] for stem in order if stem in found}
 
 
 def ref_title(stem: str) -> str:
     return REF_NAMES.get(stem, stem)
 
 
-def coverage_table(summary: dict) -> pd.DataFrame:
-    """One row per reference list: tier counts and coverage."""
+def _pct(k: int, n: int) -> str:
+    return f"{k} ({k / n * 100:.0f}%)" if n else str(k)
+
+
+def coverage_table(summary: dict, reviewed: dict | None = None) -> pd.DataFrame:
+    """One row per reference list, in the paper's words: Present (tool) is the tool's lexical
+    match; Suitable after review is the published two-reviewer figure, where one applies."""
+    reviewed = reviewed or {}
     rows = []
     for stem, c in summary["coverage"].items():
-        rows.append({"reference list": ref_title(stem), "concepts": c["concepts"],
-                     **{t: c["tiers"][t] for t in TIER_ORDER},
-                     "covered": c["covered"],
-                     "coverage %": None if c["coverage"] is None else round(c["coverage"] * 100, 1),
-                     "covered but leaf": c["covered_but_leaf"],
-                     "covered, in relations": c["covered_in_relations"]})
+        row = {"reference list": ref_title(stem), "concepts": c["concepts"],
+               "present (tool)": _pct(c["covered"], c["concepts"])}
+        if reviewed:
+            r = reviewed.get(stem)
+            row["suitable after review (paper)"] = (f"{r[0]} ({r[0] / r[1] * 100:.0f}%; {r[2]}–{r[3]})"
+                                                    if r else "not reviewed")
+        row.update({t: c["tiers"][t] for t in TIER_ORDER})
+        row.update({"present but leaf": c["covered_but_leaf"],
+                    "present, in relations": c["covered_in_relations"]})
+        rows.append(row)
     return pd.DataFrame(rows)
 
 
@@ -101,43 +129,74 @@ def _run(source: str, ref_paths: list[Path], meta: tuple[str, bytes] | None, wor
         meta_path.write_bytes(meta[1])
     out = workdir / "results"
     summary = run_audit(source, ref_paths, out, meta_path, cache)
-    st.session_state["result"] = {"summary": summary, "out": str(out)}
+    reviewed = reviewed_for(summary, {p.stem: p for p in ref_paths})
+    st.session_state["result"] = {"summary": summary, "out": str(out), "reviewed": reviewed}
 
 
 def sidebar() -> None:
     st.sidebar.caption(f"Fitness-for-use audit of biomedical ontologies · v{__version__}")
 
+    if "acronym" in st.session_state:  # keep a typed acronym when switching to another source and back
+        st.session_state["acronym"] = st.session_state["acronym"]
     st.sidebar.header("1. Ontology")
-    mode = st.sidebar.radio("Source", ["OWL file", "KGX build", "BioPortal acronym"],
+    mode = st.sidebar.radio("Source", ["BioPortal acronym", "OWL file", "KGX files (advanced)"],
                             label_visibility="collapsed",
                             help="Audit one ontology at a time.")
-    uploads, acronym = [], ""
+    uploads, acronym, ready, hint = [], "", False, ""
     if mode == "OWL file":
         f = st.sidebar.file_uploader("One OWL file (OWL/XML, functional syntax, RDF/XML or Turtle)",
                                      type=OWL_TYPES, accept_multiple_files=False)
         uploads = [f] if f else []
-    elif mode == "KGX build":
+        ready, hint = bool(f), "Upload an OWL file to enable Run audit."
+    elif mode == "KGX files (advanced)":
+        st.sidebar.caption(
+            "KGX files are tables of an ontology's classes (nodes) and links (edges), made by "
+            "[KG-BioPortal](https://github.com/ncbo/kg-bioportal), not by BioPortal itself. "
+            "The acronym option downloads them for you and keeps a copy in "
+            "`.cache/ontofit/kgx/<ACRONYM>` in your user folder; upload that pair here.")
         nodes = st.sidebar.file_uploader("Nodes file (NAME_nodes.tsv)", type=["tsv"], key="kgx_nodes")
         edges = st.sidebar.file_uploader("Edges file (NAME_edges.tsv)", type=["tsv"], key="kgx_edges")
         uploads = [f for f in (nodes, edges) if f]
+        ready = bool(nodes and edges)
+        hint = ("Add the edges file too." if nodes and not edges else
+                "Add the nodes file too." if edges and not nodes else
+                "Upload the nodes and the edges file to enable Run audit.")
     else:
-        acronym = st.sidebar.text_input("Acronym", placeholder="e.g. SEPON", key="acronym",
-                                        help="Downloads the KG-BioPortal KGX build (needs internet).").strip()
+        acronym = st.sidebar.text_input("BioPortal acronym", placeholder="e.g. SEPON", key="acronym",
+                                        help="Downloads the ontology's KGX files from KG-BioPortal "
+                                             "(needs internet). Press Enter after typing.").strip()
+        ready, hint = bool(acronym), "Type an acronym (e.g. SEPON) and press Enter to enable Run audit."
 
     st.sidebar.header("2. Reference lists")
     shipped = bundled_refs()
-    chosen = st.sidebar.multiselect("Bundled lists", list(shipped), default=list(shipped),
-                                    format_func=ref_title)
-    if not shipped:
-        st.sidebar.info("No bundled lists found. Set ONTOFIT_REFS to the refs/ folder, or upload CSVs.")
+    chosen = []
+    groups: dict[str, list[str]] = {}
+    for stem in shipped:
+        role = ref_title(stem).split(": ", 1)[0] if ": " in ref_title(stem) else "Other bundled lists"
+        groups.setdefault(role, []).append(stem)
+    for role, stems in groups.items():
+        st.sidebar.markdown(f"**{role}**", help=ROLE_HELP.get(role))
+        for stem in stems:
+            label = ref_title(stem).split(": ", 1)[-1]
+            if st.sidebar.checkbox(label, value=True, key=f"ref_{stem}"):
+                chosen.append(stem)
     extra = st.sidebar.file_uploader(
         "Your own lists (CSV with concept_id, label, synonyms, category, role, source)",
         type=["csv"], accept_multiple_files=True)
 
-    st.sidebar.header("3. Metadata (optional)")
-    meta = st.sidebar.file_uploader("YAML with status, released, publication...", type=["yaml", "yml"])
+    with st.sidebar.expander("Advanced: metadata file (optional)"):
+        st.caption("A small YAML file with facts that are not inside the ontology file, such as its "
+                   "release status, release date, contact, homepage and publication. The FAIR "
+                   "checks use it; anything left out is reported as unknown, not as a failure.")
+        st.download_button("Download an example file", EXAMPLE_META.read_bytes() if EXAMPLE_META.exists()
+                           else b"", file_name="metadata_example.yaml", mime="text/yaml",
+                           width="stretch", disabled=not EXAMPLE_META.exists())
+        meta = st.file_uploader("Metadata YAML", type=["yaml", "yml"])
 
-    if not st.sidebar.button("Run audit", type="primary", width="stretch"):
+    clicked = st.sidebar.button("Run audit", type="primary", width="stretch", disabled=not ready)
+    if not ready:
+        st.sidebar.caption(hint)
+    if not clicked:
         return
     if not uploads and not acronym:
         notify("warning", "Nothing to audit yet",
@@ -174,11 +233,22 @@ def sidebar() -> None:
         notify("error", "Audit failed", f"{type(e).__name__}: {e}")
     else:
         overlay.empty()
-        summary = st.session_state["result"]["summary"]
-        lines = [f"**{summary['ontology']}** was audited: {summary['structure']['classes']:,} classes."]
+        res = st.session_state["result"]
+        summary, reviewed = res["summary"], res.get("reviewed", {})
+        lines = [f"**{summary['ontology']}** was audited: {summary['structure']['classes']:,} classes.",
+                 "", "**Present (tool)**, the tool's lexical matches:"]
         for stem, c in summary["coverage"].items():
             pct = "n/a" if c["coverage"] is None else f"{c['coverage'] * 100:.1f}%"
-            lines.append(f"- {ref_title(stem)}: **{pct}** ({c['covered']} of {c['concepts']} concepts)")
+            line = f"- {ref_title(stem)}: **{pct}** ({c['covered']} of {c['concepts']})"
+            if stem in reviewed:
+                k, n = reviewed[stem][:2]
+                line += f"; suitable after review in the paper: {k} of {n} ({k / n * 100:.0f}%)"
+            lines.append(line)
+        note = matched_on(summary)
+        lines.append("\n" + (note + " " if note else "")
+                     + ("This file was recognised as SEPON V1.0.0 from its content (namespace, version "
+                        "and class count), so the paper's two-reviewer figures are shown as suitable after review."
+                        if reviewed else "These are candidate matches; experts have not reviewed them."))
         notify("success", "Audit finished", "\n".join(lines))
 
 
@@ -238,20 +308,29 @@ def show_notice() -> None:
     popup()
 
 
-def show_coverage(summary: dict, out: Path) -> None:
+def show_coverage(summary: dict, out: Path, reviewed: dict | None = None) -> None:
+    reviewed = reviewed or {}
     if not summary["coverage"]:
         st.info("No reference list was selected, so there is no coverage to show.")
         return
-    st.dataframe(coverage_table(summary), hide_index=True, width="stretch")
-    st.caption("Covered = exact, core or fuzzy match. All matches are candidates for two-reviewer "
-               "adjudication (fill the verdict column of the CSV); only adjudicated numbers belong in a paper.")
+    st.dataframe(coverage_table(summary, reviewed), hide_index=True, width="stretch")
+    st.caption("**Present (tool)**: the tool proposed a class by an exact, core or fuzzy match. These are "
+               "candidate matches, not reviewed results. **Suitable after review**: reviewers judged that "
+               "a suitable class exists (verdict correct, or missed by the tool), the figure a paper "
+               "reports; fill the verdict column of each CSV to review a new ontology. "
+               + matched_on(summary))
+    if reviewed:
+        st.caption(SOURCE_NOTE + " Each row shows the count, the share and its 95% confidence interval.")
     for stem, c in summary["coverage"].items():
         with st.expander(ref_title(stem), expanded=len(summary["coverage"]) == 1):
-            m = st.columns(4)
+            r = reviewed.get(stem)
+            m = st.columns(5 if r else 4)
             m[0].metric("Concepts", c["concepts"])
-            m[1].metric("Covered", c["covered"])
-            m[2].metric("Coverage", "n/a" if c["coverage"] is None else f"{c['coverage'] * 100:.1f}%")
-            m[3].metric("Covered but bare leaf", c["covered_but_leaf"])
+            m[1].metric("Present (tool)", c["covered"])
+            m[2].metric("Present (tool) %", "n/a" if c["coverage"] is None else f"{c['coverage'] * 100:.1f}%")
+            m[3].metric("Present but bare leaf", c["covered_but_leaf"])
+            if r:
+                m[4].metric("Suitable after review (paper)", f"{r[0]} ({r[0] / r[1] * 100:.0f}%)")
             st.bar_chart(pd.DataFrame({"concepts": [c["tiers"][t] for t in TIER_ORDER]}, index=TIER_ORDER),
                          color=BLUE)
             cats = pd.DataFrame([{"category": k, **v} for k, v in c["by_category"].items()])
@@ -302,10 +381,11 @@ def results() -> None:
         st.markdown(
             "Audit how fit a biomedical ontology is for clinical use: structure, labels, FAIR metadata "
             "and coverage of reference concept lists.\n\n"
-            "1. In the sidebar, choose **OWL file** and upload one file (OWL/XML, functional syntax, "
-            "RDF/XML, Turtle), or **KGX build** and upload its `*_nodes.tsv` + `*_edges.tsv` pair, "
-            "or enter a BioPortal acronym. One ontology at a time.\n"
-            "2. Pick the reference lists (Sepsis-3, MIMIC-Sepsis, SSC 2026, or your own CSV).\n"
+            "1. In the sidebar, type a **BioPortal acronym** (e.g. SEPON), or upload one **OWL file** "
+            "(OWL/XML, functional syntax, RDF/XML, Turtle), or, under **KGX files (advanced)**, an "
+            "ontology's `*_nodes.tsv` + `*_edges.tsv` pair. One ontology at a time.\n"
+            "2. Pick the reference lists: the primary lists (Sepsis-3 with SOFA 1996, SSC 2021), "
+            "the currency lists (SOFA-2, SSC 2026), MIMIC-Sepsis (used in both), or your own CSV.\n"
             "3. Press **Run audit**.\n\n"
             "Uploaded files stay on this computer; nothing is sent anywhere unless you use an acronym, "
             "which downloads the public KG-BioPortal build.")
@@ -318,7 +398,7 @@ def results() -> None:
                        type="primary")
     tabs = st.tabs(["Coverage", "Structure", "Metadata (FAIR)", "Report"])
     with tabs[0]:
-        show_coverage(summary, out)
+        show_coverage(summary, out, res.get("reviewed"))
     with tabs[1]:
         show_structure(summary, out)
     with tabs[2]:

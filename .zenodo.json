@@ -37,7 +37,7 @@
     "Surviving Sepsis Campaign",
     "MIMIC"
   ],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "related_identifiers": [
     {
       "identifier": "https://github.com/devsalimsulaiman/ontofit",

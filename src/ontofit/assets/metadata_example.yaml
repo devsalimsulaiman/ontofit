@@ -1,0 +1,12 @@
+# Example metadata file for ontofit. Fill in what you know and leave the rest blank ("").
+# A blank field is reported as "unknown", never as a failure.
+# Version and license are read from the ontology itself when it states them;
+# set them here only to override that.
+audit_date: 2026-12-29        # fixes "updated in the last 24 months" to this date (YYYY-MM-DD)
+status: alpha                 # alpha, beta or production
+released: 2024-05-14          # date of the version you are auditing (YYYY-MM-DD)
+contact: "Name (Institution)"
+homepage: ""                  # project page or repository URL
+publication: ""               # DOI or URL of a paper describing the ontology
+# license: CC-BY-4.0
+# version: "1.0.0"

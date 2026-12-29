@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use ontofit, please cite it as below."
 title: "ontofit: fitness-for-use audit of biomedical ontologies"
 type: software
-version: 0.1.0
+version: 0.1.1
 license: MIT
-doi: 10.5281/zenodo.25766035
+doi: 10.5281/zenodo.25766034   # all versions; each release also has its own DOI on Zenodo
 repository-code: https://github.com/devsalimsulaiman/ontofit
 authors:
   - family-names: "Sulaiman"

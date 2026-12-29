@@ -37,10 +37,13 @@ def _inputs(source: str, onto, refs: list[Path], meta_file: Path | None, cache: 
         folder = src if src.is_dir() else cache / "kgx" / str(source)
         for f in sorted(folder.glob("*.tsv")):
             files[f.name] = _sha256(f)
+    # Text inputs are hashed with line endings normalised to LF, so a Windows checkout
+    # (CRLF) gives the same checksum as the released files.
+    from .published import content_sha256
     for r in refs:
-        files[f"refs/{r.name}"] = _sha256(r)
+        files[f"refs/{r.name}"] = content_sha256(r)
     if meta_file:
-        files[f"meta/{meta_file.name}"] = _sha256(meta_file)
+        files[f"meta/{meta_file.name}"] = content_sha256(meta_file)
     from . import __version__
     return {"ontofit_version": __version__, "kg_bioportal_release": None if src.is_file() else KGB_RELEASE,
             "sha256": files}
