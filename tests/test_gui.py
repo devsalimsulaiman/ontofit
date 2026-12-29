@@ -153,6 +153,7 @@ def test_app_unknown_acronym_suggests(monkeypatch):
     assert use
     use[0].click().run()
     assert at.sidebar.text_input[0].value == "SEPON"
+    assert not _busy_left(at)
 
 
 def test_app_success_popup(monkeypatch):
@@ -165,6 +166,19 @@ def test_app_success_popup(monkeypatch):
     at.sidebar.button[0].click().run()
     assert not at.exception
     assert "was audited" in _dialog_text(at)
+    assert not _busy_left(at)  # the big loading panel is removed once the audit ends
+
+
+def _busy_left(at):
+    return any('class="ontofit-busy"' in m.value for m in at.markdown)
+
+
+def test_busy_overlay_html():
+    from ontofit.gui import busy_overlay_html
+
+    out = busy_overlay_html("a<b>.owl")
+    assert "Running the audit" in out and "ontofit-busy" in out
+    assert "a&lt;b&gt;.owl" in out and "<b>" not in out
 
 
 def test_theme_matches_config_toml():

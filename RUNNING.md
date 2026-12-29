@@ -172,7 +172,7 @@ In the sidebar on the left:
    If something does not fit (a missing edges file, a nodes file in the edges box, a file that is not an ontology), a pop-up in the middle of the screen says what to change. Click **OK** to close it.
 2. **Reference lists.** Sepsis-3, MIMIC-Sepsis and SSC 2026 are already selected. Click the **x** on a list to leave it out. You can also upload your own CSV lists (columns `concept_id,label,synonyms,category,role,source`; separate synonyms with `|`).
 3. **Metadata (optional).** Upload a YAML file such as `meta\SEPON.yaml` to fill in the FAIR checks (status, release date, publication...).
-4. Click **Run audit**. A spinner shows while it works (a few seconds for SEPON). When it finishes, a green pop-up shows the class count and the coverage of each list; an error shows in a red pop-up instead.
+4. Click **Run audit**. A large **Running the audit...** panel covers the middle of the screen while it works (a few seconds for SEPON). When it finishes, a green pop-up shows the class count and the coverage of each list; an error shows in a red pop-up instead.
 
 ### D3. Read and download the results
 

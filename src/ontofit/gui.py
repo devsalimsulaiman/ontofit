@@ -9,6 +9,7 @@ coverage, structure, metadata and the Markdown report, and download the outputs.
 """
 from __future__ import annotations
 
+import html
 import json
 import os
 import tempfile
@@ -39,6 +40,18 @@ CSS = """
 [data-testid="stSidebar"] { background-color: #E6F0FA; border-right: 1px solid #C9DCF0; }
 [data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color: #17456E; }
 div[role="dialog"] [data-testid="stAlert"] p { font-size: 1.05rem; }
+.ontofit-busy { position: fixed; inset: 0; z-index: 999999; display: flex; align-items: center;
+  justify-content: center; background: rgba(23, 50, 77, 0.45); backdrop-filter: blur(2px); }
+.ontofit-busy-card { background: #FFFFFF; border-top: 6px solid #1F6FB2; border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(23, 50, 77, 0.35); padding: 2.4rem 3rem; max-width: 560px; width: 90%;
+  text-align: center; }
+.ontofit-busy-spinner { width: 84px; height: 84px; margin: 0 auto 1.4rem; border-radius: 50%;
+  border: 9px solid #D6E6F5; border-top-color: #1F6FB2; animation: ontofit-spin 0.9s linear infinite; }
+.ontofit-busy-title { font-size: 2rem; font-weight: 700; color: #17456E; margin-bottom: 0.4rem; }
+.ontofit-busy-what { font-size: 1.1rem; font-weight: 600; color: #1F6FB2; margin-bottom: 0.9rem;
+  word-break: break-all; }
+.ontofit-busy-note { font-size: 0.95rem; color: #3C5A78; line-height: 1.45; }
+@keyframes ontofit-spin { to { transform: rotate(360deg); } }
 </style>
 """
 
@@ -137,30 +150,53 @@ def sidebar() -> None:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(f.getvalue())
         ref_paths.append(p)
+    what = ", ".join(f.name for f in uploads) if uploads else acronym
+    overlay = st.empty()
+    overlay.markdown(busy_overlay_html(what), unsafe_allow_html=True)
     try:
-        with st.spinner("Loading the ontology and running the audit..."):
-            if uploads:
-                source = materialise([(f.name, f.getvalue()) for f in uploads], workdir / "input")
-                cache = workdir / ".cache"
-            else:
-                source, cache = acronym, Path.home() / ".cache" / "ontofit"
-            _run(str(source), ref_paths, (meta.name, meta.getvalue()) if meta else None, workdir, cache)
+        if uploads:
+            source = materialise([(f.name, f.getvalue()) for f in uploads], workdir / "input")
+            cache = workdir / ".cache"
+        else:
+            source, cache = acronym, Path.home() / ".cache" / "ontofit"
+        _run(str(source), ref_paths, (meta.name, meta.getvalue()) if meta else None, workdir, cache)
     except UploadError as e:
+        overlay.empty()
         notify("warning", "Check the upload", str(e))
     except UnknownOntology as e:
+        overlay.empty()
         notify("error", "Acronym not found",
                f"**{e.acronym}** is not an ontology acronym that KG-BioPortal provides.",
                suggestions=e.suggestions)
     except Exception as e:  # loader or network failure: show it, keep the app alive
+        overlay.empty()
         st.session_state.pop("result", None)
         notify("error", "Audit failed", f"{type(e).__name__}: {e}")
     else:
+        overlay.empty()
         summary = st.session_state["result"]["summary"]
         lines = [f"**{summary['ontology']}** was audited: {summary['structure']['classes']:,} classes."]
         for stem, c in summary["coverage"].items():
             pct = "n/a" if c["coverage"] is None else f"{c['coverage'] * 100:.1f}%"
             lines.append(f"- {ref_title(stem)}: **{pct}** ({c['covered']} of {c['concepts']} concepts)")
         notify("success", "Audit finished", "\n".join(lines))
+
+
+def busy_overlay_html(what: str) -> str:
+    """A full-screen 'working' panel shown while the audit runs, so nobody misses it."""
+    what = html.escape(what or "")
+    return f"""
+<div class="ontofit-busy" role="status" aria-live="assertive">
+  <div class="ontofit-busy-card">
+    <div class="ontofit-busy-spinner"></div>
+    <div class="ontofit-busy-title">Running the audit&hellip;</div>
+    <div class="ontofit-busy-what">{what}</div>
+    <div class="ontofit-busy-note">Loading the ontology, checking its structure and metadata, and matching
+    the reference lists. This takes a few seconds for SEPON and up to a few minutes for very large
+    ontologies. Please keep this page open.</div>
+  </div>
+</div>
+"""
 
 
 def notify(kind: str, title: str, body: str, suggestions: list[tuple[str, str]] | None = None) -> None:
