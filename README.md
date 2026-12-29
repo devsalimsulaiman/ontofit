@@ -6,6 +6,8 @@ Fitness-for-use audit of biomedical ontologies. Built for the SEPON (Sepsis Onto
 
 Repository: https://github.com/devsalimsulaiman/ontofit
 
+Archived version 0.1.0: [doi:10.5281/zenodo.25766035](https://doi.org/10.5281/zenodo.25766035)
+
 It reports five things:
 
 1. **Metadata (FAIR- and OBO Foundry-oriented):** license, version, release status, publication, homepage, contact, persistent IRIs, time since last update. Each check says where its value came from (the ontology file header, KG-BioPortal's `onto_stats.yaml`, or a metadata YAML read from the BioPortal page); missing input is "unknown", never "fail".
