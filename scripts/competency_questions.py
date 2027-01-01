@@ -41,7 +41,7 @@ vp = cls('Vasopressor')
 q(4, 'Which drugs are vasopressors?', 'Partly', f'subclasses of Vasopressor: {sorted(L(c) for c in structure.descendants(o, vp))}')
 dprops = [k.rsplit('#', 1)[-1] for k, v in o.properties.items() if not v]
 q(5, 'Can a measurement carry its value, unit or time?', 'No',
-  f'data properties: {dprops}; classes for units of measure: {[l for l in (L(c) or "" for c in o.classes) if re.search(r"\\bunits?\\b(?! *subunit)", l.lower()) and "care unit" not in l.lower()] or "none"}')
+  f'data properties: {dprops}; classes for units of measure: {[l for l in (L(c) or "" for c in o.classes) if re.search(r"\bunits?\b(?! *subunit)", l.lower()) and "care unit" not in l.lower()] or "none"}')
 n = len(o.classes); src = sum(1 for c in o.classes.values() if c.references); xr = sum(1 for c in o.classes.values() if c.xrefs)
 q(6, 'Where does a class’s meaning come from?', 'Partly',
   f'classes citing a source term (plain-text reference property): {src}/{n} ({100*src/n:.1f}%); standard cross-references: {xr}')
