@@ -1,6 +1,6 @@
 {
   "ontology": "LABO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/LABO",
+  "source": "KGX:.cache/kgx/LABO",
   "structure": {
     "classes": 176,
     "deprecated": 0,
@@ -683,7 +683,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "LABO_edges.tsv": "b3b3f978861d4f73674ba03ceb2123c4f78ea778851e84be925df1adb1063758",

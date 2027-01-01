@@ -1,6 +1,6 @@
 {
   "ontology": "CMO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/CMO",
+  "source": "KGX:.cache/kgx/CMO",
   "structure": {
     "classes": 4201,
     "deprecated": 0,
@@ -1216,7 +1216,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "CMO_edges.tsv": "b74d551a22f905a873dcd64d948d903b2136ee5b9be521ae438103adac786bde",

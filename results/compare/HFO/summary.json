@@ -1,6 +1,6 @@
 {
   "ontology": "HFO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/HFO",
+  "source": "KGX:.cache/kgx/HFO",
   "structure": {
     "classes": 1652,
     "deprecated": 0,
@@ -16470,7 +16470,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "HFO_edges.tsv": "fcebdf64738e5af05b9b5865170aeaefcf6c5798bbc184dda2994b50b0e909d3",

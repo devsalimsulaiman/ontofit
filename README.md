@@ -104,7 +104,8 @@ Two optional checks need extra tools:
 
 ```bash
 pip install owlready2            # bundles HermiT 1.3.8; needs Java
-python scripts/hermit_check.py PATH/TO/SEPON.owx results/SEPON_owl          # OWL 2 DL consistency (HermiT)
+python scripts/hermit_check.py PATH/TO/SEPON.owx results/SEPON_owl          # OWL 2 DL consistency (HermiT), two routes
+python scripts/kgx_label_counts.py .cache/kgx results/compare/kgx_label_synonym_counts.csv  # labels/synonyms per peer build
 python scripts/competency_questions.py PATH/TO/SEPON.owx results/SEPON_owl/competency_questions.txt
 python scripts/make_isa_sheets.py PATH/TO/SEPON.owx review_sheets           # blind sample of 100 subclass links
 ```

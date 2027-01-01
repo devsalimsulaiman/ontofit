@@ -1,0 +1,86 @@
+{
+ "population_links": 2306,
+ "sample": 100,
+ "seed": 20261229,
+ "counts": {
+  "reviewer_a": {
+   "Valid is a": 70,
+   "Not is a": 30
+  },
+  "reviewer_b": {
+   "Valid is a": 64,
+   "Not is a": 30,
+   "Unsure": 6
+  },
+  "final": {
+   "Valid is a": 65,
+   "Not is a": 30,
+   "Unsure": 5
+  }
+ },
+ "agreement": {
+  "n": 100,
+  "agreement": 0.92,
+  "kappa": 0.83,
+  "kappa_95ci_bootstrap": [
+   0.71,
+   0.93
+  ],
+  "pabak": 0.88,
+  "gwet_ac1": 0.9,
+  "categories": 3
+ },
+ "not_is_a": {
+  "reviewer_a": {
+   "count": 30,
+   "of": 100,
+   "pct": 30.0,
+   "wilson_95ci": [
+    21.9,
+    39.6
+   ],
+   "links_in_population_estimate": 692
+  },
+  "reviewer_b": {
+   "count": 30,
+   "of": 100,
+   "pct": 30.0,
+   "wilson_95ci": [
+    21.9,
+    39.6
+   ],
+   "links_in_population_estimate": 692
+  },
+  "both_reviewers": {
+   "count": 29,
+   "of": 100,
+   "pct": 29.0,
+   "wilson_95ci": [
+    21.0,
+    38.5
+   ],
+   "links_in_population_estimate": 669
+  },
+  "either_reviewer": {
+   "count": 31,
+   "of": 100,
+   "pct": 31.0,
+   "wilson_95ci": [
+    22.8,
+    40.6
+   ],
+   "links_in_population_estimate": 715
+  },
+  "final": {
+   "count": 30,
+   "of": 100,
+   "pct": 30.0,
+   "wilson_95ci": [
+    21.9,
+    39.6
+   ],
+   "links_in_population_estimate": 692
+  }
+ },
+ "joint_verdicts_pending": 0
+}

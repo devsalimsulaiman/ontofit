@@ -1,6 +1,6 @@
 {
-  "ontology": "cadbbc2b-SEPON",
-  "source": "OWL:/mnt/user-data/uploads/cadbbc2b-SEPON.owx",
+  "ontology": "SEPON",
+  "source": "OWL:/tmp/sin/SEPON.owx",
   "structure": {
     "classes": 1908,
     "deprecated": 0,
@@ -433,10 +433,10 @@
     ]
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": null,
     "sha256": {
-      "cadbbc2b-SEPON.owx": "b2661de66a5366fbedce221d0869152e57a4a06d05286f4e798e818eb7f58f5c",
+      "SEPON.owx": "b2661de66a5366fbedce221d0869152e57a4a06d05286f4e798e818eb7f58f5c",
       "refs/sepsis3_definition.csv": "d81436f7abe8bf6370718a650459a8a281e52f853630dc561681b1b601b0ba1b",
       "refs/mimic_sepsis_variables.csv": "c6152536bd237fa33904996bfdf30f0200cd5912583477d13f2fa9863df19123",
       "refs/ssc2026_concepts.csv": "69016d2425380c3ac6fe3ae11caf337b3a3ac54f2f5a8ec1b74f1e5d17d6e11c",

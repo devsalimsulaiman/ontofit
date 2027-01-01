@@ -45,6 +45,13 @@ def _ac1(a, b, cats):
     return (po - pe) / (1 - pe)
 
 
+# When the tool proposed a class, "No match, correctly" cannot be given (there is
+# a match to judge), but "Missed: SEPON has it" can (the tool proposed the wrong
+# class and SEPON has the right one). PABAK and AC1 on those rows therefore use
+# the four possible categories; the first-pass figures use all five.
+PROPOSED_CATS = [c for c in CATS if c != "No match, correctly"]
+
+
 def agreement(a, b, cats=CATS, boot=2000):
     po, pe, k = _kappa(a, b)
     q = len(cats)
@@ -59,7 +66,7 @@ def agreement(a, b, cats=CATS, boot=2000):
     ks.sort()
     ci = [round(ks[int(0.025 * len(ks))], 2), round(ks[int(0.975 * len(ks)) - 1], 2)]
     return {"n": len(a), "agreement": round(po, 3), "kappa": round(k, 2), "kappa_95ci_bootstrap": ci,
-            "pabak": round((q * po - 1) / (q - 1), 2), "gwet_ac1": round(_ac1(a, b, cats), 2)}
+            "pabak": round((q * po - 1) / (q - 1), 2), "gwet_ac1": round(_ac1(a, b, cats), 2), "categories": q}
 
 
 def confusion(a, b, cats=CATS):
@@ -81,7 +88,7 @@ def main(out=None):
         prop = [r for r in rs if r["tool_class"]]
         first = [r for r in rs if r["reviewer_b_protocol"]]
         res["agreement"][name] = {
-            "tool_proposed_matches": agreement([r["reviewer_a"] for r in prop], [r["reviewer_b_protocol"] for r in prop]),
+            "tool_proposed_matches": agreement([r["reviewer_a"] for r in prop], [r["reviewer_b_protocol"] for r in prop], cats=PROPOSED_CATS),
             "first_pass_overall": agreement([r["reviewer_a"] for r in first], [r["reviewer_b_protocol"] for r in first]),
         }
     res["agreement"]["confusion_tool_proposed"] = {"rows_reviewer_A_cols_reviewer_B": confusion(

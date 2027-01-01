@@ -1,6 +1,6 @@
 {
   "ontology": "ID-AMR",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/ID-AMR",
+  "source": "KGX:.cache/kgx/ID-AMR",
   "structure": {
     "classes": 325,
     "deprecated": 0,
@@ -2221,7 +2221,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "ID-AMR_edges.tsv": "adc9c3733f26065775b160b981fe60d62f8d948858d7de5a5eb9f96652276438",

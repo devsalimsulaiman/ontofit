@@ -1,5 +1,5 @@
-# Clean-environment test runs, 2026-12-29T21:12Z, Python 3.13.18, Linux x86_64 (local), ontofit 0.1.1
+# Clean-environment test runs, 2026-12-31T17:11Z, Python 3.13.18, Linux x86_64 (local), ontofit 0.1.2
 ## 1. Core install (requirements-lock.txt + .[test]); app tests are skipped because Streamlit is not installed
-25 passed, 1 skipped in 0.38s
+26 passed, 1 skipped in 0.72s
 ## 2. With the optional app extra (.[gui,test]); app tests included
-56 passed in 8.79s
+57 passed in 7.78s

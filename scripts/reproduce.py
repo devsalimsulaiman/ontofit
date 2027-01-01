@@ -47,6 +47,7 @@ def main():
     import importlib.util
     steps = [("review_stats.py", [out / "review" / "stats.json"]),
              ("review_summary.py", [ratings, out / "review" / "summary.json"]),
+             ("isa_stats.py", [out / "review" / "isa_stats.json"]),
              ("make_fig2.py", [out / "figures" / "fig2_mimic_by_area.png"])]
     if importlib.util.find_spec("matplotlib") is None:
         print("note: matplotlib is not installed, so Fig. 2 is skipped (pip install -e \".[figures]\").")
@@ -54,7 +55,7 @@ def main():
     for script, args in steps:
         subprocess.run([sys.executable, str(ROOT / "scripts" / script), *map(str, args)], check=True)
     print(f"Done. Paper tables and Fig. 2: {out}/SEPON_owl/summary.json, {out}/compare/comparison.csv, "
-          f"{out}/review/stats.json, {out}/figures/fig2_mimic_by_area.png")
+          f"{out}/review/stats.json, {out}/review/isa_stats.json, {out}/figures/fig2_mimic_by_area.png")
 
 
 if __name__ == "__main__":

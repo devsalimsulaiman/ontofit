@@ -1,4 +1,4 @@
-# Fitness-for-use audit: cadbbc2b-SEPON
+# Fitness-for-use audit: SEPON
 
 ## Metadata (FAIR- and OBO Foundry-oriented)
 

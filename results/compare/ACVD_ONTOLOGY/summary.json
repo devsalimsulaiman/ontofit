@@ -1,6 +1,6 @@
 {
   "ontology": "ACVD_ONTOLOGY",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/ACVD_ONTOLOGY",
+  "source": "KGX:.cache/kgx/ACVD_ONTOLOGY",
   "structure": {
     "classes": 1736,
     "deprecated": 0,
@@ -3239,7 +3239,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "ACVD_ONTOLOGY_edges.tsv": "0321c979e18b46ed558415e1812b3542bb66c6a0b139501618710069ce9f88de",

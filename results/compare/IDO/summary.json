@@ -1,6 +1,6 @@
 {
   "ontology": "IDO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/IDO",
+  "source": "KGX:.cache/kgx/IDO",
   "structure": {
     "classes": 412,
     "deprecated": 0,
@@ -557,7 +557,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "IDO_edges.tsv": "9bfd61349a882576e5bbe26e82b1dc26f08fa70713e75878b41d50ec0178d85d",

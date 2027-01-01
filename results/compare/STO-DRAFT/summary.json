@@ -1,6 +1,6 @@
 {
   "ontology": "STO-DRAFT",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/STO-DRAFT",
+  "source": "KGX:.cache/kgx/STO-DRAFT",
   "structure": {
     "classes": 1735,
     "deprecated": 0,
@@ -880,7 +880,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "STO-DRAFT_edges.tsv": "2be84734f5fd01d50b2f182327fe6998906bae8cf40fbacd7d3a4e0b85b683af",

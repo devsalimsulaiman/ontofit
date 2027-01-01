@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-31)
+
+- Agreement statistics: PABAK and Gwet's AC1 on the tool-proposed matches now use the four categories that can occur when the tool proposed a class (all except "No match, correctly"); first-pass figures keep all five. Each result records its number of categories. Overall PABAK 0.65 -> 0.62, AC1 0.69 -> 0.68; kappa unchanged (0.25).
+- `scripts/hermit_check.py` runs HermiT on the OWL/XML file itself after repairing the malformed ":NNNNN" IRIs by text edit, checks with py-horned-owl that the axioms are preserved (12,940 axioms, 1,908 classes, 578 individuals, both Related_Gene_Is assertions), and tests each assertion on its own; the earlier Owlready2/rdflib route is kept as a cross-check. Log: `results/SEPON_owl/hermit_check.txt`.
+- Subclass-link sample: `results/review/isa_sample_ratings.csv` (100 links drawn at random, seed 20261229, from the 2,306 subclass links between named classes; both reviewers' independent verdicts and the joint verdicts) and `scripts/isa_stats.py` -> `results/review/isa_stats.json` (share not "is a", Wilson CI, agreement); run by `scripts/reproduce.py`.
+- New `scripts/kgx_label_counts.py` and `results/compare/kgx_label_synonym_counts.csv`: labels and synonyms in each KG-BioPortal build used for the peer comparison (none carries synonyms, so the comparison is label-only).
+
 ## 0.1.1 (2026-12-30)
 
 - Checksums of reference lists and metadata are computed with line endings normalised, so a Windows checkout records the same values as the release; `.gitattributes` keeps text files LF in every checkout.

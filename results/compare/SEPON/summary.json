@@ -1,6 +1,6 @@
 {
   "ontology": "SEPON",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/SEPON",
+  "source": "KGX:.cache/kgx/SEPON",
   "structure": {
     "classes": 1908,
     "deprecated": 0,
@@ -404,7 +404,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "SEPON_edges.tsv": "c9131e0466c924fc0ed744048c9cfaddbbcf8d1c9872cecadbdfacce8ee21fdb",

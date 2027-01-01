@@ -29,3 +29,7 @@ the matcher's precision by tier against the final verdicts, and the earlier-edit
 SSC 2021) coverage, with rows still being rated shown as a range.
 
 `round2_ratings.csv`: the nine rows rated separately by both reviewers in round 2 (eight SSC 2021 concepts with no counterpart in the rated sets, and MIMIC-Sepsis total protein). Eight agreed; SSC-41 oxygen therapy was settled jointly as "No match, correctly" (Reviewer A had first chosen "Missed" with the broader class Therapy; both original ratings are kept). Reviewers' free-text notes are not included.
+
+## Subclass-link sample
+
+`isa_sample_ratings.csv` holds 100 SEPON subclass links drawn at random (seed 20261229, `scripts/make_isa_sheets.py`) from the 2,306 links between named classes. `reviewer_a` and `reviewer_b` are the two reviewers' independent verdicts (Valid is a, Not is a, Unsure); `joint_verdict` is the verdict both agreed (equal to the independent verdicts where they matched, settled together where they differed). Free-text notes are not included. `python scripts/isa_stats.py isa_stats.json` recomputes `isa_stats.json`.

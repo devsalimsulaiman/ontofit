@@ -34,7 +34,7 @@ The rest of this guide does the same thing by typing commands, and also covers t
 
 ### A2. Unzip ontofit
 
-1. Right-click `ontofit-0.1.1.zip` > **Extract All...** > choose a folder you can find again, for example `C:\Users\<you>\Documents`. (If you got ontofit from GitHub, click **Code > Download ZIP** and do the same.)
+1. Right-click `ontofit-0.1.2.zip` > **Extract All...** > choose a folder you can find again, for example `C:\Users\<you>\Documents`. (If you got ontofit from GitHub, click **Code > Download ZIP** and do the same.)
 2. You now have a folder such as `C:\Users\<you>\Documents\ontofit`. It contains `README.md`, `pyproject.toml`, `src`, `refs` and so on. If extracting made a folder inside a folder (`ontofit\ontofit`), use the inner one.
 
 ### A3. Open CMD in that folder

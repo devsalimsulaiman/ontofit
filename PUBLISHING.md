@@ -32,12 +32,12 @@ Do these in order. Zenodo must be switched on *before* you publish the GitHub re
 3. Add the DOI badge Zenodo shows to the top of `README.md` and to `CITATION.cff` (`doi: 10.5281/zenodo.xxxxxxx`), and commit. This later commit does not need a new release.
 4. Put the repository link and the **version DOI** into the paper's Data and Code Availability section and its ontofit reference.
 
-## Later releases (for example 0.1.1)
+## Later releases (for example 0.1.2)
 
 Zenodo is already switched on, so only these steps are needed:
 
 1. Replace the repository's files with the new version's files (the version number is already set in `pyproject.toml`, `src/ontofit/__init__.py`, `CITATION.cff` and `.zenodo.json`), commit and push. Check that the **tests** workflow on the Actions tab is green.
-2. On GitHub: **Releases** > **Create a new release**, tag `v0.1.1`, title `ontofit 0.1.1`, publish.
+2. On GitHub: **Releases** > **Create a new release**, tag `v0.1.2`, title `ontofit 0.1.2`, publish.
 3. Zenodo adds the new version under the same concept DOI (10.5281/zenodo.25766034) and gives it its own version DOI. Send that version DOI for the paper.
 
 ## Do not upload

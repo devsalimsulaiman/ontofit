@@ -1,6 +1,6 @@
 {
   "ontology": "CVDO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/CVDO",
+  "source": "KGX:.cache/kgx/CVDO",
   "structure": {
     "classes": 905,
     "deprecated": 0,
@@ -543,7 +543,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "CVDO_edges.tsv": "82612201f623c39806bfffb1201d5dd6bc83ee6fa1811f17bab5a2f3b7104843",

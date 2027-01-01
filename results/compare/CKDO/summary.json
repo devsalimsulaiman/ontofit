@@ -1,6 +1,6 @@
 {
   "ontology": "CKDO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/CKDO",
+  "source": "KGX:.cache/kgx/CKDO",
   "structure": {
     "classes": 279,
     "deprecated": 0,
@@ -597,7 +597,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "CKDO_edges.tsv": "ee4593857719f746de7edef04b6927dc75eb1493feaf0ed2096b6a8bd8c102ed",

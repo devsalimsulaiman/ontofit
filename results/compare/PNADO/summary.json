@@ -1,6 +1,6 @@
 {
   "ontology": "PNADO",
-  "source": "KGX:/home/user/work/ontofit/.cache/kgx/PNADO",
+  "source": "KGX:.cache/kgx/PNADO",
   "structure": {
     "classes": 1470,
     "deprecated": 0,
@@ -2616,7 +2616,7 @@
     "inconsistent_individuals": []
   },
   "inputs": {
-    "ontofit_version": "0.1.1",
+    "ontofit_version": "0.1.2",
     "kg_bioportal_release": "data-2026.12.01-35",
     "sha256": {
       "PNADO_edges.tsv": "649d4f02de0a8e9966447c7adf88672f05cd9de0c1335c568a1e5e09bc4a5d2a",

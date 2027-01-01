@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ontofit"
-version = "0.1.1"
+version = "0.1.2"
 description = "Fitness-for-use audit of biomedical ontologies: structure, labels, FAIR metadata and coverage of clinical reference concepts"
 readme = "README.md"
 requires-python = ">=3.11"
