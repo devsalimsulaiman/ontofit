@@ -1,0 +1,12 @@
+HermiT 1.3.8.1099 (OWL 2 DL, direct semantics), bundled with owlready2 0.51
+Route A: 107 IRI attributes and 307 IRI elements of the form ":NNNNN" repaired by text edit
+Preservation check (py-horned-owl): original 12940 axioms, 1908 classes, 578 named individuals; repaired 12940 axioms, 1908 classes, 578 named individuals; Related_Gene_Is assertions in repaired file: 2; result: PRESERVED
+A as_published: INCONSISTENT; unsatisfiable classes: not computable (inconsistent)
+A only_assertion_1_kept (IL6_Gene -> Interleukin-6): INCONSISTENT; unsatisfiable classes: not computable (inconsistent)
+A only_assertion_2_kept (Interleukin-6 -> Interleukin-6): INCONSISTENT; unsatisfiable classes: not computable (inconsistent)
+A both_assertions_removed: consistent; unsatisfiable classes: 0
+A domain_and_range_removed: consistent; unsatisfiable classes: 0
+Route B: Owlready2 load, rdflib RDF/XML (12942 triples)
+B as_published: INCONSISTENT; unsatisfiable classes: not computable (inconsistent)
+B both_assertions_removed: consistent; unsatisfiable classes: 0
+B domain_and_range_removed: consistent; unsatisfiable classes: 0

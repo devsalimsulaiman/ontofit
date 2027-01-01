@@ -1,0 +1,433 @@
+id,label,depth,parent
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670671495196672,Cerebral hernia,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877670871450251264,Decubitus,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669404068802560,Hemorrhagic transformation,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859198,Pulmonary embolism,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877669600332869632,出血性卒中,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C877671658129715200,心肌梗死,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859229,泌尿系感染,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859192,消化道出血,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859203,肺炎,1,Complication
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495294,Collier's sign,2,Basilar artery infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495330,假性发作伴强直性痉挛,2,Basilar artery infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495399,反向偏斜,2,Basilar artery infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495244,偏身感觉减退,2,"Basilar artery infarction syndrome, 大脑中动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596170,Electrophysiological biomarkers of stroke,2,Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596024,Histological biomarkers of stroke,2,Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596013,Physical biomarkers of stroke,2,Biomarkers in the diagnosis of Atherosclerotic Cerebrovascular Disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606319,Telemedicine,2,Evaluation of Atherosclerotic Cerebrovascular Disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606270,动脉粥样硬化性脑血管病小组,2,Evaluation of Atherosclerotic Cerebrovascular Disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606371,远程卒中医疗,2,Evaluation of Atherosclerotic Cerebrovascular Disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495311,Bilateral weakness,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495411,Cortical blindness syndrome,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495422,Cortical deafness,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495355,Epilepsy,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495332,Hemianacusia,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495200,Post stroke depression,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495302,听觉失认,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495206,少动症,2,Hemispheric infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495212,震颤性轻偏瘫,2,"Hemispheric infarction syndrome, Lacunar stroke syndrome"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495415,Post stroke dementia,2,"Hemispheric infarction syndrome, Lacunar stroke syndrome, 大脑后动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495249,Alexia without agraphia syndrome,2,"Hemispheric infarction syndrome, 大脑后动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495224,Cheyne-Stokes respiration,2,"Hemispheric infarction syndrome, 脉络膜前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495409,Amaurosis fugax,2,Internal carotid artery infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495273,下肢无力,2,Internal carotid artery infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495201,肢体抖动性短暂性脑缺血发作,2,Internal carotid artery infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495171,Capsular warning syndrome,2,Lacunar stroke syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495235,Dysarthria clumsy hand syndrome,2,Lacunar stroke syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495228,Homolateral ataxia,2,Lacunar stroke syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495289,Isolated monoparesis,2,Lacunar stroke syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495423,孤立性共济失调,2,Lacunar stroke syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495182,孤立性构音障碍,2,Lacunar stroke syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495331,纯运动性轻偏瘫,2,"Lacunar stroke syndrome, 大脑中动脉梗死综合征, 脉络膜前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917128,Notch信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917123,Toll样受体信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917125,brain-derived neurotrophic factor signaling pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917141,c-jun N端激酶MAPK信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917139,endoplasmic reticulum stress - the unfolded protein response pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917140,homocysteine metabolic pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917127,immune response pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917135,inflammatory response pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917126,lipid metabolic pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917131,mTOR signaling pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917143,nuclear factor kappa B signaling pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917137,"nuclear factor, erythroid 2 like 2 signaling pathway",2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917134,p38MAPK信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917138,retinoic acid signaling pathway,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917136,丝裂原活化蛋白激酶信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917142,坏死途径,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917121,氧化应激通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917130,磷脂酰肌醇3-激酶-蛋白激酶B信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917129,血管生成素信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917133,趋化因子( C-C基序)配体2信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346616598917132,酪氨酸蛋白激酶/信号转导子和转录激活子信号通路,2,Nerve pathway
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240159,Risk factor reduction,2,Primary prevention of atherosclerotic cerebrovascular disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240114,Self monitoring of blood pressure,2,Primary prevention of atherosclerotic cerebrovascular disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240064,睡眠呼吸暂停筛查,2,Primary prevention of atherosclerotic cerebrovascular disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495215,过度警觉,2,Thalamic infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495219,Acute unilateral deafness,2,Vertebrobasilar infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495295,Anisocoria,2,Vertebrobasilar infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495378,Confusion,2,Vertebrobasilar infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495189,Somnolence,2,Vertebrobasilar infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495271,共轭凝视轻瘫,2,Vertebrobasilar infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495306,眼倾斜反应,2,Vertebrobasilar infarction syndrome
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586512463256612865,Evaluation of complications,2,rehabilitation assessment
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586512463256612864,动脉粥样硬化性脑血管病危险因素评价,2,rehabilitation assessment
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586512463256612866,深静脉血栓形成风险评价,2,rehabilitation assessment
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623111198142464,Durable Medical Devices,2,rehabilitation equipment
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623111198142468,Robotic and Electromechanics-Assisted Training Devices,2,rehabilitation equipment
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623111198142467,Wheelchairs,2,rehabilitation equipment
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145047,ABCs,2,一般疗法
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175144979,Cardiac Monitoring,2,一般疗法
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145108,Treatment of pain and anxiety,2,一般疗法
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175144962,温度控制,2,一般疗法
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859253,Age factor,2,不可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859262,Gender,2,不可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859281,Geographic area,2,不可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859301,低体重儿,2,不可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859257,卒中家族史,2,不可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859218,种族,2,不可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240173,Measurement of body mass index,2,动脉粥样硬化性脑血管病二级预防
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240127,Nutritional counseling,2,动脉粥样硬化性脑血管病二级预防
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240093,颈内血管重建术,2,动脉粥样硬化性脑血管病二级预防
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240068,颈动脉内膜剥脱术,2,"动脉粥样硬化性脑血管病二级预防, 动脉粥样硬化性脑血管病的治疗"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365982,Angiogenesis,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365936,Elevation of intracellular Ca 2 pluse level,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366039,Gene expression,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365960,Glutamate excitotoxicity,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366137,Mitochondrial cytopathy,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366164,disruption of Brain blood barrier,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366120,σ受体激活,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365908,离子梯度损失,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365906,细胞毒性水肿,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365899,血管源性水肿,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365910,谷氨酸与N-甲基-D-天冬氨酸受体结合,2,动脉粥样硬化性脑血管病的病理生理学
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967271,Low hemoglobin level,2,卒中前合并症
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967285,malnutrition,2,卒中前合并症
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571358716863967232,既往卒中,2,卒中前合并症
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859298,Endothelial dysfunction,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859310,Estrogen replacement therapy,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859171,Hyperuricemia,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859245,Hypoxemia,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859167,Obstructive sleep apnea,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859240,Oral contraceptive pill,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859299,Sedentary lifestyle,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859313,heavy drinking,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859231,吸烟,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859273,慢性肾病,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859140,短暂性脑缺血发作史,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859211,颈动脉狭窄,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859266,鼾症,2,可改变的风险因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495418,Anosodiaphoria,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495321,Asomatognosia,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495246,Broca失语,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495183,Ipsilateral conjugate gaze palsy,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495266,Wernicke失语,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495414,单侧肢体无力,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495175,失用,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495376,失读症伴失写,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495303,疾病失认症,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495270,观念运动性失用,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495347,面臂轻瘫,2,大脑中动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495318,Head deviation,2,"大脑中动脉梗死综合征, 大脑前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495209,眼球同向偏视,2,"大脑中动脉梗死综合征, 大脑前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495233,失音症,2,"大脑中动脉梗死综合征, 大脑后动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495426,急性躁狂性谵妄,2,"大脑中动脉梗死综合征, 大脑后动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495278,Hemineglect,2,"大脑中动脉梗死综合征, 脉络膜前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495406,Contralateral visual field neglect,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495424,Palinopsia,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495229,Spatial disorientation,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495186,Visual agnosia,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495351,健忘症,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495265,同侧动眼神经麻痹,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495188,视物变形,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495364,面容失认,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495221,麻木,2,大脑后动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495405,Asterixis,2,小脑梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144479866941440,公共健康教育,2,康复管理
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155532,Rehabilitation of dysuria,2,康复类型
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155527,Rehabilitation of emotional disorders,2,康复类型
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495287,Upper quadrantanopsia without cognitive impairment,2,脉络膜前动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495325,hemihypoesthesia without cognitive impairment,2,脉络膜前动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495356,结构性失用,2,脉络膜前动脉梗死综合征
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145027,decompressive craniectomy,3,Antiedema Therapy
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145053,Hypothermia,3,"Antiedema Therapy, 神经保护治疗"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145091,Niacin,3,Antihyperlipidemic agents
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145040,依替米贝,3,Antihyperlipidemic agents
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240125,beta blockers,3,Antihypertensive drugs therapy
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240098,α受体阻滞剂,3,Antihypertensive drugs therapy
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240168,噻嗪类利尿药,3,Antihypertensive drugs therapy
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240071,钙离子拮抗剂,3,Antihypertensive drugs therapy
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495223,意识清晰,3,"Basilar artery infarction syndrome, Internal carotid artery infarction syndrome, Vertebrobasilar infarction syndrome, 大脑后动脉梗死综合征, 旁动脉梗死症状"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495371,视觉障碍,3,"Basilar artery infarction syndrome, Tuberothalamic artery infarction symptom"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495169,Unilateral deafness,3,"Basilar artery infarction syndrome, 小脑前下动脉梗死症状"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099472632803328,Trial of ORG 10172 in acute stroke treatment,3,"Classification of atherosclerotic cerebrovascular diseases, Scales"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C593099906101538816,缺血性卒中病因分类系统,3,"Classification of atherosclerotic cerebrovascular diseases, Scales"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495307,Epileptic seizure,3,"Complication, Hemispheric infarction syndrome, Internal carotid artery infarction syndrome, mimics"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859271,心脏骤停,3,"Complication, 低灌注/栓子清除率下降"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460227,Aerodynamics check,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891780,Cold massage induced swallowing test,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586937706714492928,Fiber optic endoscopy swallowing assessment,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606301,Hyperviscosity,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606354,Neurological tests,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891781,Water swallow Test,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460225,electromyogram,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891776,swallowing examination,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460226,光纤维腭咽喉内镜,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891779,反复唾液吞咽检查,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891777,数字成像检查,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606351,查体,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586937706714492929,电视透视下吞咽能力检查,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588054500611190784,等速拍击试验,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891778,进食试验,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606362,颈动脉内膜增厚,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587321751969460224,频谱分析,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586936842402656256,骨密度测定,3,Diagnostic evaluation
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240137,血管成形术,3,"Endovascular Interventions, 动脉粥样硬化性脑血管病二级预防"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365961,一氧化氮合成,3,Free radical synthesis
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495241,Akathisia,3,"Lacunar stroke syndrome, Midbrain infarction symptom, Subthalamus nucleus infarction symptom"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495180,单侧抽搐,3,"Lacunar stroke syndrome, Subthalamus nucleus infarction symptom, 大脑后动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495374,Pure sensory stroke,3,"Lacunar stroke syndrome, Thalamogeniculate artery infarction symptom"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495320,Sensorimotor stroke,3,"Lacunar stroke syndrome, Thalamogeniculate artery infarction symptom"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495194,面瘫,3,"Lacunar stroke syndrome, 小脑前下动脉梗死症状, 运动障碍"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859292,Microalbuminuria,3,Metabolic disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859233,代谢综合征,3,Metabolic disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859250,糖尿病前期,3,Metabolic disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859270,糖耐量异常,3,Metabolic disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859280,胰岛素抵抗,3,Metabolic disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859184,高胰岛素血症,3,Metabolic disease
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859297,高血糖,3,"Metabolic disease, 卒中前合并症"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495225,血管性帕金森综合征,3,Midbrain infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596025,Perfusion weighted magnetic resonance imaging,3,Neuroimaging biomarkers of stroke
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596098,常规磁共振成像,3,Neuroimaging biomarkers of stroke
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571347974240596168,质子磁共振波谱图像,3,Neuroimaging biomarkers of stroke
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495227,Optokinetic nystagmus,3,Posterior Choroidal artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495290,复杂运动过度,3,Posterior Choroidal artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495195,对侧偏侧感觉障碍伴轻偏瘫,3,Posterior Choroidal artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495313,水平扇形偏盲,3,Posterior Choroidal artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495170,经皮质性失语,3,Posterior Choroidal artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495280,Homonymous quadrantanopsia,3,"Posterior Choroidal artery infarction symptom, 大脑中动脉梗死综合征, 大脑后动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495339,Ipsilateral facial pain,3,Posterior inferior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495282,Ipsilateral lateropulsion,3,Posterior inferior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495176,Palatal weakness,3,Posterior inferior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495272,四肢和躯干的热性痛觉缺失,3,Posterior inferior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495349,枕颈性头痛,3,Posterior inferior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495392,同侧步态共济失调,3,"Posterior inferior cerebellar artery infarction symptom, Superior cerebellar artery infarction symptom, Vertebrobasilar infarction syndrome, 小脑前下动脉梗死症状"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495315,闭合性共济失调,3,"Posterior inferior cerebellar artery infarction symptom, Vertebrobasilar infarction syndrome"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585118149809008642,Speech therapy,3,Rehabilitation of language and communication disorders
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856898,Acupuncture,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587237897082499072,Bobath神经发育疗法,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587237897082499073,Brunnstrom movement therapy,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155535,Continuous shoulder joint activity training,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587312446268502016,Occupational therapy,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587237897082499074,Rood sensorimotor apporoach,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856902,Traditional Physiotherapeutic Approaches,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856901,Virtual Reality,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155522,joint activity training,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155524,proprioceptive neuromuscular facilitaion,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856896,下肢增强训练,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587240119149260800,主动性(操作性)肌电生物反馈疗法,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588075448584368129,主动运动,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155521,增强肌力训练,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587239418880847872,强制性诱导运动治疗,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074766519234560,按摩,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856903,水上锻炼,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856899,经皮电神经刺激,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856900,肌电生物反馈,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074917388349440,肩胛骨松动术,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587238371080794112,运动再学习法,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586623934363856897,运动恢复药物治疗,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587240119149260801,运动想象疗法,3,Rehabilitation of motor dysfunction
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606227,ASCO Phenotypic System,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606357,Amsterdam Nijmegen Everyday Language Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606276,Arnadottir OT ADL神经行为评估,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606375,Assessment of Motor and Process Skills,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606315,Barthel Index,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587233769954471938,Berg balance scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155523,Bobath evaluation method,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603008,Boston命名测验,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606252,Box and Block Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606376,Canadian neurological scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606214,Catherine Bergego Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606366,Chedoke Arm and Hand Activity Inventory,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588055688236756992,Clinical Memory Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606303,Composite Spasticity Index,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606229,Disability Assessment Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586598761657004032,Evaluation table of clinical neurological deficit in stroke patients,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606269,Frenchay Aphasia Screening Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859716,Frenchay活动指数,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606283,Frenchay活动量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606369,Fugl-Meyer评定法,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606260,Functional Ambulation Category,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859713,Functional Indenpendence Measure,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606222,Glasgow Coma Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603011,Hamilton Depression Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859715,Hamrin活动指数,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606267,Hemispheric Stroke Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606310,Hunt and hess scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586598761657004033,Japan stroke scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859712,Katz index,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586599093342564352,MRC法,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606212,Modified Rankin Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606215,Motor Assessment Scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606216,Motor Evaluation Scale for Upper Extremity in Stroke Patients,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606249,Motor-Free Visual Perception Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606286,Oxfordshire Community Stroke Project,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859714,Rivermead ADL  assessment,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606232,Rivermead Behavioral Inattention Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606372,Rivermead Motor Assessment,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606236,Rivermead活动指数,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606266,SATIS Stroke,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606305,Scandinavian stroke scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606382,Six Minute Walk Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606320,Stroke Adapted Sickness Impact Profile,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606282,Stroke Specific Quality Of Life scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587233769954471937,Tinet平衡量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603014,Trail Making Tests (A and B),3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606238,Western Aphasia Battery,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606293,Wolf Motor Function Test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606230,World federation of neurological surgeons scale,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587216028266655744,brunnstrom,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675138,functional communication profile,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587236649423859717,manual function score,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586599508473802752,trunk control test,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606368,切多克·麦克马斯特中风评估,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587233769954471936,功能性及物试验,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606278,卒中臂梯,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591043097456640,国际功能、残疾和健康分类,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606356,多伦多中风量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606300,失语抑郁量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606363,奥戈佐卒中量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606298,安大略职业治疗师学会感性评估,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603013,微型精神状态检查,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587217668570869760,改良Ashworth量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606218,改良TOAST分型,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675136,日常生活交往活动检查,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606281,格拉斯哥结局量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675139,每日交往需求评价,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606231,波士顿诊断性失语症检查,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588053012111421440,简易精神状态检查量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606239,线段等分试验,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603009,线路删除测试,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587315572723675137,美国言语与听力学会交流能力功能性评价,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606295,职业治疗成人知觉筛查试验,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587217668570869761,肌张力评测量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606313,脑卒中双相抑郁问卷,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606352,脑卒中后自我用药安全量表筛查,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606280,脑卒中影响量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606277,脑卒中患者体位评估量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606297,脑卒中活动量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606358,脑梗死时溶栓,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606308,艾伯塔中风计划早期CT评分,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606350,艾伯特测试,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606217,行为学忽略测试,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603010,诺丁汉感官评定,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586591531490603012,贝克抑郁量表II,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586599293226315776,运动力指数,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588055581151981568,韦氏记忆量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606210,马修卒中量表,3,Scales
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606321,Charlson Comorbidity Index,3,"Scales, 共病措施"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606302,Orpington Prognostic Scale,3,"Scales, 共病措施"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495250,Graphomania,3,Subthalamus nucleus infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495255,Logorrhea,3,Subthalamus nucleus infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495333,强迫书写,3,Subthalamus nucleus infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495237,对侧第四颅神经麻痹,3,Superior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495430,舞蹈样运动障碍,3,Superior cerebellar artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495276,Contralateral Thermoalgesic sensory deficit,3,"Superior cerebellar artery infarction symptom, 小脑前下动脉梗死症状"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435365927,Antiphospholipid syndrome,3,Thrombosis
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495317,Automatic voluntary dissociation with facial paresis,3,Tuberothalamic artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495400,Buccofacial apraxia,3,Tuberothalamic artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495187,性格改变,3,Tuberothalamic artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495340,轻度对侧偏瘫,3,Tuberothalamic artery infarction symptom
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495269,顺行性遗忘,3,"Tuberothalamic artery infarction symptom, 大脑前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C578968383974797316,肢体失用,3,"Tuberothalamic artery infarction symptom, 失用症"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495381,丘脑性失语,3,"Tuberothalamic artery infarction symptom, 脉络膜前动脉梗死综合征"
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244037,Brain abscess,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244047,Epidural bleeding,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244032,Familial hemiplegic migraine,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244042,Osmotic demyelination,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244044,Todds paralysis,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244041,低血糖,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244045,多发性硬化,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244046,急性意识模糊状态,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244033,癫痫发作后乏力,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244038,短暂性脑缺血发作,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244049,硬膜下出血,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244052,脑肿瘤,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571348523971244036,认知障碍,3,mimics
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696515,Long-term Acute Care Hospitals,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182593,Neurology Department,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696513,Professional nursing institutions,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182592,emergency department,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696512,住院康复机构,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182597,卒中单元,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696516,家庭健康护理机构,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182595,康复中心,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144965013696514,疗养院,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585144414595182596,社区康复机构,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586624451622203392,门诊,3,organization
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366018,Heart failure,3,低灌注/栓子清除率下降
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571345044435366078,系统性低血压,3,低灌注/栓子清除率下降
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145012,二甲双胍,3,共存危险因素药物
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073416968368129,Hufschmidt therapy,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073197664989184,cryotherapy,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073363688124416,functional electrical stimulation therapy,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155536,neuromuscular electrical stimulation,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074074471657473,体位摆放,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588075375771250689,冷热交替浴,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585143998130155534,局部经皮电刺激,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C585118149809008644,心理治疗,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588073197664989185,热疗法,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C588074074471657472,肩关节支撑,3,其他康复
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C587324450114891782,Oral function evaluation,3,功能评价
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586511132064215056,balance function,3,功能评价
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586511132064215044,psychological assessment,3,功能评价
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C586511132064215043,吞咽功能评价,3,功能评价
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806471,Headache (with pheochromocytoma),3,头痛
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806466,Tension-type headache,3,头痛
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806469,丛集性头痛,3,头痛
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806465,枕神经痛,3,头痛
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806464,睡眠性头痛,3,头痛
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C577541448463806467,霹雳样头痛,3,头痛
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495390,Thermoanesthesia,3,小脑前下动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495372,同侧面部感觉减退,3,小脑前下动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495274,听觉减退,3,小脑前下动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495207,多模式面部感觉减退,3,小脑前下动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495173,水平同侧注视麻痹,3,小脑前下动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495309,角膜感觉减退,3,小脑前下动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495204,丧动力性失语,3,旁动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495367,发音过弱,3,旁动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571346083343495285,记忆丧失,3,旁动脉梗死症状
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240148,Weight loss,3,生活方式改变
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240116,passive smoking,3,生活方式改变
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571352688529240149,戒烟,3,生活方式改变
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145057,Cerovive,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145074,Edaravon,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145035,PARP inhibitors,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175144970,α苯基2吡啶乙胺二盐酸盐,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145034,吡拉西坦,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145023,尼莫地平,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571353432175145003,活化蛋白C,3,神经保护治疗
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571350414528606373,Favorable outcome,3,结局
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859239,Collagen type IV A1 associated vasculopathy,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859309,Eales disease,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859155,Hereditary cardiac conduction disorder,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859163,Sneddon综合征,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859220,Susac syndrome,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859294,家族性低α脂蛋白血病,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859159,家族性心房黏液瘤,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859190,家族性高胆固醇血症,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859156,血管性血友病因子升高,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859249,载脂蛋白Eε2等位基因,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859317,遗传性心肌病,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859165,遗传性脂蛋白血症,3,遗传因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859141,Creamed products,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859169,Dietary cholesterol,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859251,Fatty meats,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859235,Fried food intake,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859212,Magnesium deficiency,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859195,人造奶油摄入量,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859293,反式脂肪摄入,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859258,含糖饮料,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859170,食盐,3,饮食因素
+http://www.ustb.edu.cn/thesauri/tocr/v1/data#C571342296272859305,黄油摄入量,3,饮食因素

@@ -1,0 +1,12 @@
+ontology,nodes,nodes_with_label,nodes_with_synonym,matching_basis
+ACVD_ONTOLOGY,1737,1736,0,labels only
+CKDO,281,0,0,labels only
+CMO,4229,4213,0,labels only
+CVDO,1023,835,0,labels only
+HFO,1655,1648,0,labels only
+ID-AMR,343,272,1,labels and synonyms (sparse)
+IDO,538,461,0,labels only
+LABO,298,221,0,labels only
+PNADO,1544,1466,0,labels only
+SEPON,1939,1923,0,labels only
+STO-DRAFT,1839,1737,0,labels only

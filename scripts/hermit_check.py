@@ -17,7 +17,7 @@ Route B (cross-check): load with Owlready2, re-serialise with rdflib as RDF/XML.
 Variants: as published; only the first Related_Gene_Is assertion kept; only the
 second kept; both removed; domain and range of Related_Gene_Is removed.
 """
-import re, subprocess, sys
+import os, re, subprocess, sys
 from pathlib import Path
 
 src, out = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
@@ -28,7 +28,7 @@ H = Path(owlready2.__file__).parent / 'hermit'
 
 
 def hermit(f):
-    r = subprocess.run(['java', '-Xmx3000M', '-cp', f'{H}:{H}/HermiT.jar', 'org.semanticweb.HermiT.cli.CommandLine',
+    r = subprocess.run(['java', '-Xmx3000M', '-cp', os.pathsep.join([str(H), str(H / 'HermiT.jar')]), 'org.semanticweb.HermiT.cli.CommandLine',
                         '-k', '-U', f.as_uri()], capture_output=True, text=True)
     txt = r.stdout + r.stderr
     if 'InconsistentOntologyException' in txt:
@@ -82,10 +82,13 @@ for name, body in variants.items():
     f.unlink()
 fa.unlink()
 
-# Route B
+# Route B (cross-check). Write Route A's results first, so a failure here cannot lose them.
+log = out / 'hermit_check.txt'
+log.write_text('\n'.join(lines) + '\n', encoding='utf-8')
 import rdflib
 from rdflib.namespace import RDFS
-onto = owlready2.get_ontology(src.as_uri()).load()
+# Owlready2 strips 'file://' and opens the rest, so pass a plain path (works on Windows too)
+onto = owlready2.get_ontology('file://' + src.as_posix()).load()
 onto.save(file=str(out / '_B.owl'), format='rdfxml')
 g = rdflib.Graph(); g.parse(out / '_B.owl', format='xml')
 p = rdflib.URIRef('http://www.semanticweb.org/zchero/ontologies/2023/11/SepsisOntology#Related_Gene_Is')

@@ -1,0 +1,92 @@
+id,label,depth,parent
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_96f4021a_651a_4ff0_b86c_976115fa4d32,Dehydration,2,Complication
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_7d9faf4c_a47c_4332_8107_38f050df3d5f,Gastrointestinal bleeding,2,Complication
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_a031e043_d33f_4a73_82d5_31d61e704671,Oxygen desaturation,2,Complication
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9039c794_ec76_4946_b2f5_3b107ed4bd2d,Pneumonia,2,Complication
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_82ae73c3_2f39_4004_9b03_fefce5ddd16b,Urinary tract infection,2,Complication
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ed5f5a0d_ddd0_4976_a33e_f0dd46d513d2,Computer model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b7d6565c_4eb4_4a8e_9a7c_727d3fa0774f,In silico model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_788e2377_b003_490d_b83c_37b7dea5292b,In vitro model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9d3d88fb_578a_4cea_a732_a1dc2ae6a848,In vivo model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_d84481b3_9661_4f26_b259_d0c626f2f053,Mathematical model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_22913111_939f_4d34_8c6d_77b897da982b,Model of stroke care,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_640bc414_7115_413f_bc6b_dd503253cb83,Network model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_de1de8ad_8541_4690_9637_b2898895a06f,Porcine ischemic stroke model,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_214bfdfc_5887_40f6_87fb_a70450787387,Semantic model of stroke,2,Model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8b00cf60_cfe4_43e3_b9c2_bd6efb7427ee,Cardiac imaging biomarkers of stroke,3,Biomarkers in the diagnosis of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_67092557_87e4_4329_adec_bdc459972e38,Electrophysiological biomarkers of stroke,3,Biomarkers in the diagnosis of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e5d3cbe1_e261_46ad_bd08_a5039db8116c,Histological biomarkers of stroke,3,Biomarkers in the diagnosis of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_474b8450_aa7c_4035_bcff_8ffc14d957c4,Physical biomarkers of stroke,3,Biomarkers in the diagnosis of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_70a019bd_dfdc_4962_93cf_5266039e2201,Human adipose stromal cell,3,Cell culture model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8c5144a5_0aa2_4be7_871a_ec6d9351b678,Human neural stem cell,3,Cell culture model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ec71d8be_9a97_4b80_9e37_6d6d64cbb75a,Induced pluripotent stem cell derived neural stem cell,3,Cell culture model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_17fd409e_f6c4_4368_a011_3eec648a19bf,glial cell line derived neurotrophic factor,3,Cell culture model of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_a3a17c77_a344_4ea6_a34b_3bdcb70a1eb5,Electrocardiographic abnormality,3,"Complication, Prestroke comorbidity"
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9207debf_5f4d_4bbe_bd68_c14e6746b075,Stroke team,3,Evaluation of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_011165e5_29dc_4124_a8b2_718f1cbc34b2,Telemedicine,3,Evaluation of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_1185b6a4_451b_4c18_86ef_43634161a7c3,Telestroke,3,Evaluation of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e0fb7650_7863_4245_a1a6_d31cce076beb,Airway breathing circulation control,3,General treatment of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_737735cf_55ac_4ddc_bd97_d3338dca5ad0,Cardiac Monitoring,3,General treatment of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6500860d_b63c_4151_a307_0cceaec3881b,Temperature control,3,General treatment of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_c140dd1f_da01_4f1e_a063_704bda6e5262,Treatment of pain and anxiety,3,General treatment of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_95097d1f_5b4c_428d_b044_cf79ab353699,Pediatric hemorrhagic stroke,3,Intracranial hemorrhage
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_85e4cb7d_f277_4d7d_8e2e_653563ccdb7d,Subarachnoid hemorrhage,3,Intracranial hemorrhage
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_3a11274f_7f8e_47a9_ae57_6ba23bae7105,Cryptogenic stroke,3,Ischemic stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_84dd20c9_11c6_4624_85d5_754825bde706,Pediatric ischemic stroke,3,Ischemic stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_3223f153_9169_4e60_9002_cbfbcc6dd318,Binge alcohol drinking,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_dd475441_8dfd_4971_826d_39421cbcfaf6,Carotid artery stenosis,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#b45c_6823_4e94_ae10_625c0e4d2206,Endothelial dysfunction,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_12c3903d_fd2a_40c6_b4e3_2f67d3a70b11,Estrogen replacement therapy,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6c194b69_354c_4d7f_9087_20cf75eae20f,History of Transient ischemic attack,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#c6e5c_e603_427b_ad87_8d224d302afd,Hyperuricemia,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e48efb74_d2ae_4ae8_a317_85c4c2d374dc,Hypoxemia,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e713ebbc_fa50_45ef_b54c_1d76b6bc0f21,Obstructive sleep apnea,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_e2a7b752_3bb3_4a7b_9fd4_6b3af89dca32,Oral contraceptive pill,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b7217ee7_3b70_4f3e_86d4_8d719dddc167,Sedentary lifestyle,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_dbe05eb7_60db_4b63_baae_fb5c2e16ccc2,Smoking,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#f96d753_cf83_47ee_bbb3_52052ec3aad1,Snoring,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_7e9352f2_0ac7_42c0_b209_0a9d82297f36,Tobacco use,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#f28e3f5_7a28_4ca0_8b13_4857b7a067c9,chronic kidney insufficiency,3,Modifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8977f799_bb76_4c65_a496_6801bc1f005d,Age factor,3,Nonmodifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#f41d71_096f_45ac_9a7b_fe5ddf707e90,Family history of stroke,3,Nonmodifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_fc0128ee_dae3_4fe9_8c64_043c02f76012,Gender,3,Nonmodifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_a9798871_f61a_49c1_9028_347685f1b858,Geographic area,3,Nonmodifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#b50fd_e7e4_40a7_ae3f_51da37eed11f,Low birth weight,3,Nonmodifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_9d05e5aa_f887_4453_ab25_2fdd508fe503,Race,3,Nonmodifiable risk factors
+http://www.semanticweb.org/ontologies/STO.owl#c330b355_9f40_46e5_8954_81a8b3caae0b,Jak-Stat signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#f48852_f050_4746_94f0_0736bf9a4f48,Mitogen-Activated Protein Kinase Signaling Pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#f3bf6b9_9787_4de1_b3ca_ae502574d803,Notch signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#a50140d4_6c88_458b_8d87_abfa9f84ad8a,Toll-like receptor signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#c05be1c9_54c2_4ddb_a07b_b4513e3861a5,angiopoietin signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#a61b2f96_5d0a_4aed_b310_31e62e630661,brain-derived neurotrophic factor signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#b60c_c44d_492e_95b2_77fa416b42d5,c-Jun N-terminal kinases MAPK signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#e82a5_da2e_4a70_8c1c_087debcfccb1,chemokine (C-C motif) ligand 2 signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#f7e84cef_d074_4daf_98d3_2eddcbd76e09,endoplasmic reticulum stress - the unfolded protein response pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#dbf17_c9c0_412f_8e4f_38d84fdd831c,homocysteine metabolic pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#e2de72_5c5a_4c80_82dd_9b3dff9120ba,immune response pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#ba32cac_a40b_4d53_a5f7_e91527f7182a,inflammatory response pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#bfec70d0_115d_4525_ac47_ade273cb9c24,lipid metabolic pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#e608ab18_1d45_4b78_8002_7d67e1f105b8,mTOR signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#f09e0b39_008f_41b4_b7e9_cbf7ce4f1db5,necrosis pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#a1a5621d_cf37_4551_9f9e_dea4fdffdda6,nuclear factor kappa B signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#b04d32_022f_412c_bf00_163a8abd314a,"nuclear factor, erythroid 2 like 2 signaling pathway",3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#a8a3911e_9506_4167_9cf1_08fbda8fd13f,oxidative stress response pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#b_ecbf_4257_91c5_f5a5e69afaa3,p38 MAPK signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#e0442c_c28d_44ca_8a87_13bd37843bac,phosphatidylinositol 3-kinase-Akt signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#b54883_b1c9_4533_b8c2_e685480c95ba,retinoic acid signaling pathway,3,Pathway
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_022cbdcd_3fff_4455_b270_46d6036d44f8,Low hemoglobin level,3,Prestroke comorbidity
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_2f0a3867_aba2_4867_9dd8_cb2061fb1432,Poor nutritional status,3,Prestroke comorbidity
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_948397ce_3064_4c81_b4e8_e11baedb9d0a,Prior stroke,3,Prestroke comorbidity
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_8e839d79_7c1d_4f14_ad45_ef40c785730b,Renal dysfunction,3,Prestroke comorbidity
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_29d0402d_04f4_46ad_b156_3c6c372a481c,Risk factor reduction,3,Primary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_c7f8485a_093b_4500_a95d_748824587064,Screening for sleep apnea,3,Primary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_d00aada0_e196_4ffc_93f3_03814e5e0166,Self monitoring of blood pressure,3,Primary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_6ff7f659_65cb_49e7_8ec4_d2b4a33203fa,Carotid revascularization,3,Secondary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_74cf6ef6_64b8_4ab5_83ad_218dcd7e93c1,Chronic blood transfusion,3,Secondary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_550741a9_df25_46a1_8314_68487099818e,Measurement of body mass index,3,Secondary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_ae25a0e5_01f8_44fc_8769_20cf4f9a77ef,Nutritional counseling,3,Secondary prevention of stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_3a5aa8ca_3fe4_4638_a4ca_66db3fb85393,Carotid endarterectomy,3,"Secondary prevention of stroke, Treatment of ischemic stroke"
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_b66851a5_5d9a_485a_89b0_404e0260ce74,Procoagulant medications,3,Treatment of hemorrhagic stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_cc0669bb_dfbc_4fdc_927b_79ba78033ee2,Recombinant Activated Factor VII,3,Treatment of hemorrhagic stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_50d63b48_6702_418a_9560_cf1ea383c8c5,Treatment of fibrinolize,3,Treatment of hemorrhagic stroke
+http://www.semanticweb.org/ontologies/STO.owl#OWLClass_14307b04_e3e7_44e1_8b4e_a95f317dbdde,Bone marrow stromal cell therapy,3,Treatment of ischemic stroke
